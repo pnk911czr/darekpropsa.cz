@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psí přátelská místa v ČR - restaurace, kavárny, hotely | DárekProPsa.cz</title>
+  <meta name="description" content="Interaktivní mapa psích přátelských restaurací, kaváren, hotelů a kempů v celé České republice. Najdi místo, kam můžeš vzít psa - Praha, Brno a celá ČR." />
+  <link rel="canonical" href="https://www.darekpropsa.cz/psi-pratelska-mista-v-cr.html" />
+  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+  <meta property="og:title" content="Psí přátelská místa v ČR - restaurace, kavárny, hotely" />
+  <meta property="og:description" content="Interaktivní mapa míst kam můžeš vzít psa. Restaurace, kavárny, hotely a kempy po celé ČR." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.darekpropsa.cz/psi-pratelska-mista-v-cr.html" />
+  <meta property="og:image" content="https://www.darekpropsa.cz/assets/img/og/psi-pratelska-mista-v-cr.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Psí přátelská místa v ČR - restaurace, kavárny, hotely" />
+  <meta name="twitter:image" content="https://www.darekpropsa.cz/assets/img/og/psi-pratelska-mista-v-cr.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6423NX43L"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E6423NX43L');</script>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebPage", "name": "Psí přátelská místa v ČR - restaurace, kavárny, hotely", "description": "Interaktivní mapa psích přátelských restaurací, kaváren, hotelů a kempů v celé České republice.", "url": "https://www.darekpropsa.cz/psi-pratelska-mista-v-cr.html", "publisher": {"@type": "Organization", "name": "DárekProPsa.cz"}, "inLanguage": "cs", "author": {"@type": "Organization", "name": "DárekProPsa.cz"}, "image": ["https://www.darekpropsa.cz/assets/img/og/psi-pratelska-mista-v-cr.png", "https://www.darekpropsa.cz/assets/img/clanky/psi-mista-pes-pije-z-cestovni-lahve-1200.webp", "https://www.darekpropsa.cz/assets/img/clanky/psi-mista-pes-lezi-pod-stolem-v-kavarne-1200.webp", "https://www.darekpropsa.cz/assets/img/clanky/psi-mista-pes-odpociva-na-posteli-v-hotelu-1200.webp"]}
+  </script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Kde najdu psí přátelské restaurace v ČR?","acceptedAnswer":{"@type":"Answer","text":"Psí přátelské restaurace, kavárny a hotely v ČR jsou zobrazeny na interaktivní mapě výše. Data pocházejí z OpenStreetMap. Zadejte název města do vyhledávače a mapa se přiblíží k vašemu okolí."}},
+    {"@type":"Question","name":"Jak poznám že restaurace psy vítá?","acceptedAnswer":{"@type":"Answer","text":"Psí přátelská místa mají v OpenStreetMap tag dog=yes. V praxi doporučujeme místo vždy předem zavolat a ověřit aktuální pravidla, protože majitelé se mohou měnit."}},
+    {"@type":"Question","name":"Mohu vzít psa do hotelu v ČR?","acceptedAnswer":{"@type":"Answer","text":"Ano, v ČR existuje řada hotelů, penzionů a kempů, které psy vítají. Podmínky se liší - někde je pes zdarma, jinde se platí příplatek. Vždy si předem ověřte podmínky ubytování."}}
+  ]}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" />
+
+  <link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+<style>
+.article-hero, .page-wrap {--amber:#EB8B3C;--amber-dark:#c9701f;--brown:#5a3e1b;--brown-dark:#3b2a1a;--brown-deep:#1E0F07;--cream:#FAF6F0;--cream-dark:#f0e8d8;--muted:#8a7060;--border:#ddd0bc;}
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    /* FOOTER */
+    footer { background: #1E0F07; color: rgba(250,246,239,0.55); font-size: 0.85rem; }
+
+    
+
+    
+
+    
+    @media (max-width: 1024px) {
+  .footer-brand { grid-column: 1/-1; }
+}
+
+    /* HERO */
+    .article-hero{background:radial-gradient(ellipse 80% 60% at 50% 40%,#E8D5B0 0%,var(--cream) 70%);padding:4rem 1.5rem 3rem;text-align:center;position:relative;overflow:hidden;}
+    .article-hero::before{content:'🐾';position:absolute;font-size:14rem;opacity:.05;top:-2rem;right:-2rem;pointer-events:none;}
+    .article-category{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber);color:#fff;font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;margin-bottom:1.4rem;}
+    .article-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:900;line-height:1.1;color:var(--brown);max-width:760px;margin:0 auto 1.2rem;}
+    .article-hero h1 span{color:var(--amber);}
+    .article-meta{font-size:.85rem;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap;}
+
+    /* WRAP */
+    .page-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
+    .back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--amber);text-decoration:none;font-size:.85rem;font-weight:500;margin-bottom:2rem;}
+    .back-link:hover{text-decoration:underline;}
+    .article-intro{font-size:1.05rem;color:var(--brown);line-height:1.75;margin-bottom:2rem;}
+
+    /* LEGENDA TYPŮ */
+    .type-legend{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;}
+    .legend-item{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:var(--brown);font-weight:500;}
+    .legend-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;}
+
+    /* MAPA */
+    .map-section{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.5rem;margin-bottom:2.5rem;}
+    .map-controls{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+    .map-search-input{flex:1;min-width:160px;padding:9px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;font-family:'Inter',sans-serif;background:var(--cream);color:var(--brown-dark);outline:none;transition:border-color .2s;}
+    .map-search-input:focus{border-color:var(--amber);}
+    .map-btn{padding:9px 18px;border:none;border-radius:8px;font-size:14px;font-family:'Inter',sans-serif;font-weight:500;cursor:pointer;transition:background .2s,transform .15s;white-space:nowrap;}
+    .map-btn:active{transform:scale(.97);}
+    .map-btn-primary{background:var(--amber);color:#fff;}
+    .map-btn-primary:hover{background:var(--amber-dark);}
+    .map-btn-secondary{background:var(--brown);color:#fff;}
+    .map-btn-secondary:hover{background:var(--brown-dark);}
+    .map-filters{display:flex;gap:10px;margin-bottom:10px;flex-wrap:wrap;align-items:center;}
+    .map-filters-label{font-size:13px;color:var(--brown);font-weight:500;}
+    .filter-check{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--brown-dark);cursor:pointer;user-select:none;}
+    .filter-check input{accent-color:var(--amber);cursor:pointer;}
+    .count-badge{margin-left:auto;font-size:12px;background:var(--amber);color:#fff;padding:3px 12px;border-radius:20px;font-weight:500;white-space:nowrap;}
+    .map-wrap{position:relative;}
+    #map{width:100%;height:480px;border-radius:10px;border:1px solid var(--border);background:var(--cream);}
+    .map-hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(90,62,27,.85);color:#fff;font-size:12px;padding:5px 14px;border-radius:20px;pointer-events:none;white-space:nowrap;opacity:0;transition:opacity .3s;z-index:1000;}
+
+    /* INFO PANEL */
+    .info-panel{display:none;margin-top:12px;padding:14px 18px;background:var(--cream);border:1px solid var(--border);border-radius:10px;}
+    .info-panel-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+    .info-name{font-size:15px;font-weight:600;color:var(--brown-dark);margin-bottom:3px;}
+    .info-type-badge{display:inline-block;font-size:11px;font-weight:500;padding:2px 8px;border-radius:20px;margin-bottom:5px;}
+    .info-addr{font-size:13px;color:var(--brown);}
+    .info-tags{font-size:12px;color:var(--muted);margin-top:3px;}
+    .info-close{background:none;border:none;font-size:18px;cursor:pointer;color:var(--muted);padding:0;flex-shrink:0;line-height:1;}
+    .info-links{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+    .info-link{font-size:12px;color:var(--amber);text-decoration:none;font-weight:500;}
+    .info-link:hover{text-decoration:underline;}
+    .map-attribution{margin-top:8px;font-size:11px;color:var(--muted);text-align:right;}
+    .map-attribution a{color:var(--amber);text-decoration:none;}
+
+    /* OBSAH */
+    .info-box{background:#fff8ef;border-left:4px solid var(--amber);border-radius:0 10px 10px 0;padding:1.1rem 1.4rem;margin:1.5rem 0;font-size:.9rem;color:var(--brown);line-height:1.65;}
+    .info-box strong{color:var(--brown-dark);}
+    h2.section-h2{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--brown);margin:2.5rem 0 1rem;}
+    .tip-card{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.3rem 1.5rem;margin-bottom:1rem;}
+    .tip-number{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:900;color:var(--amber);line-height:1;min-width:2.5rem;}
+    .tip-content h3{font-size:1rem;font-weight:600;color:var(--brown-dark);margin-bottom:.35rem;}
+    .tip-content p{font-size:.9rem;color:var(--muted);line-height:1.6;}
+    .highlight-box{background:var(--brown);color:var(--cream);border-radius:14px;padding:2rem;margin:2rem 0;text-align:center;}
+    .highlight-box h3{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:#fff;margin-bottom:.6rem;}
+    .highlight-box p{font-size:.92rem;color:rgba(250,246,239,.8);margin-bottom:1.2rem;line-height:1.65;}
+    .highlight-box a{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber);color:#fff;font-size:.9rem;font-weight:600;padding:.7rem 1.6rem;border-radius:100px;text-decoration:none;transition:background .2s,transform .2s;}
+    .highlight-box a:hover{background:var(--amber-dark);transform:translateY(-2px);}
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:.6rem;overflow:hidden;background:#fff;}
+    .faq-item summary{list-style:none;padding:1rem 1.4rem;font-size:.95rem;font-weight:500;color:var(--brown-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;}
+    .faq-item summary::-webkit-details-marker{display:none;}
+    .faq-item summary::after{content:'+';font-size:1.3rem;color:var(--amber);font-weight:400;flex-shrink:0;}
+    .faq-item[open] summary::after{content:'−';}
+    .faq-item .faq-body{padding:0 1.4rem 1rem;font-size:.9rem;color:var(--muted);line-height:1.7;border-top:1px solid var(--border);}
+    .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem;}
+    .related-card{display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--border);border-radius:12px;padding:1rem 1.2rem;text-decoration:none;transition:border-color .2s,transform .2s;}
+    .related-card:hover{border-color:var(--amber);transform:translateY(-2px);}
+    .related-card-emoji{font-size:1.8rem;flex-shrink:0;}
+    .related-card h4{font-size:.88rem;font-weight:500;color:var(--brown-dark);line-height:1.3;margin-bottom:.2rem;}
+    .related-card span{font-size:.78rem;color:var(--amber);font-weight:500;}
+    footer{background:var(--brown-deep);color:rgba(250,246,239,.5);text-align:center;padding:2rem 1.5rem;font-size:.82rem;line-height:1.8;}
+    footer a{color:var(--amber);text-decoration:none;}
+    footer a:hover{text-decoration:underline;}
+
+    @media(max-width:640px){
+      .article-hero{padding:3rem 1.2rem 2rem;}
+      .page-wrap{padding:2rem 1.2rem 3rem;}
+      .tip-card{flex-direction:column;gap:.5rem;}
+      .tip-number{font-size:1.8rem;}
+      #map{height:360px;}
+      .map-section{padding:1rem;}
+      .map-filters{gap:6px;}
+    }
+  </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domů","item":"https://www.darekpropsa.cz/"},{"@type":"ListItem","position":2,"name":"Psí přátelská místa v ČR","item":"https://www.darekpropsa.cz/psi-pratelska-mista-v-cr.html"}]}
+</script>
+</head>
+<body>
+<!-- PROMO BAR -->
+<!--#include virtual="/partials/promo-bar.html" -->
+
+<!--#include virtual="/partials/header.html" -->
+<div class="article-hero">
+  <div class="article-category">🗺️ Interaktivní mapa</div>
+  <h1>Psí přátelská místa v ČR -<br><span>restaurace, kavárny, hotely</span></h1>
+  <div class="article-meta">
+    <span>🍽️ Restaurace & kavárny</span>
+    <span>🏨 Hotely & kempy</span>
+    <span>📍 Celá Česká republika</span>
+  </div>
+</div>
+
+<main class="page-wrap">
+  <a href="index.html" class="back-link">← Zpět na DárekProPsa.cz</a>
+
+  <p class="article-intro">
+    Plánujete výlet nebo dovolenou se psem? Díky interaktivní mapě najdete psí přátelské restaurace, kavárny, hotely a kempy po celé České republice. Místa jsou označena v OpenStreetMap jako přátelská pro psy - vždy doporučujeme předem zavolat a ověřit aktuální podmínky.
+  </p>
+
+  <div class="map-section">
+    <div class="map-controls">
+      <input type="text" id="search-input" class="map-search-input" placeholder="Hledat město nebo oblast..." />
+      <button id="search-btn" class="map-btn map-btn-primary">Hledat</button>
+      <button id="locate-btn" class="map-btn map-btn-secondary">📍 Moje poloha</button>
+    </div>
+    <div class="map-filters">
+      <span class="map-filters-label">Zobrazit:</span>
+      <label class="filter-check"><input type="checkbox" id="f-restaurant" checked> 🍽️ Restaurace</label>
+      <label class="filter-check"><input type="checkbox" id="f-cafe" checked> ☕ Kavárny</label>
+      <label class="filter-check"><input type="checkbox" id="f-bar" checked> 🍺 Bary & hospody</label>
+      <label class="filter-check"><input type="checkbox" id="f-hotel" checked> 🏨 Hotely</label>
+      <label class="filter-check"><input type="checkbox" id="f-camp" checked> ⛺ Kempy</label>
+      <span class="count-badge" id="count-badge">Načítám...</span>
+    </div>
+    <div class="map-wrap">
+      <div id="map"></div>
+      <div class="map-hint" id="map-hint">Klikni na mapu pro ovládání scrollem</div>
+    </div>
+    <div class="info-panel" id="info-panel">
+      <div class="info-panel-inner">
+        <div>
+          <div class="info-name" id="info-name"></div>
+          <div class="info-type-badge" id="info-type"></div>
+          <div class="info-addr" id="info-addr"></div>
+          <div class="info-tags" id="info-tags"></div>
+          <div class="info-links" id="info-links"></div>
+        </div>
+        <button class="info-close" id="info-close">✕</button>
+      </div>
+    </div>
+    <div class="map-attribution">
+      Data: <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">© OpenStreetMap</a> přispěvatelé · Overpass API · Místa označená jako dog=yes
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>💡 Tip:</strong> Data pocházejí z OpenStreetMap - ne všechna psí přátelská místa jsou tam zaznamenána. Pokud vaše oblíbené místo chybí, přidejte ho na <a href="https://www.openstreetmap.org" target="_blank" rel="noopener" style="color:var(--amber)">openstreetmap.org</a> zdarma. Vždy doporučujeme místo <strong>předem zavolat</strong> a ověřit aktuální podmínky.
+  </div>
+
+  <h2 class="section-h2">Jak cestovat se psem</h2>
+
+  <div class="tip-card">
+    <div class="tip-number">1</div>
+    <div class="tip-content">
+      <h3>Vždy zavolejte předem</h3>
+      <p>I když je místo označeno jako psí přátelské, podmínky se mohou lišit. Některé restaurace pustí psa pouze na zahrádku, jiné i dovnitř. Hotel může požadovat příplatek nebo mít omezení velikosti psa.</p>
+    </div>
+  </div>
+  <div class="tip-card">
+    <div class="tip-number">2</div>
+    <div class="tip-content">
+      <h3>Základní výbava na výlet</h3>
+      <p>Miska a voda jsou naprostá nutnost. K tomu přidejte náhradní vodítko, sáčky, oblíbenou hračku nebo pamlsky na zklidnění v novém prostředí. V létě nezapomeňte na ochranu před klíšťaty.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-mista-pes-pije-z-cestovni-lahve-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-mista-pes-pije-z-cestovni-lahve-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-mista-pes-pije-z-cestovni-lahve-1200.webp" width="1200" height="800" loading="lazy"
+       decoding="async" alt="Korgi pije vodu z cestovní láhve s výklopnou miskou u moře"></picture>
+  <figcaption><strong>Cestovní láhev s miskou patří do každé psí výbavy na výlet.</strong> Voda je nutnost, ať jedete k moři, nebo jen na odpolední procházku po městě.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+  <div class="tip-card">
+    <div class="tip-number">3</div>
+    <div class="tip-content">
+      <h3>Chování v restauraci</h3>
+      <p>Pes by měl být zvyklý na pobyt na veřejnosti. Nechte ho ulehnout pod stolem nebo u noh, mějte u sebe pamlsky pro zklidnění. Hlasité nebo agresivní chování komplikuje situaci pro všechny hosty.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-mista-pes-lezi-pod-stolem-v-kavarne-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-mista-pes-lezi-pod-stolem-v-kavarne-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-mista-pes-lezi-pod-stolem-v-kavarne-1200.webp" width="1200" height="800" loading="lazy"
+       decoding="async" alt="Pes klidně leží na podlaze pod dřevěným stolem v kavárně"></picture>
+  <figcaption><strong>Klidně uložený pod stolem - přesně takhle to má vypadat.</strong> Zvyklý pes na veřejnosti nikomu nepřekáží a majitel si v klidu vypije kávu.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+  <div class="tip-card">
+    <div class="tip-number">4</div>
+    <div class="tip-content">
+      <h3>Psí přátelský hotel - na co se ptát</h3>
+      <p>Ptejte se: Je pes povolen na pokoji? Je příplatek za psa? Jsou v okolí vhodné plochy pro venčení? Jsou v hotelu jiní psi? Tyto informace vám ušetří nepříjemná překvapení na místě.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-mista-pes-odpociva-na-posteli-v-hotelu-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-mista-pes-odpociva-na-posteli-v-hotelu-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-mista-pes-odpociva-na-posteli-v-hotelu-1200.webp" width="1200" height="800" loading="lazy"
+       decoding="async" alt="Pes odpočívá na posteli ve stylově zařízeném hotelovém pokoji"></picture>
+  <figcaption><strong>Ne každý hotel pustí psa na postel - zeptejte se předem.</strong> Podmínky se hotel od hotelu liší, ušetříte si tak nepříjemné překvapení na recepci.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+
+  <div class="highlight-box">
+    <h3>🎁 Odměňte psa za skvělé chování</h3>
+    <p>Pes se v restauraci choval vzorně? Zaslouží si odměnu. Balíček pamlsků a hraček přijde domů dřív než vy.</p>
+    <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=blog&utm_campaign=psi-mista-cta" target="_blank" rel="noopener">Vybrat balíček pro psa →</a>
+  </div>
+
+  <h2 class="section-h2">Nejčastější otázky</h2>
+
+  <details class="faq-item">
+    <summary>Smí pes do restaurace v ČR?</summary>
+    <div class="faq-body">Zákon v ČR výslovně nezakazuje vstup psů do restaurací - záleží výhradně na rozhodnutí provozovatele. Praxe je různá: některé restaurace psy vítají i uvnitř, jiné jen na zahrádce, další zcela zakazují. Vždy doporučujeme předem zavolat.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Odkud pocházejí data na mapě?</summary>
+    <div class="faq-body">Mapa čerpá z <strong>OpenStreetMap</strong> - open-source mapové databáze, do které přispívají dobrovolníci po celém světě. Zobrazujeme místa označená tagem <code>dog=yes</code>. Ne všechna psí přátelská místa jsou v databázi - pokud vaše oblíbené chybí, můžete ho snadno přidat.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Jak přidat psí přátelské místo na mapu?</summary>
+    <div class="faq-body">Vytvořte bezplatný účet na <a href="https://www.openstreetmap.org" target="_blank" rel="noopener" style="color:var(--amber)">openstreetmap.org</a> a přidejte nebo upravte místo s tagem <code>dog=yes</code>. Změna se na naší mapě projeví při příštím načtení stránky.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Je vstup se psem do hotelu v ČR běžný?</summary>
+    <div class="faq-body">Ano, stále více hotelů a penzionů v ČR psy vítá. Podmínky se ale liší - někde je pes zdarma, jinde se platí příplatek 100–500 Kč za noc. Doporučujeme vždy ověřit podmínky při rezervaci a zmínit, že přijedete se psem.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Co dělat když pes nechce ulehnout v restauraci?</summary>
+    <div class="faq-body">Pomohou oblíbené pamlsky nebo žvýkací pochoutka, která psa zaměstná na delší dobu. Zkuste si sednout blíže ke zdi nebo do rohu - pes bude méně stimulován okolním ruchem. Pokud je pes příliš neklidný, možná není ještě připraven na restaurační prostředí.</div>
+  </details>
+
+  <h2 class="section-h2">Mohlo by tě zajímat</h2>
+  <div class="related-grid">
+      <a href="/cestovani-se-psem.html" class="related-card"><div class="related-card-emoji">🧭</div><div><h4>Cestování se psem - rozcestník</h4><span>Doprava, místa i průvodci městy →</span></div></a>
+      <a href="/psi-parky-a-vybehy-v-cr.html" class="related-card">
+        <div class="related-card-emoji">🗺️</div>
+        <div><h4>Psí parky a výběhy v ČR</h4><span>Interaktivní mapa →</span></div>
+      </a>
+      <a href="/psi-utulky-v-cr-najdi-utulek-ve-svem-kraji.html" class="related-card">
+        <div class="related-card-emoji">🏠</div>
+        <div><h4>Útulky v ČR</h4><span>Najít útulek →</span></div>
+      </a>
+      <a href="/blog/pes-v-lete-co-pripravit-na-horko.html" class="related-card">
+        <div class="related-card-emoji">☀️</div>
+        <div><h4>Pes v létě</h4><span>Jak ho ochránit před horkem →</span></div>
+      </a>
+      <a href="/pruvodce-praha.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Prahou</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-brno.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Brnem</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-liberec.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Libercem</h4><span>Ještěd, Jizerky, výběhy →</span></div>
+      </a>
+      <a href="/pruvodce-ceske-budejovice.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Českými Budějovicemi</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-hradec-kralove.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Hradcem Králové</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-pardubice.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Pardubicemi</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-usti-nad-labem.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Ústím nad Labem</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/cestovani-se-psem-do-zahranici-2026.html" class="related-card">
+        <div class="related-card-emoji">✈️</div>
+        <div><h4>Cestování se psem do zahraničí</h4><span>Pas, očkování, pravidla →</span></div>
+      </a>
+</div>
+</main>
+
+<!--#include virtual="/partials/footer.html" -->
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js"></script>
+<script>
+// ── KONFIGURACE TYPŮ ──
+var TYPES = {
+  restaurant: { label: 'Restaurace', color: '#E8572A', emoji: '🍽️', badge: 'background:#fdeee8;color:#c0391a;' },
+  cafe:       { label: 'Kavárna',    color: '#8B5E3C', emoji: '☕', badge: 'background:#f5ede6;color:#6b3f1f;' },
+  bar:        { label: 'Bar & hospoda', color: '#5B8E5A', emoji: '🍺', badge: 'background:#eaf3ea;color:#3a6b39;' },
+  hotel:      { label: 'Hotel & pension', color: '#3A7BAF', emoji: '🏨', badge: 'background:#e8f2fb;color:#1f5a8c;' },
+  camp:       { label: 'Kemp',       color: '#7A8C6E', emoji: '⛺', badge: 'background:#eef2eb;color:#4d6042;' },
+};
+
+var map, markerLayer, allMarkers = [];
+
+function initMap() {
+  map = L.map('map', { center: [49.8, 15.5], zoom: 7, scrollWheelZoom: false });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap', maxZoom: 19
+  }).addTo(map);
+  markerLayer = L.layerGroup().addTo(map);
+
+  // Hint při scroll nad mapou
+  var hint = document.getElementById('map-hint');
+  var hintTimer;
+  map.on('click', function(){ map.scrollWheelZoom.enable(); });
+  map.on('mouseout', function(){ map.scrollWheelZoom.disable(); });
+  document.getElementById('map').addEventListener('wheel', function(){
+    if (!map.scrollWheelZoom._enabled) {
+      hint.style.opacity = '1';
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(function(){ hint.style.opacity = '0'; }, 1800);
+    }
+  });
+
+  loadData();
+}
+
+function makeIcon(type) {
+  var t = TYPES[type] || TYPES.restaurant;
+  return L.divIcon({
+    className: '',
+    html: '<div style="width:34px;height:34px;background:'+t.color+';border:2.5px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.25);">'+t.emoji+'</div>',
+    iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -20]
+  });
+}
+
+function detectType(tags) {
+  var a = tags.amenity || '', tu = tags.tourism || '';
+  if (a === 'restaurant') return 'restaurant';
+  if (a === 'cafe') return 'cafe';
+  if (a === 'bar' || a === 'pub' || a === 'biergarten') return 'bar';
+  if (tu === 'hotel' || tu === 'guest_house' || tu === 'hostel' || tu === 'motel') return 'hotel';
+  if (tu === 'camp_site' || tu === 'caravan_site') return 'camp';
+  return 'restaurant';
+}
+
+function filterKey(type) {
+  var map = { restaurant: 'f-restaurant', cafe: 'f-cafe', bar: 'f-bar', hotel: 'f-hotel', camp: 'f-camp' };
+  return map[type] || 'f-restaurant';
+}
+
+function loadData() {
+  document.getElementById('count-badge').textContent = 'Načítám...';
+
+  // Overpass dotaz - všechna místa s dog=yes v ČR
+  var q = '[out:json][timeout:40];(' +
+    'node["amenity"~"restaurant|cafe|bar|pub|biergarten"]["dog"="yes"](48.5,12.0,51.1,18.9);' +
+    'way["amenity"~"restaurant|cafe|bar|pub|biergarten"]["dog"="yes"](48.5,12.0,51.1,18.9);' +
+    'node["tourism"~"hotel|guest_house|hostel|motel|camp_site|caravan_site"]["dog"="yes"](48.5,12.0,51.1,18.9);' +
+    'way["tourism"~"hotel|guest_house|hostel|motel|camp_site|caravan_site"]["dog"="yes"](48.5,12.0,51.1,18.9);' +
+    ');out center;';
+
+  fetch('https://overpass-api.de/api/interpreter', {
+    method: 'POST', body: 'data=' + encodeURIComponent(q)
+  })
+  .then(function(r){ return r.json(); })
+  .then(function(data){
+    allMarkers = [];
+    markerLayer.clearLayers();
+
+    data.elements.forEach(function(el) {
+      var lat = el.lat || (el.center && el.center.lat);
+      var lng = el.lon || (el.center && el.center.lon);
+      if (!lat || !lng) return;
+
+      var tags = el.tags || {};
+      var type = detectType(tags);
+      var t = TYPES[type];
+      var name = tags.name || tags['name:cs'] || t.label;
+      var addr = [tags['addr:street'], tags['addr:housenumber'], tags['addr:city']].filter(Boolean).join(' ');
+      var extras = [];
+      if (tags['dog:chairs'] === 'yes' || tags.outdoor_seating === 'yes') extras.push('Venkovní sezení');
+      if (tags.wheelchair === 'yes') extras.push('Bezbariérový');
+      if (tags.opening_hours) extras.push(tags.opening_hours);
+      if (tags.phone) extras.push(tags.phone);
+      var website = tags.website || tags['contact:website'] || '';
+
+      var d = { lat, lng, name, type, addr, extras, website, osmId: el.id, osmType: el.type };
+      var marker = L.marker([lat, lng], { icon: makeIcon(type) });
+      marker.on('click', function(){ showInfo(d); });
+      allMarkers.push({ marker, type });
+    });
+
+    renderMarkers();
+  })
+  .catch(function(){
+    document.getElementById('count-badge').textContent = 'Chyba načítání';
+  });
+}
+
+function renderMarkers() {
+  var filters = {
+    restaurant: document.getElementById('f-restaurant').checked,
+    cafe: document.getElementById('f-cafe').checked,
+    bar: document.getElementById('f-bar').checked,
+    hotel: document.getElementById('f-hotel').checked,
+    camp: document.getElementById('f-camp').checked,
+  };
+  markerLayer.clearLayers();
+  var n = 0;
+  allMarkers.forEach(function(item){
+    if (filters[item.type]) { item.marker.addTo(markerLayer); n++; }
+  });
+  document.getElementById('count-badge').textContent = n + ' míst';
+}
+
+function showInfo(d) {
+  var t = TYPES[d.type];
+  document.getElementById('info-name').textContent = d.name;
+  document.getElementById('info-type').textContent = t.emoji + ' ' + t.label;
+  document.getElementById('info-type').style.cssText = 'display:inline-block;font-size:11px;font-weight:500;padding:2px 8px;border-radius:20px;margin-bottom:5px;' + t.badge;
+  document.getElementById('info-addr').textContent = d.addr || '';
+  document.getElementById('info-tags').textContent = d.extras.join(' · ');
+
+  var links = '<a class="info-link" href="https://www.openstreetmap.org/'+d.osmType+'/'+d.osmId+'" target="_blank" rel="noopener">Zobrazit v OSM →</a>';
+  if (d.website) links += ' <a class="info-link" href="'+d.website+'" target="_blank" rel="noopener">Web →</a>';
+  document.getElementById('info-links').innerHTML = links;
+
+  document.getElementById('info-panel').style.display = 'block';
+  map.setView([d.lat, d.lng], 15);
+  document.getElementById('info-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+document.getElementById('info-close').onclick = function(){ document.getElementById('info-panel').style.display = 'none'; };
+['f-restaurant','f-cafe','f-bar','f-hotel','f-camp'].forEach(function(id){
+  document.getElementById(id).onchange = renderMarkers;
+});
+
+document.getElementById('locate-btn').onclick = function(){
+  if (!navigator.geolocation) return;
+  navigator.geolocation.getCurrentPosition(function(p){ map.setView([p.coords.latitude, p.coords.longitude], 13); });
+};
+
+document.getElementById('search-btn').onclick = function(){
+  var q = document.getElementById('search-input').value.trim();
+  if (!q) return;
+  fetch('https://nominatim.openstreetmap.org/search?q='+encodeURIComponent(q+', Česká republika')+'&format=json&limit=1&accept-language=cs')
+    .then(function(r){ return r.json(); })
+    .then(function(data){ if (data.length) map.setView([parseFloat(data[0].lat), parseFloat(data[0].lon)], 13); });
+};
+document.getElementById('search-input').onkeydown = function(e){ if(e.key==='Enter') document.getElementById('search-btn').click(); };
+
+function waitForL(cb){ if(window.L && window.L.map) cb(); else setTimeout(function(){ waitForL(cb); }, 80); }
+waitForL(initMap);
+</script>
+<script>
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn => {
+    btn.addEventListener('click', e => { e.stopPropagation(); const grp = btn.closest('.nav-group'); const isOpen = grp.classList.contains('open'); document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); if (!isOpen) grp.classList.add('open'); });
+  });
+  document.addEventListener('click', () => { document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); });
+  (function(){ const burger=document.getElementById('burger'),drawer=document.getElementById('mob-drawer'); if(!burger||!drawer)return; burger.addEventListener('click',e=>{e.stopPropagation();const open=!drawer.classList.contains('open');burger.classList.toggle('open',open);drawer.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);}); drawer.querySelectorAll('.mob-section-head[type="button"]').forEach(btn=>{btn.addEventListener('click',()=>{const sec=btn.closest('.mob-section'),isOpen=sec.classList.contains('open');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));if(!isOpen)sec.classList.add('open');});}); document.addEventListener('click',()=>{burger.classList.remove('open');drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));}); drawer.addEventListener('click',e=>e.stopPropagation()); })();
+</script>
+</body>
+</html>

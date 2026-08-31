@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psí parky a výběhy v ČR - mapa | DárekProPsa.cz</title>
+  <meta name="description" content="Interaktivní mapa psích parků, výběhů a volných ploch pro psy v celé České republice. Najdi nejbližší výběh ve svém městě - Praha, Brno, Ostrava a další." />
+  <link rel="canonical" href="https://www.darekpropsa.cz/psi-parky-a-vybehy-v-cr.html" />
+  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+
+  <meta property="og:title" content="Psí parky a výběhy v ČR - interaktivní mapa" />
+  <meta property="og:description" content="Najdi psí park nebo výběh ve svém okolí. Data z OpenStreetMap, celá ČR." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.darekpropsa.cz/psi-parky-a-vybehy-v-cr.html" />
+  <meta property="og:image" content="https://www.darekpropsa.cz/assets/img/og/psi-parky-a-vybehy-v-cr.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Psí parky a výběhy v ČR - najdi místo ve svém okolí" />
+  <meta name="twitter:image" content="https://www.darekpropsa.cz/assets/img/og/psi-parky-a-vybehy-v-cr.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebPage", "name": "Psí parky a výběhy v ČR - interaktivní mapa", "description": "Interaktivní mapa psích parků a výběhů v České republice", "url": "https://www.darekpropsa.cz/psi-parky-a-vybehy-v-cr.html", "publisher": {"@type": "Organization", "name": "DárekProPsa.cz"}, "inLanguage": "cs", "author": {"@type": "Organization", "name": "DárekProPsa.cz"}, "dateModified": "2026-05-04", "datePublished": "2026-05-04", "image": ["https://www.darekpropsa.cz/assets/img/og/psi-parky-a-vybehy-v-cr.png", "https://www.darekpropsa.cz/assets/img/clanky/psi-parky-pes-bezi-volne-bez-voditka-1200.webp", "https://www.darekpropsa.cz/assets/img/clanky/psi-parky-psi-socializace-ve-vybehu-1200.webp", "https://www.darekpropsa.cz/assets/img/clanky/psi-parky-pes-zkouma-s-mickem-ve-vybehu-1200.webp"]}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kde najdu psí parky v ČR?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Psí parky a výběhy v ČR jsou zobrazeny na interaktivní mapě výše. Data pocházejí z OpenStreetMap a zahrnují stovky míst po celé republice - od Prahy přes Brno až po menší města." }
+      },
+      {
+        "@type": "Question",
+        "name": "Jsou psí parky v ČR zdarma?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Většina psích parků a výběhů v ČR je zdarma a volně přístupná. Provozují je zpravidla obce nebo městské části. Detail každého místa zobrazuje dostupné informace včetně případného vstupného." }
+      },
+      {
+        "@type": "Question",
+        "name": "Jak přidat psí park na mapu?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Mapa čerpá data z OpenStreetMap - open-source projektu, do kterého může přispívat kdokoliv. Na openstreetmap.org si vytvoříš účet zdarma a přidáš nové místo s tagem leisure=dog_park." }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6423NX43L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-E6423NX43L');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+<style>
+.article-hero, .page-wrap {--amber:#EB8B3C;--amber-dark:#c9701f;--brown:#5a3e1b;--brown-dark:#3b2a1a;--brown-deep:#1E0F07;--cream:#FAF6F0;--cream-dark:#f0e8d8;--muted:#8a7060;--border:#ddd0bc;}
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    /* FOOTER */
+    footer { background: #1E0F07; color: rgba(250,246,239,0.55); font-size: 0.85rem; }
+
+    
+
+    
+
+    
+    @media (max-width: 1024px) {
+  .footer-brand { grid-column: 1/-1; }
+}
+
+    /* ── HERO ── */
+    .article-hero {
+      background: radial-gradient(ellipse 80% 60% at 50% 40%, #E8D5B0 0%, var(--cream) 70%);
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .article-hero::before {
+      content: '🐾';
+      position: absolute;
+      font-size: 14rem;
+      opacity: 0.05;
+      top: -2rem; right: -2rem;
+      pointer-events: none;
+    }
+    .article-category {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--amber);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 1.4rem;
+    }
+    .article-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--brown);
+      max-width: 760px;
+      margin: 0 auto 1.2rem;
+    }
+    .article-hero h1 span { color: var(--amber); }
+    .article-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    /* ── MAIN WRAP ── */
+    .page-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--amber);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 2rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    .article-intro {
+      font-size: 1.05rem;
+      color: var(--brown);
+      line-height: 1.75;
+      margin-bottom: 2rem;
+    }
+
+    /* ── MAP SECTION ── */
+    .map-section {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .map-controls {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .map-search-input {
+      flex: 1;
+      min-width: 160px;
+      padding: 9px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--brown-dark);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .map-search-input:focus { border-color: var(--amber); }
+    .map-btn {
+      padding: 9px 18px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+    .map-btn:active { transform: scale(0.97); }
+    .map-btn-primary { background: var(--amber); color: #fff; }
+    .map-btn-primary:hover { background: var(--amber-dark); }
+    .map-btn-secondary { background: var(--brown); color: #fff; }
+    .map-btn-secondary:hover { background: var(--brown-dark); }
+
+    .map-filters {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .map-filters-label {
+      font-size: 13px;
+      color: var(--brown);
+      font-weight: 500;
+    }
+    .filter-check {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      color: var(--brown-dark);
+      cursor: pointer;
+      user-select: none;
+    }
+    .filter-check input { accent-color: var(--amber); cursor: pointer; }
+    .count-badge {
+      margin-left: auto;
+      font-size: 12px;
+      background: var(--amber);
+      color: #fff;
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .map-wrap { position: relative; }
+    #map {
+      width: 100%;
+      height: 460px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--cream);
+    }
+    .map-hint {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(90,62,27,0.85);
+      color: #fff;
+      font-size: 12px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      pointer-events: none;
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity 0.3s;
+      z-index: 1000;
+    }
+
+    /* Info panel */
+    .info-panel {
+      display: none;
+      margin-top: 12px;
+      padding: 14px 18px;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .info-panel-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .info-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--brown-dark);
+      margin-bottom: 3px;
+    }
+    .info-type-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      background: var(--amber);
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-bottom: 5px;
+    }
+    .info-addr { font-size: 13px; color: var(--brown); margin-bottom: 3px; }
+    .info-tags { font-size: 12px; color: var(--muted); }
+    .info-close {
+      background: none;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+      color: var(--muted);
+      padding: 0;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .info-osm-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--amber);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .info-osm-link:hover { text-decoration: underline; }
+    .map-attribution {
+      margin-top: 8px;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: right;
+    }
+    .map-attribution a { color: var(--amber); text-decoration: none; }
+
+    /* ── TIP CARDS ── */
+    .tip-card {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1rem;
+    }
+    .tip-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--amber);
+      line-height: 1;
+      min-width: 2.5rem;
+    }
+    .tip-content h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brown-dark);
+      margin-bottom: 0.35rem;
+    }
+    .tip-content p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ── INFO BOX ── */
+    .info-box {
+      background: #fff8ef;
+      border-left: 4px solid var(--amber);
+      border-radius: 0 10px 10px 0;
+      padding: 1.1rem 1.4rem;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+      color: var(--brown);
+      line-height: 1.65;
+    }
+    .info-box strong { color: var(--brown-dark); }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight-box {
+      background: var(--brown);
+      color: var(--cream);
+      border-radius: 14px;
+      padding: 2rem 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .highlight-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.6rem;
+    }
+    .highlight-box p {
+      font-size: 0.92rem;
+      color: rgba(250,246,239,0.8);
+      margin-bottom: 1.2rem;
+      line-height: 1.65;
+    }
+    .highlight-box a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--amber);
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.7rem 1.6rem;
+      border-radius: 100px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .highlight-box a:hover { background: var(--amber-dark); transform: translateY(-2px); }
+
+    /* ── FAQ ── */
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin: 2.5rem 0 1rem;
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 0.6rem;
+      overflow: hidden;
+      background: #fff;
+    }
+    .faq-item summary {
+      list-style: none;
+      padding: 1rem 1.4rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--brown-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+';
+      font-size: 1.3rem;
+      color: var(--amber);
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item .faq-body {
+      padding: 0 1.4rem 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── RELATED ── */
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .related-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .related-card:hover { border-color: var(--amber); transform: translateY(-2px); }
+    .related-card-emoji { font-size: 1.8rem; flex-shrink: 0; }
+    .related-card h4 {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--brown-dark);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+    .related-card span {
+      font-size: 0.78rem;
+      color: var(--amber);
+      font-weight: 500;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #1E0F07;
+      color: rgba(250,246,239,0.5);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.82rem;
+      line-height: 1.8;
+    }
+    footer a { color: var(--amber); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 640px) {
+      .article-hero { padding: 3rem 1.2rem 2rem; }
+      .page-wrap { padding: 2rem 1.2rem 3rem; }
+      .tip-card { flex-direction: column; gap: 0.5rem; padding: 1.2rem; }
+      .tip-number { font-size: 1.8rem; }
+      .topbar-logo { font-size: 0.9rem; }
+      #map { height: 340px; }
+      .map-section { padding: 1rem; }
+    }
+
+    /* Leaflet overrides */
+    .leaflet-popup-content-wrapper {
+      border-radius: 10px !important;
+      font-family: 'Inter', sans-serif !important;
+    }
+  </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domů","item":"https://www.darekpropsa.cz/"},{"@type":"ListItem","position":2,"name":"Psí parky a výběhy v ČR","item":"https://www.darekpropsa.cz/psi-parky-a-vybehy-v-cr.html"}]}
+</script>
+</head>
+<body>
+<!-- PROMO BAR -->
+<!--#include virtual="/partials/promo-bar.html" -->
+
+<!-- TOPBAR -->
+<!--#include virtual="/partials/header.html" -->
+<!-- HERO -->
+<div class="article-hero">
+  <div class="article-category">🗺️ Interaktivní mapa</div>
+  <h1>Psí parky a výběhy v ČR -<br><span>najdi místo ve svém okolí</span></h1>
+  <div class="article-meta">
+    <span>📍 Data z OpenStreetMap</span>
+    <span>🐾 Celá Česká republika</span>
+    <span>🔍 Hledej podle města</span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="page-wrap">
+
+  <a href="index.html" class="back-link">← Zpět na DárekProPsa.cz</a>
+
+  <p class="article-intro">
+    Víš, kde je nejbližší psí výběh od tvého domu? Díky interaktivní mapě to zjistíš za vteřinu. Zobrazujeme psí parky, volné výběhy a psí pláže po celé České republice - data pocházejí z OpenStreetMap, největší open-source mapové databáze světa.
+  </p>
+
+  <!-- MAP -->
+  <div class="map-section">
+    <div class="map-controls">
+      <input type="text" id="search-input" class="map-search-input" placeholder="Hledat město nebo oblast..." />
+      <button id="search-btn" class="map-btn map-btn-primary">Hledat</button>
+      <button id="locate-btn" class="map-btn map-btn-secondary">📍 Moje poloha</button>
+    </div>
+    <div class="map-filters">
+      <span class="map-filters-label">Zobrazit:</span>
+      <label class="filter-check"><input type="checkbox" id="filter-park" checked> 🐕 Psí parky</label>
+      <label class="filter-check"><input type="checkbox" id="filter-area" checked> 🐾 Volné výběhy</label>
+      <span class="count-badge" id="count-badge">Načítám...</span>
+    </div>
+    <div class="map-wrap">
+      <div id="map"></div>
+      <div class="map-hint" id="map-hint">Klikni na mapu pro ovládání scrollem</div>
+    </div>
+    <div class="info-panel" id="info-panel">
+      <div class="info-panel-inner">
+        <div>
+          <div class="info-name" id="info-name"></div>
+          <div class="info-type-badge" id="info-type"></div>
+          <div class="info-addr" id="info-addr"></div>
+          <div class="info-tags" id="info-tags"></div>
+          <a class="info-osm-link" id="info-osm" href="#" target="_blank" rel="noopener">Zobrazit v OpenStreetMap →</a>
+        </div>
+        <button class="info-close" id="info-close">✕</button>
+      </div>
+    </div>
+    <div class="map-attribution">
+      Data: <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">© OpenStreetMap</a> přispěvatelé · Načítáno přes Overpass API
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>Tip:</strong> Klikni na libovolný špendlík na mapě a zobrazí se detail místa - název, adresa, povrch, osvětlení i odkaz na OpenStreetMap. Tlačítkem <strong>📍 Moje poloha</strong> se mapa automaticky přiblíží k tobě.
+  </div>
+
+  <h2>Proč chodit s psem na výběh?</h2>
+
+  <div class="tip-card">
+    <div class="tip-number">1</div>
+    <div class="tip-content">
+      <h3>Volný pohyb bez vodítka</h3>
+      <p>Pes si může naplno vyběhat, prozkoumat nové vůně a uvolnit energii. Pro aktivní plemena (border kolie, labradorky, belgičáci) je to naprostá nutnost.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-parky-pes-bezi-volne-bez-voditka-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-parky-pes-bezi-volne-bez-voditka-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-parky-pes-bezi-volne-bez-voditka-1200.webp" width="1200" height="799" loading="lazy"
+       decoding="async" alt="Pes běží volně bez vodítka v oploceném travnatém výběhu"></picture>
+  <figcaption><strong>Oplocený výběh je jediné legální místo pro volný pohyb bez vodítka mimo vlastní pozemek.</strong> Pes si tu může naplno vyběhat energii.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+  <div class="tip-card">
+    <div class="tip-number">2</div>
+    <div class="tip-content">
+      <h3>Socializace s jinými psy</h3>
+      <p>Psí parky jsou skvělé místo pro učení psí etikety. Pravidelný kontakt s jinými psy snižuje reaktivitu a pomáhá štěňatům i dospělým psům být klidnějšími.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-parky-psi-socializace-ve-vybehu-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-parky-psi-socializace-ve-vybehu-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-parky-psi-socializace-ve-vybehu-1200.webp" width="1200" height="800" loading="lazy"
+       decoding="async" alt="Tři psi různých plemen se očichávají a komunikují u branky oploceného výběhu"></picture>
+  <figcaption><strong>Pravidelný kontakt s jinými psy učí psí etiketu.</strong> Výběhy jsou přirozené místo, kde si štěňata i dospělí psi trénují sociální dovednosti.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+  <div class="tip-card">
+    <div class="tip-number">3</div>
+    <div class="tip-content">
+      <h3>Mentální stimulace</h3>
+      <p>Nové prostředí, nové vůně, nová hra - to vše je pro psí mozek stejně důležité jako fyzická zátěž. Unavený pes je spokojený pes.</p>
+    </div>
+  </div>
+  <figure class="article-figure"><picture>
+  <source media="(max-width: 640px)" srcset="/assets/img/clanky/psi-parky-pes-zkouma-s-mickem-ve-vybehu-600.webp" type="image/webp">
+  <source srcset="/assets/img/clanky/psi-parky-pes-zkouma-s-mickem-ve-vybehu-1200.webp" type="image/webp">
+  <img src="/assets/img/clanky/psi-parky-pes-zkouma-s-mickem-ve-vybehu-1200.webp" width="1200" height="800" loading="lazy"
+       decoding="async" alt="Pes běží s míčkem v tlamě po cestičce oploceného výběhu mezi stromy"></picture>
+  <figcaption><strong>Nové prostředí zaměstná psí hlavu stejně jako tělo.</strong> Jiné pachy, cestičky a podněty jsou pro psa stejně důležité jako samotný pohyb.<span
+  class="fig-credit">Foto: Pexels</span></figcaption></figure>
+
+  <div class="highlight-box">
+    <h3>🎁 Odměň svého psa po výběhu</h3>
+    <p>Výběh je dřina - pro psa i pro tebe. Dej mu po návratu to nejlepší: balíček plný pamlsků a hraček, vybraných přímo pro radost vašeho psího kamaráda.</p>
+    <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=blog&utm_campaign=psi-parky-cta" target="_blank" rel="noopener">Vybrat balíček pro psa →</a>
+  </div>
+
+  <h2>Nejčastější otázky</h2>
+
+  <details class="faq-item">
+    <summary>Jsou psí parky v ČR zdarma?</summary>
+    <div class="faq-body">Ano, drtivá většina psích parků a výběhů v ČR je zdarma a volně přístupná. Provozují je obvykle obce nebo městské části. Případné vstupné nebo jiné podmínky jsou uvedeny v detailu konkrétního místa.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Odkud pocházejí data na mapě?</summary>
+    <div class="faq-body">Mapa čerpá z <strong>OpenStreetMap</strong> - největší open-source mapové databáze světa, do které přispívají dobrovolníci po celém světě. Data jsou aktualizována průběžně a jsou k dispozici zdarma pro nekomerční použití.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Jak přidat chybějící výběh na mapu?</summary>
+    <div class="faq-body">Stačí si vytvořit bezplatný účet na <a href="https://www.openstreetmap.org" target="_blank" rel="noopener" style="color: var(--amber);">openstreetmap.org</a> a přidat nové místo s tagem <code>leisure=dog_park</code>. Změna se na naší mapě projeví při příštím načtení stránky.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Kde je v Praze nejvíc psích parků?</summary>
+    <div class="faq-body">Praha má výběhy téměř v každé části - hodně jich najdeš na Praze 6 (Dejvice, Bubeneč), Praze 2 (Vinohrady) nebo Praze 5 (Smíchov). Zadej "Praha" do vyhledávacího pole a mapa ti je všechny ukáže.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Co s sebou vzít na psí park?</summary>
+    <div class="faq-body">Nezbytné jsou sáčky na exkrementy, miska a voda (zvláště v létě) a pamlsky pro odměňování. V místech s více psy se hodí mít psa čitelně označeného - jmenovkou na obojku nebo vestičkou.</div>
+  </details>
+
+  <h2>Mohlo by tě zajímat</h2>
+  <div class="related-grid">
+      <a href="/cestovani-se-psem.html" class="related-card"><div class="related-card-emoji">🧭</div><div><h4>Cestování se psem - rozcestník</h4><span>Doprava, místa i průvodci městy →</span></div></a>
+      <a href="/psi-utulky-v-cr-najdi-utulek-ve-svem-kraji.html" class="related-card">
+        <div class="related-card-emoji">🏠</div>
+        <div><h4>Útulky v ČR</h4><span>Najít útulek →</span></div>
+      </a>
+      <a href="/psi-pratelska-mista-v-cr.html" class="related-card">
+        <div class="related-card-emoji">🍽️</div>
+        <div><h4>Psí přátelská místa v ČR</h4><span>Restaurace a hotely →</span></div>
+      </a>
+      <a href="/blog/pes-v-lete-co-pripravit-na-horko.html" class="related-card">
+        <div class="related-card-emoji">☀️</div>
+        <div><h4>Pes v létě</h4><span>Jak ho ochránit před horkem →</span></div>
+      </a>
+      <a href="/pruvodce-praha.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Prahou</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-brno.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Brnem</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-liberec.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Libercem</h4><span>Ještěd, Jizerky, výběhy →</span></div>
+      </a>
+      <a href="/pruvodce-ceske-budejovice.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Českými Budějovicemi</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-hradec-kralove.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Hradcem Králové</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-pardubice.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Pardubicemi</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/pruvodce-usti-nad-labem.html" class="related-card">
+        <div class="related-card-emoji">🏙️</div>
+        <div><h4>Psí průvodce Ústím nad Labem</h4><span>Výběhy, restaurace, výlety →</span></div>
+      </a>
+      <a href="/agility-pro-psy.html" class="related-card">
+        <div class="related-card-emoji">🏆</div>
+        <div><h4>Agility pro psy</h4><span>Jak začít, překážky, závody →</span></div>
+      </a>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<!--#include virtual="/partials/footer.html" -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var map, allMarkers = [], markerLayer;
+
+function initMap() {
+  map = L.map('map', { center: [49.8, 15.5], zoom: 7, zoomControl: true, scrollWheelZoom: false });
+  map.on('click', function() { map.scrollWheelZoom.enable(); });
+  map.on('mouseout', function() { map.scrollWheelZoom.disable(); });
+
+  var hint = document.getElementById('map-hint');
+  var hintTimer;
+  document.getElementById('map').addEventListener('wheel', function() {
+    if (!map.scrollWheelZoom._enabled) {
+      hint.style.opacity = '1';
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(function(){ hint.style.opacity = '0'; }, 1800);
+    }
+  });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    maxZoom: 19
+  }).addTo(map);
+  markerLayer = L.layerGroup().addTo(map);
+  loadParks();
+}
+
+function makeIcon(type) {
+  var bg = type === 'park' ? '#EB8B3C' : '#5a3e1b';
+  var emoji = type === 'park' ? '🐕' : '🐾';
+  return L.divIcon({
+    className: '',
+    html: '<div style="width:34px;height:34px;background:' + bg + ';border:2.5px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:0 2px 6px rgba(0,0,0,0.25);">' + emoji + '</div>',
+    iconSize: [34, 34],
+    iconAnchor: [17, 17],
+    popupAnchor: [0, -20]
+  });
+}
+
+function detectType(tags) {
+  return (tags.leisure === 'dog_park' || tags.amenity === 'dog_park') ? 'park' : 'area';
+}
+
+function typeLabel(type) {
+  return type === 'park' ? 'Psí park / výběh' : 'Volná plocha pro psy';
+}
+
+function loadParks() {
+  var q = '[out:json][timeout:30];(node["leisure"="dog_park"](48.5,12.0,51.1,18.9);way["leisure"="dog_park"](48.5,12.0,51.1,18.9);node["amenity"="dog_park"](48.5,12.0,51.1,18.9);way["amenity"="dog_park"](48.5,12.0,51.1,18.9););out center;';
+  document.getElementById('count-badge').textContent = 'Načítám...';
+  fetch('https://overpass-api.de/api/interpreter', { method: 'POST', body: 'data=' + encodeURIComponent(q) })
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      allMarkers = [];
+      markerLayer.clearLayers();
+      data.elements.forEach(function(el) {
+        var lat = el.lat || (el.center && el.center.lat);
+        var lng = el.lon || (el.center && el.center.lon);
+        if (!lat || !lng) return;
+        var tags = el.tags || {};
+        var type = detectType(tags);
+        var name = tags.name || tags['name:cs'] || 'Psí výběh';
+        var addr = [tags['addr:street'], tags['addr:city']].filter(Boolean).join(', ');
+        var extras = [];
+        if (tags.fee === 'no' || tags.fee === 'free') extras.push('Zdarma');
+        if (tags.opening_hours) extras.push('Otevírací doba: ' + tags.opening_hours);
+        if (tags.surface) extras.push('Povrch: ' + tags.surface);
+        if (tags.lit === 'yes') extras.push('Osvětlení');
+        if (tags.operator) extras.push('Provozovatel: ' + tags.operator);
+        var marker = L.marker([lat, lng], { icon: makeIcon(type) });
+        marker._info = { lat: lat, lng: lng, name: name, type: type, addr: addr, extras: extras, osmId: el.id, osmType: el.type };
+        marker.on('click', function() { showInfo(this._info); });
+        allMarkers.push({ marker: marker, type: type });
+      });
+      renderMarkers();
+    })
+    .catch(function() {
+      document.getElementById('count-badge').textContent = 'Chyba načítání';
+    });
+}
+
+function renderMarkers() {
+  var showPark = document.getElementById('filter-park').checked;
+  var showArea = document.getElementById('filter-area').checked;
+  markerLayer.clearLayers();
+  var n = 0;
+  allMarkers.forEach(function(item) {
+    var show = (item.type === 'park' && showPark) || (item.type === 'area' && showArea);
+    if (show) { item.marker.addTo(markerLayer); n++; }
+  });
+  document.getElementById('count-badge').textContent = n + ' míst';
+}
+
+function showInfo(d) {
+  document.getElementById('info-name').textContent = d.name;
+  document.getElementById('info-type').textContent = typeLabel(d.type);
+  document.getElementById('info-addr').textContent = d.addr || '';
+  document.getElementById('info-tags').textContent = d.extras.join(' · ');
+  document.getElementById('info-osm').href = 'https://www.openstreetmap.org/' + d.osmType + '/' + d.osmId;
+  document.getElementById('info-panel').style.display = 'block';
+  map.setView([d.lat, d.lng], 15);
+  document.getElementById('info-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+document.getElementById('info-close').onclick = function() {
+  document.getElementById('info-panel').style.display = 'none';
+};
+document.getElementById('filter-park').onchange = renderMarkers;
+document.getElementById('filter-area').onchange = renderMarkers;
+
+document.getElementById('locate-btn').onclick = function() {
+  if (!navigator.geolocation) return alert('Geolokace není dostupná.');
+  navigator.geolocation.getCurrentPosition(function(pos) {
+    map.setView([pos.coords.latitude, pos.coords.longitude], 13);
+  }, function() {
+    alert('Nepodařilo se získat polohu.');
+  });
+};
+
+document.getElementById('search-btn').onclick = function() {
+  var q = document.getElementById('search-input').value.trim();
+  if (!q) return;
+  fetch('https://nominatim.openstreetmap.org/search?q=' + encodeURIComponent(q + ', Česká republika') + '&format=json&limit=1&accept-language=cs')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      if (data.length > 0) map.setView([parseFloat(data[0].lat), parseFloat(data[0].lon)], 13);
+      else alert('Místo nenalezeno. Zkus jiný název.');
+    });
+};
+
+document.getElementById('search-input').onkeydown = function(e) {
+  if (e.key === 'Enter') document.getElementById('search-btn').click();
+};
+
+initMap();
+</script>
+
+<script>
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn => {
+    btn.addEventListener('click', e => { e.stopPropagation(); const grp = btn.closest('.nav-group'); const isOpen = grp.classList.contains('open'); document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); if (!isOpen) grp.classList.add('open'); });
+  });
+  document.addEventListener('click', () => { document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); });
+  (function(){ const burger=document.getElementById('burger'),drawer=document.getElementById('mob-drawer'); if(!burger||!drawer)return; burger.addEventListener('click',e=>{e.stopPropagation();const open=!drawer.classList.contains('open');burger.classList.toggle('open',open);drawer.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);}); drawer.querySelectorAll('.mob-section-head[type="button"]').forEach(btn=>{btn.addEventListener('click',()=>{const sec=btn.closest('.mob-section'),isOpen=sec.classList.contains('open');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));if(!isOpen)sec.classList.add('open');});}); document.addEventListener('click',()=>{burger.classList.remove('open');drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));}); drawer.addEventListener('click',e=>e.stopPropagation()); })();
+</script>
+</body>
+</html>

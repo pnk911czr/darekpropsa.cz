@@ -1,0 +1,393 @@
+/* DárekProPsa.cz — sdílené styly (hlavička, promo bar, navigace, mobilní menu, patička)
+   Extrahováno z duplicitních inline <style> bloků na všech stránkách. */
+
+/* — Base reset & proměnné — */
+:root {
+  --cream: #FAF6EF;
+  --cream-2: #F6F0E4;
+  --warm: #F2E8D5;
+  --sand: #EBDFC8;
+  --brown: #3B2314;
+  --brown-2: #5A3E1B;
+  --ink: #2A1A0E;
+  --amber: #C8742A;
+  --amber-light: #E8943A;
+  --amber-soft: rgba(200,116,42,0.10);
+  --sage: #7A8C6E;
+  --muted: #8B7355;
+  --line: rgba(59,35,20,0.09);
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --shadow-sm: 0 2px 8px rgba(59,35,20,0.06);
+  --shadow-md: 0 6px 24px rgba(59,35,20,0.10);
+  --shadow-lg: 0 20px 50px rgba(59,35,20,0.14);
+  --font-d: 'Playfair Display', serif;
+  --font-b: 'DM Sans', sans-serif;
+
+  /* Doplňkové proměnné používané v hlavičce/patičce napříč stránkami
+     (hodnoty jsou shodné na všech stránkách, na rozdíl od --brown/--amber/--cream,
+     jejichž varianty jsou scoped jen na obsah dané stránky). */
+  --brown-deep: #1E0F07;
+  --brown-dark: #3b2a1a;
+  --amber-dark: #c9701f;
+  --cream-dark: #f0e8d8;
+  --border: #ddd0bc;
+
+  /* Karty / komponenty na "papíru" — v tmavém režimu se přepnou na tmavý panel */
+  --surface: #fff;
+  --surface-2: #fff8ef;
+  /* Text nadpisů/labelů — v tmavém režimu zesvětlá, zatímco --brown zůstává
+     tmavý (pořád se používá jako pozadí CTA tlačítek, burger ikony atd.) */
+  --heading: var(--brown);
+  /* Pevně světlý text pro prvky s trvale tmavým pozadím (promo lišta, CTA,
+     tlačítko nahoru) — nesmí se měnit podle režimu. */
+  --cream-fixed: #FAF6EF;
+  --header-bg: rgba(250,246,239,0.92);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --cream: #16130e;
+  --cream-2: #1c1811;
+  --warm: #221c14;
+  --sand: #2a2317;
+  --brown-2: #cdb996;
+  --ink: #dcd0b9;
+  --amber: #e8943a;
+  --amber-light: #f2ac5c;
+  --amber-soft: rgba(232,148,58,0.16);
+  --sage: #8fae7c;
+  --muted: #a89a80;
+  --line: rgba(255,255,255,0.10);
+
+  --surface: #201a13;
+  --surface-2: #291f14;
+  --heading: #f5eedd;
+
+  --header-bg: rgba(20,17,12,0.88);
+  --dark-accent: #f0a860;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-b);
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+body::before {
+  content: ''; position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0; opacity: 0.5;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button { font-family: var(--font-b); }
+:focus-visible { outline: 2.5px solid var(--amber); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* — Promo bar — */
+.promo-bar {
+  background: linear-gradient(90deg, #2B1810 0%, var(--brown) 55%, #4A2C18 100%);
+  color: var(--cream-fixed);
+  text-align: center; padding: 0.55rem 2.6rem;
+  font-size: 0.86rem; position: relative; z-index: 600;
+}
+.promo-bar a { color: inherit; text-decoration: none; }
+.promo-code-btn {
+  display: inline-block; background: var(--amber); color: #fff;
+  font-weight: 700; letter-spacing: 0.08em;
+  padding: 0.18rem 0.75rem; border-radius: 100px;
+  margin-left: 0.4rem; font-size: 0.8rem;
+  border: none; cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+.promo-code-btn:hover { transform: scale(1.05); }
+.promo-more { color: rgba(250,246,239,0.55); font-size: 0.76rem; margin-left: 0.55rem; text-decoration: underline !important; text-underline-offset: 2px; }
+.promo-close {
+  position: absolute; right: 0.7rem; top: 50%; transform: translateY(-50%);
+  background: none; border: none; color: rgba(250,246,239,0.4);
+  font-size: 1.15rem; cursor: pointer; line-height: 1; padding: 0.2rem;
+}
+.promo-close:hover { color: #fff; }
+
+/* — Hlavička & navigace — */
+.site-header {
+  position: sticky; top: 0; z-index: 500;
+  background: var(--header-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  max-width: 1320px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 0.75rem; padding: 0 1.5rem; height: 64px;
+}
+.logo {
+  font-family: var(--font-d); font-weight: 800; font-size: 1.1rem;
+  color: var(--heading); text-decoration: none; display: flex; align-items: center; gap: 0.4rem;
+  letter-spacing: -0.01em; white-space: nowrap; flex-shrink: 0;
+}
+.logo .logo-dot { color: var(--amber); }
+.main-nav { display: flex; align-items: center; gap: 0; flex-shrink: 1; min-width: 0; }
+.nav-group { position: relative; }
+.nav-trigger {
+  display: flex; align-items: center; gap: 0.3rem;
+  background: none; border: none; cursor: pointer;
+  font-size: 0.82rem; font-weight: 500; color: var(--heading);
+  padding: 0.5rem 0.5rem; border-radius: 100px;
+  transition: background 0.18s, color 0.18s;
+  text-decoration: none; white-space: nowrap;
+}
+.nav-trigger:hover, .nav-group.open .nav-trigger { background: var(--amber-soft); color: var(--amber); }
+.nav-ic { width: 14px; height: 14px; flex-shrink: 0; opacity: 0.8; }
+.nav-chev { font-size: 0.42rem; opacity: 0.4; transition: transform 0.2s; margin-left: -0.05rem; }
+.nav-group.open .nav-chev { transform: rotate(180deg); }
+.nav-dropdown {
+  display: none; position: absolute; top: calc(100% + 8px); left: 50%;
+  transform: translateX(-50%); min-width: 230px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-sm); box-shadow: var(--shadow-lg);
+  padding: 0.45rem; z-index: 500;
+}
+.nav-group.open .nav-dropdown { display: block; animation: dropIn 0.18s ease both; }
+@keyframes dropIn { from { opacity: 0; transform: translateX(-50%) translateY(-6px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+.nav-dropdown a {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.55rem 0.8rem; border-radius: 10px;
+  font-size: 0.88rem; color: var(--heading); text-decoration: none;
+  transition: background 0.14s, color 0.14s; white-space: nowrap;
+}
+.nav-dropdown a:hover { background: var(--amber-soft); color: var(--amber); }
+.ddi-ic { width: 15px; height: 15px; flex-shrink: 0; opacity: 0.55; }
+.nav-dropdown a:hover .ddi-ic { opacity: 0.85; }
+.header-cta {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--brown); color: var(--cream-fixed);
+  font-size: 0.82rem; font-weight: 600;
+  padding: 0.5rem 1rem; border-radius: 100px;
+  text-decoration: none; white-space: nowrap; flex-shrink: 0;
+  transition: background 0.2s, transform 0.18s, box-shadow 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+.header-cta:hover { background: var(--amber); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+
+/* — Přepínač tmavého režimu — */
+.header-actions { display: flex; align-items: center; gap: 0.4rem; flex-shrink: 0; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; flex-shrink: 0;
+  border-radius: 50%; border: 1.5px solid var(--line);
+  background: var(--cream-2); color: var(--heading);
+  cursor: pointer; transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+}
+.theme-toggle:hover { border-color: var(--amber); color: var(--amber); transform: translateY(-1px); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .ti-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .ti-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .ti-moon { display: block; }
+
+/* — Burger & mobilní menu — */
+.burger {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; cursor: pointer; padding: 8px; border-radius: 10px;
+}
+.burger span { display: block; width: 22px; height: 2px; background: var(--heading); border-radius: 2px; transition: all 0.25s ease; }
+.burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; }
+.burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mob-drawer {
+  display: none; position: absolute; top: 100%; left: 0; right: 0;
+  background: var(--cream);
+  border-radius: 0 0 var(--r-md) var(--r-md);
+  box-shadow: var(--shadow-lg);
+  max-height: calc(100vh - 120px); overflow-y: auto; z-index: 490;
+}
+.mob-drawer.open { display: block; }
+.mob-section-head {
+  display: flex; align-items: center; gap: 0.7rem;
+  padding: 0.9rem 1.3rem; font-size: 0.95rem; font-weight: 600;
+  color: var(--heading); background: none; border: none;
+  border-bottom: 1px solid var(--line);
+  width: 100%; text-align: left; cursor: pointer;
+  transition: background 0.15s; text-decoration: none;
+}
+.mob-section-head:hover, .mob-section.open .mob-section-head { color: var(--amber); background: var(--amber-soft); }
+.mob-section-icon { display: flex; align-items: center; }
+.mob-section-icon .nav-ic { width: 18px; height: 18px; opacity: 0.85; }
+.mob-section-arrow { margin-left: auto; font-size: 0.55rem; opacity: 0.4; transition: transform 0.2s; }
+.mob-section.open .mob-section-arrow { transform: rotate(180deg); opacity: 0.7; }
+.mob-links { display: none; background: rgba(59,35,20,0.03); }
+.mob-section.open .mob-links { display: block; }
+.mob-links a {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.65rem 1.3rem 0.65rem 2.9rem;
+  font-size: 0.88rem; color: var(--heading); text-decoration: none;
+  border-bottom: 1px solid rgba(59,35,20,0.04);
+  transition: background 0.14s, color 0.14s;
+}
+.mob-links a:hover { background: var(--amber-soft); color: var(--amber); }
+.mli { display: flex; }
+.mli .ddi-ic { width: 15px; height: 15px; }
+
+/* — Fotky v článku —
+   Použití: <figure class="article-figure"> s <picture> (srcset 600/1200) a <figcaption>.
+   Vždy uvádět width/height na <img> kvůli CLS a loading="lazy" mimo první obrazovku. */
+.article-figure {
+  margin: 1.8rem 0;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.article-figure img {
+  width: 100%; height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.article-figure figcaption {
+  padding: 0.7rem 1.1rem 0.85rem;
+  font-size: 0.83rem;
+  line-height: 1.55;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-top: 1px solid var(--line);
+}
+.article-figure figcaption strong { color: var(--heading); font-weight: 600; }
+.article-figure figcaption .fig-credit { display: block; margin-top: 0.25rem; font-size: 0.74rem; opacity: 0.7; }
+
+/* Fotka na plnou šířku hero sekce (pod perexem) */
+.article-figure.is-lead { margin: 0 0 1.6rem; }
+
+@media (max-width: 640px) {
+  .article-figure { border-radius: var(--r-sm); margin: 1.4rem 0; }
+  .article-figure figcaption { padding: 0.6rem 0.9rem 0.7rem; font-size: 0.79rem; }
+}
+
+/* — Patička — */
+.site-footer, footer { background: var(--brown-deep); color: rgba(250,246,239,0.55); font-size: 0.85rem; }
+.footer-top {
+  max-width: 1180px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.3fr 1fr 0.8fr 1.1fr 1.1fr;
+  gap: 2.2rem; padding: 3.5rem 1.5rem 2.5rem;
+}
+.footer-brand .logo { color: var(--cream-fixed); font-size: 1.2rem; margin-bottom: 0.8rem; }
+.footer-brand p { line-height: 1.7; max-width: 300px; }
+.footer-col h4 {
+  font-family: var(--font-b); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: rgba(250,246,239,0.4); margin-bottom: 0.9rem;
+}
+.footer-col a {
+  display: block; color: rgba(250,246,239,0.65); text-decoration: none;
+  padding: 0.28rem 0; transition: color 0.18s;
+}
+.footer-col a:hover { color: var(--amber-light); }
+.footer-bottom {
+  border-top: 1px solid rgba(250,246,239,0.08);
+  text-align: center; padding: 1.4rem 1.5rem; line-height: 1.8; font-size: 0.78rem;
+}
+.footer-bottom a { color: var(--amber-light); text-decoration: none; }
+.footer-bottom a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .promo-more { display: none; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 1.8rem; }
+}
+
+@media (max-width: 1100px) {
+  .main-nav { display: none; }
+  .burger { display: flex; }
+  .header-cta { display: none; }
+  .header-inner { height: 56px; }
+}
+
+@media (max-width: 1024px) {
+  .footer-top { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+@media (max-width: 420px) {
+  .footer-top { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Tmavý režim — generické přepisy pro starší šablony článků
+   (city guide, blog, zdravotní/výchovné články), které mají
+   vlastní vložený <style> blok mimo breed-profile.css a používají
+   stejné názvy tříd (.qs-pill, .toc-box, .tip-box…), ale s vlastní
+   lokální kopií barevných proměnných. Vybírá je přes vyšší
+   specificitu :root[data-theme="dark"], takže není potřeba
+   upravovat každou stránku zvlášť.
+   ══════════════════════════════════════════════════════════════ */
+:root[data-theme="dark"] .article-hero {
+  background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(255,255,255,0.05) 0%, transparent 70%) !important;
+}
+:root[data-theme="dark"] .qs-pill,
+:root[data-theme="dark"] .toc-box,
+:root[data-theme="dark"] .dp-eeat,
+:root[data-theme="dark"] .rating-grid,
+:root[data-theme="dark"] .discipline-card,
+:root[data-theme="dark"] .pc-col,
+:root[data-theme="dark"] .faq-item,
+:root[data-theme="dark"] .related-card,
+:root[data-theme="dark"] .stat-box,
+:root[data-theme="dark"] .comparison-card,
+:root[data-theme="dark"] .step-card,
+:root[data-theme="dark"] .price-card {
+  background: var(--surface) !important;
+  border-color: var(--line) !important;
+}
+:root[data-theme="dark"] .toc-chip {
+  background: var(--surface-2) !important;
+  color: var(--heading) !important;
+  border-color: var(--line) !important;
+}
+:root[data-theme="dark"] .info-box {
+  background: var(--surface-2) !important;
+  color: var(--heading) !important;
+}
+:root[data-theme="dark"] .tip-box {
+  background: rgba(111,191,111,0.14) !important;
+  color: #a8dba8 !important;
+  border-left-color: #6fbf6f !important;
+}
+:root[data-theme="dark"] .tip-box strong { color: #c7f0c7 !important; }
+:root[data-theme="dark"] .warn-box {
+  background: rgba(224,110,80,0.16) !important;
+  color: #f0a98c !important;
+  border-left-color: #e0704a !important;
+}
+:root[data-theme="dark"] .warn-box strong { color: #ffcbb8 !important; }
+:root[data-theme="dark"] .week-goal { background: rgba(111,191,111,0.14) !important; color: #a8dba8 !important; }
+:root[data-theme="dark"] .cmd-mistakes { background: rgba(224,110,80,0.16) !important; color: #f0a98c !important; }
+:root[data-theme="dark"] .dc-tag.fatal,
+:root[data-theme="dark"] .dc-tag.main.fatal { background: rgba(224,90,60,0.2) !important; color: #ff9d80 !important; }
+:root[data-theme="dark"] .dc-tag.mod,
+:root[data-theme="dark"] .dc-tag.main { background: rgba(200,130,30,0.2) !important; color: #ffc069 !important; }
+:root[data-theme="dark"] .rate-dots i:not(.on) { background: rgba(255,255,255,0.12) !important; }
+:root[data-theme="dark"] .article-lead,
+:root[data-theme="dark"] .article-meta,
+:root[data-theme="dark"] .qs-pill .ql,
+:root[data-theme="dark"] .dp-eeat .dis,
+:root[data-theme="dark"] .discipline-card p,
+:root[data-theme="dark"] .highlight-box p,
+:root[data-theme="dark"] .faq-item .faq-body { color: var(--muted) !important; }
+:root[data-theme="dark"] .faq-item summary { color: var(--heading) !important; }
+:root[data-theme="dark"] .faq-item .faq-body { border-top-color: var(--line) !important; }
+:root[data-theme="dark"] .highlight-box { background: var(--surface) !important; }
+:root[data-theme="dark"] .highlight-box h3 { color: var(--heading) !important; }
+:root[data-theme="dark"] .article-hero h1,
+:root[data-theme="dark"] .section-title,
+:root[data-theme="dark"] .prose h3 { color: var(--heading) !important; }
+:root[data-theme="dark"] .article-hero h1 span,
+:root[data-theme="dark"] .qs-pill .qv,
+:root[data-theme="dark"] .toc-chip:hover,
+:root[data-theme="dark"] .back-link,
+:root[data-theme="dark"] .faq-item summary::after { color: var(--dark-accent, var(--amber-light)) !important; }
+:root[data-theme="dark"] .toc-chip:hover { border-color: var(--dark-accent, var(--amber-light)) !important; }

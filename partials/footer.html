@@ -1,0 +1,60 @@
+<footer class="site-footer" id="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="logo" href="/">🐶 DárekProPsa<span class="logo-dot">.cz</span></a>
+      <p>Průvodce světem dárků pro psy. Pomáháme pejskařům vybírat ty nejlepší dárky pro jejich čtyřnohé parťáky.</p>
+    </div>
+    <div class="footer-col"><h4>Nástroje</h4><a href="/chci-psa.html">Chci psa - rozcestník</a><a href="/vychova-a-chovani-psa.html">Výchova a chování</a><a href="/plemena.html">Plemena psů - přehled</a><a href="/jake-plemeno-se-hodi-pro-tebe.html">Kvíz: jaké plemeno?</a><a href="/souboj-plemen.html">Souboj plemen</a><a href="/kalkulacka-krmiva-pro-psa.html">Kalkulačka krmiva</a><a href="/blog/psi-vek-kalkulacka.html">Kalkulačka věku psa</a><a href="/kolik-stoji-pes.html">Kolik stojí pes</a><a href="/smi-pes-jist.html">Smí pes jíst…?</a><a href="/je-muj-pes-nemocny.html">Je můj pes nemocný?</a><a href="/generator-jmena-pro-psa.html">Generátor jména</a><a href="/psi-rasy-pro-byt.html">Rasy psů pro byt</a><a href="/rec-tela-psa-slovnik.html">Řeč těla psa</a><a href="/psi-wordle.html">Psí Wordle</a></div>
+    <div class="footer-col"><h4>Průvodci městy</h4><a href="/pruvodce-praha.html">Praha</a><a href="/pruvodce-brno.html">Brno</a><a href="/pruvodce-ostrava.html">Ostrava</a><a href="/pruvodce-plzen.html">Plzeň</a><a href="/pruvodce-olomouc.html">Olomouc</a><a href="/pruvodce-zlin.html">Zlín</a><a href="/pruvodce-karlovy-vary.html">Karlovy Vary</a><a href="/pruvodce-liberec.html">Liberec</a><a href="/pruvodce-ceske-budejovice.html">České Budějovice</a><a href="/pruvodce-hradec-kralove.html">Hradec Králové</a><a href="/pruvodce-pardubice.html">Pardubice</a><a href="/pruvodce-usti-nad-labem.html">Ústí nad Labem</a></div>
+    <div class="footer-col"><h4>Mapy &amp; cestování</h4><a href="/cestovani-se-psem.html">Cestování se psem - rozcestník</a><a href="/psi-parky-a-vybehy-v-cr.html">Psí parky a výběhy</a><a href="/psi-pratelska-mista-v-cr.html">Psí přátelská místa</a><a href="/psi-utulky-v-cr-najdi-utulek-ve-svem-kraji.html">Útulky v ČR</a><a href="/cestovani-se-psem-do-zahranici-2026.html">Cestování do zahraničí</a><a href="/pes-ve-vlaku-a-autobusu.html">Pes ve vlaku a autobusu</a><a href="/ztraceny-pes-co-delat-2026.html">Ztracený pes - návod</a></div>
+    <div class="footer-col"><h4>Zdraví &amp; dárky</h4><a href="/zdravi-psa.html">Zdraví psa - rozcestník</a><a href="/darky-pro-psa.html">Dárky pro psa - rozcestník</a><a href="/psi-zakony-a-povinnosti.html">Zákony a povinnosti</a><a href="/prvni-pomoc-pro-psa.html">První pomoc pro psa</a><a href="/obezita-u-psa.html">Obezita u psa</a><a href="/ockovani-podle-veku-prehled-a-terminy.html">Očkování - termíny</a><a href="/blog/co-pes-smi-a-nesmi-jist.html">Co pes smí jíst?</a><a href="/jedovate-rostliny-pro-psy.html">Jedovaté rostliny</a><a href="/blog/10-tipu-darek-pro-psa.html">10 tipů na dárek</a><a href="/blog/darek-pro-pejskare.html">Dárek pro pejskaře</a><a href="/blog/darkovy-balicek-pro-psa.html">Dárkový balíček</a><a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalíkProPsy.cz →</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>Provozovatel: BalikProPsy.cz · IČ: 17887755 · Pomáháme pejskařům vybírat ty nejlepší dárky pro jejich čtyřnohé parťáky 🐶 · <a href="/feed.xml" style="color:var(--amber-light);font-weight:600;">RSS</a></p>
+  </div>
+</footer>
+
+<!-- Měření konverzí (GA4) - běží na každé stránce přes tento partial -->
+<script>
+(function(){
+  function ev(name, params){
+    if (typeof window.gtag === 'function'){
+      try { window.gtag('event', name, params || {}); } catch(e){}
+    }
+  }
+  function param(url, key){
+    var m = (url || '').match(new RegExp('[?&]' + key + '=([^&#]+)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+  // Delegovaně na celý dokument (funguje i pro obsah vložený přes SSI)
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    // 1) Kliknutí na balíček (jakýkoli odkaz na balikpropsy.cz) = zájem o nákup
+    var a = t.closest('a[href*="balikpropsy.cz"]');
+    if (a){
+      var href = a.getAttribute('href') || '';
+      ev('click_balicek', {
+        link_url: href,
+        utm_campaign: param(href, 'utm_campaign') || 'neuvedeno',
+        utm_medium:   param(href, 'utm_medium')   || 'neuvedeno',
+        page_path: location.pathname
+      });
+    }
+
+    // 2) Zkopírování slevového kódu z promo lišty
+    if (t.closest('#copy-code-btn, .promo-code-btn')){
+      ev('kopie_slevoveho_kodu', { code: 'PRVNIBALIK', page_path: location.pathname });
+    }
+  }, true);
+
+  // 3) Použití vyhledávání (odeslání formuláře s vyhledávacím polem - např. na 404)
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    if (f && f.querySelector && f.querySelector('input[type="search"], input[name="q"]')){
+      ev('pouziti_hledani', { page_path: location.pathname });
+    }
+  }, true);
+}());
+</script>

@@ -1,0 +1,56 @@
+# Server Side Includes pro sdílené partials (header/footer/promo-bar)
+Options +Includes
+AddType text/html .html
+AddOutputFilter INCLUDES .html
+
+# Vlastní chybové stránky
+ErrorDocument 404 /404.html
+ErrorDocument 403 /403.html
+ErrorDocument 500 /500.html
+ErrorDocument 503 /503.html
+
+# Přesměrování na www + HTTPS
+RewriteEngine On
+
+# HTTP → HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# bez www → www
+RewriteCond %{HTTP_HOST} ^darekpropsa\.cz [NC]
+RewriteRule ^(.*)$ https://www.darekpropsa.cz/$1 [R=301,L]
+
+# Komprese obsahu (HTML stránky mají 40–90 kB → největší úspora přenosu)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml
+  AddOutputFilterByType DEFLATE text/css text/javascript application/javascript
+  AddOutputFilterByType DEFLATE application/json application/xml application/rss+xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# Brotli (pokud je na serveru dostupné – účinnější než gzip); jinak se blok ignoruje
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/xml
+  AddOutputFilterByType BROTLI_COMPRESS text/css text/javascript application/javascript
+  AddOutputFilterByType BROTLI_COMPRESS application/json application/xml application/rss+xml
+  AddOutputFilterByType BROTLI_COMPRESS image/svg+xml
+</IfModule>
+
+# Cache pro statické assety (CSS/JS/obrázky/fonty se mění zřídka a jsou teď sdílené napříč stránkami)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|svg|webp|png|jpe?g|ico|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>

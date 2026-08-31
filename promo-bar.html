@@ -1,0 +1,77 @@
+<div id="promo-bar" class="promo-bar">
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar&utm_campaign=prvnibalik" target="_blank" rel="noopener">
+    🎁 <strong style="color:#fff;">10 % sleva</strong> na první balík pro psy s kódem
+  </a>
+  <button class="promo-code-btn" onclick="dppCopyPromo(this)">PRVNIBALIK</button>
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar&utm_campaign=prvnibalik" target="_blank" rel="noopener" class="promo-more">→ přejít na BalíkProPsy.cz</a>
+  <button class="promo-close" onclick="document.getElementById('promo-bar').remove()" aria-label="Zavřít">×</button>
+</div>
+
+<div id="promo-bar-top-floating" class="promo-bar promo-bar-top-floating">
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar-top-float&utm_campaign=prvnibalik" target="_blank" rel="noopener">
+    🎁 <strong style="color:#fff;">10 % sleva</strong> na první balík pro psy s kódem
+  </a>
+  <button class="promo-code-btn" onclick="dppCopyPromo(this)">PRVNIBALIK</button>
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar-top-float&utm_campaign=prvnibalik" target="_blank" rel="noopener" class="promo-more">→ přejít na BalíkProPsy.cz</a>
+  <button class="promo-close" onclick="document.getElementById('promo-bar-top-floating').classList.remove('show');dppPromoTopClosed=true;" aria-label="Zavřít">×</button>
+</div>
+
+<div id="promo-bar-bottom" class="promo-bar promo-bar-bottom">
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar-bottom&utm_campaign=prvnibalik" target="_blank" rel="noopener">
+    🎁 <strong style="color:#fff;">10 % sleva</strong> na první balík pro psy s kódem
+  </a>
+  <button class="promo-code-btn" onclick="dppCopyPromo(this)">PRVNIBALIK</button>
+  <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar-bottom&utm_campaign=prvnibalik" target="_blank" rel="noopener" class="promo-more">→ přejít na BalíkProPsy.cz</a>
+  <button class="promo-close" onclick="document.getElementById('promo-bar-bottom').classList.remove('show');dppPromoBottomClosed=true;" aria-label="Zavřít">×</button>
+</div>
+
+<script>
+  function dppCopyPromo(btn){
+    navigator.clipboard.writeText('PRVNIBALIK').then(function(){
+      var orig = btn.textContent;
+      btn.textContent = '✓ Zkopírováno!';
+      btn.style.background = '#7A8C6E';
+      setTimeout(function(){ btn.textContent = orig; btn.style.background = '#C8742A'; }, 2000);
+    });
+    window.open('https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=promobar-code&utm_campaign=prvnibalik', '_blank', 'noopener');
+  }
+
+  var dppPromoBottomClosed = false;
+  var dppPromoTopClosed = false;
+  (function(){
+    var bottomBar = document.getElementById('promo-bar-bottom');
+    var topFloat = document.getElementById('promo-bar-top-floating');
+    if (!bottomBar || !topFloat) return;
+    var lastY = window.scrollY;
+    var ticking = false;
+
+    function update(){
+      ticking = false;
+      var y = window.scrollY;
+      var diff = y - lastY;
+      var nearTop = y < 400;
+
+      if (nearTop) {
+        if (!dppPromoBottomClosed) bottomBar.classList.remove('show');
+        if (!dppPromoTopClosed) topFloat.classList.remove('show');
+      } else if (diff > 10) {
+        // scroll dolů → spodní lišta
+        if (!dppPromoBottomClosed) bottomBar.classList.add('show');
+        if (!dppPromoTopClosed) topFloat.classList.remove('show');
+      } else if (diff < -10) {
+        // scroll nahoru → horní lišta
+        if (!dppPromoTopClosed) topFloat.classList.add('show');
+        if (!dppPromoBottomClosed) bottomBar.classList.remove('show');
+      }
+      lastY = y;
+    }
+    function onScroll(){
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('load', update);
+    window.addEventListener('resize', update);
+  })();
+</script>

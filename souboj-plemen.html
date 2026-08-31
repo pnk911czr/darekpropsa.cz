@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Souboj plemen - porovnej 2 psí plemena vedle sebe | DárekProPsa.cz</title>
+  <meta name="description" content="Vyberte dvě psí plemena a porovnejte je vedle sebe: povaha, péče, cena i vhodnost pro váš životní styl. Interaktivní srovnání 60 plemen zdarma." />
+  <link rel="canonical" href="https://www.darekpropsa.cz/souboj-plemen.html" />
+  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+  <meta property="og:title" content="Souboj plemen - porovnej 2 psí plemena vedle sebe" />
+  <meta property="og:description" content="Vyberte dvě psí plemena a okamžitě uvidíte srovnání pováhy, péče, ceny i vhodnosti pro váš životní styl." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.darekpropsa.cz/souboj-plemen.html" />
+  <meta property="og:image" content="https://www.darekpropsa.cz/assets/img/og/souboj-plemen.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Souboj plemen - porovnání dvou psích plemen" />
+  <meta name="twitter:image" content="https://www.darekpropsa.cz/assets/img/og/souboj-plemen.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6423NX43L"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E6423NX43L');</script>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebApplication", "name": "Souboj plemen - porovnání psích plemen", "description": "Interaktivní nástroj pro srovnání dvou psích plemen vedle sebe - hodnocení, cena, klady a zápory.", "url": "https://www.darekpropsa.cz/souboj-plemen.html", "applicationCategory": "UtilityApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CZK"}, "inLanguage": "cs", "publisher": {"@type": "Organization", "name": "DárekProPsa.cz", "logo": {"@type": "ImageObject", "url": "https://www.darekpropsa.cz/assets/img/logo.svg"}}, "dateModified": "2026-08-12", "image": ["https://www.darekpropsa.cz/assets/img/og/souboj-plemen.png"]}
+  </script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Jak fungují hodnocení v souboji plemen?","acceptedAnswer":{"@type":"Answer","text":"Každé plemeno má hodnocení na škále 1–5 teček u vlastností jako vhodnost do bytu, potřeba pohybu nebo náročnost péče o srst. Čím víc teček, tím výraznější vlastnost. Zobrazujeme jen ty vlastnosti, které máme zjištěné u obou porovnávaných plemen."}},
+    {"@type":"Question","name":"Můžu porovnat jakákoliv dvě plemena?","acceptedAnswer":{"@type":"Answer","text":"Ano, můžete zvolit libovolnou dvojici ze všech plemen v nabídce - od čivavy po německou dogu. Nástroj vygeneruje srovnání okamžitě bez nutnosti načítat stránku."}},
+    {"@type":"Question","name":"Odkud pocházejí data o plemenech?","acceptedAnswer":{"@type":"Answer","text":"Data vycházejí z našich vlastních podrobných profilů plemen na webu DárekProPsa.cz - hodnocení, cena štěněte, výška, hmotnost i klady a zápory jsou převzaté přímo z těchto profilů."}},
+    {"@type":"Question","name":"Chybí mi plemeno v nabídce, co s tím?","acceptedAnswer":{"@type":"Answer","text":"Nabídka aktuálně zahrnuje plemena, která mají na webu vlastní podrobný profil - postupně jich přibývá. Pokud vám plemeno chybí, zkuste se podívat později, seznam průběžně doplňujeme."}},
+    {"@type":"Question","name":"Je porovnání plemen zdarma?","acceptedAnswer":{"@type":"Answer","text":"Ano, celý nástroj je zcela zdarma a bez registrace. Stačí vybrat dvě plemena a výsledek se zobrazí okamžitě."}},
+    {"@type":"Question","name":"Jak vzniká výsledný verdikt pod srovnáním?","acceptedAnswer":{"@type":"Answer","text":"Verdikt je automaticky generovaná věta, která upozorňuje na největší rozdíly mezi oběma plemeny v hodnoceních (rozdíl 2 a více bodů na škále 1–5). Nejde o AI generovaný text, ale o jednoduché porovnání číselných hodnot."}}
+  ]}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" /></noscript>
+
+  <link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+  <link rel="stylesheet" href="/assets/css/breed-profile.css" />
+<style>
+.page-wrap, #to-top {--acc:var(--amber);}
+*,*::before,*::after{box-sizing:border-box;}
+
+/* HERO */
+.duel-hero{background:radial-gradient(ellipse 80% 60% at 50% 40%,#E8D5B0 0%,var(--cream) 70%);padding:3.5rem 1.5rem 2.5rem;text-align:center;position:relative;overflow:hidden;}
+.duel-hero::before{content:'\1F415';position:absolute;font-size:8rem;opacity:.06;top:-1rem;left:-1rem;pointer-events:none;}
+.duel-hero::after{content:'\1F415\200D\1F9BA';position:absolute;font-size:8rem;opacity:.05;bottom:-1.5rem;right:-1rem;pointer-events:none;}
+.duel-hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;margin-bottom:1.2rem;}
+.duel-hero h1{font-family:var(--font-d);font-size:clamp(1.9rem,4.5vw,3rem);font-weight:900;line-height:1.12;color:var(--brown);max-width:720px;margin:0 auto 1rem;}
+.duel-hero h1 span{color:var(--amber);}
+.duel-hero-sub{font-size:.95rem;color:var(--muted);max-width:560px;margin:0 auto;}
+
+/* PICKER */
+.duel-picker{display:flex;align-items:center;gap:.9rem;margin:0 0 1rem;}
+.duel-field{flex:1;min-width:0;position:relative;}
+.duel-input-wrap{position:relative;}
+.duel-input{width:100%;padding:1rem 1.1rem 1rem 2.9rem;border:2px solid var(--border);border-radius:100px;font-size:.95rem;font-family:'DM Sans',sans-serif;background:#fff;color:var(--brown-dark);outline:none;transition:border-color .2s,box-shadow .2s;}
+.duel-input:focus{border-color:var(--amber);box-shadow:0 4px 20px rgba(200,116,42,.15);}
+.duel-input-icon{position:absolute;left:1.05rem;top:50%;transform:translateY(-50%);font-size:1rem;pointer-events:none;}
+.duel-dropdown{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow-md);max-height:280px;overflow-y:auto;z-index:60;display:none;}
+.duel-dropdown.open{display:block;}
+.duel-dd-item{padding:.7rem 1.1rem;cursor:pointer;font-size:.9rem;color:var(--brown-dark);display:flex;align-items:center;gap:.6rem;}
+.duel-dd-item:hover,.duel-dd-item.hi{background:var(--cream-dark);}
+.duel-dd-empty{padding:.9rem 1.1rem;font-size:.83rem;color:var(--muted);}
+.duel-vs{flex-shrink:0;width:42px;height:42px;border-radius:50%;background:var(--brown);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:900;font-size:.85rem;}
+
+@media(max-width:640px){
+  .duel-picker{flex-direction:column;}
+  .duel-vs{order:2;margin:-.3rem 0;}
+  .duel-field{width:100%;}
+}
+
+/* QUICK PICKS */
+.quick-picks{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.6rem;}
+.qp-chip{border:1.5px solid var(--border);background:#fff;border-radius:100px;padding:.5rem 1rem;font-size:.8rem;font-weight:600;color:var(--brown);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;}
+.qp-chip:hover{border-color:var(--amber);color:var(--amber);}
+
+/* EMPTY STATE */
+.duel-empty{text-align:center;padding:2.2rem 1rem;color:var(--muted);}
+.duel-empty .de-emoji{font-size:2.4rem;margin-bottom:.7rem;}
+.duel-empty p{font-size:.95rem;}
+
+/* COMPARISON */
+.duel-compare{display:none;margin-top:1rem;}
+.duel-compare.active{display:block;animation:duelFade .35s ease;}
+@keyframes duelFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+.duel-heads{display:grid;grid-template-columns:1fr auto 1fr;gap:.8rem;align-items:center;margin:1.2rem 0 1.6rem;}
+.duel-head-card{text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.4rem 1rem;box-shadow:var(--shadow-sm);}
+.duel-head-emoji{width:62px;height:62px;border-radius:50%;background:var(--cream-dark);display:flex;align-items:center;justify-content:center;font-size:1.9rem;margin:0 auto .7rem;}
+.duel-head-name{font-family:var(--font-d);font-weight:800;font-size:1.1rem;color:var(--brown);margin-bottom:.15rem;line-height:1.25;}
+.duel-head-tagline{font-size:.8rem;color:var(--muted);margin-bottom:.6rem;}
+.duel-head-link{font-size:.78rem;font-weight:700;color:var(--amber);text-decoration:none;}
+.duel-head-link:hover{text-decoration:underline;}
+.duel-vs-mid{width:40px;height:40px;border-radius:50%;background:var(--brown);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:900;font-size:.8rem;}
+
+@media(max-width:640px){
+  .duel-heads{grid-template-columns:1fr 1fr;}
+  .duel-vs-mid{display:none;}
+  .duel-head-card{padding:1rem .6rem;}
+  .duel-head-emoji{width:48px;height:48px;font-size:1.5rem;}
+  .duel-head-name{font-size:.95rem;}
+}
+
+.facts-box{background:#fff;border:1px solid var(--border);border-radius:14px;padding:.3rem 1.2rem;margin:1.5rem 0;box-shadow:var(--shadow-sm);}
+.fact-row{display:grid;grid-template-columns:1fr auto 1fr;gap:.6rem;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--border);}
+.fact-row:last-child{border-bottom:none;}
+.fact-val{text-align:center;font-size:.88rem;font-weight:600;color:var(--brown-dark);}
+.fact-val a{color:var(--amber);text-decoration:none;font-weight:700;}
+.fact-label{text-align:center;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);min-width:110px;}
+
+.duel-ratings{background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.4rem;margin:1.5rem 0;box-shadow:var(--shadow-sm);}
+.duel-rating-axis{padding:.7rem 0;border-bottom:1px solid var(--border);}
+.duel-rating-axis:last-child{border-bottom:none;}
+.dra-label{text-align:center;font-size:.83rem;font-weight:700;color:var(--brown);margin-bottom:.5rem;}
+.dra-dots-row{display:flex;align-items:center;justify-content:center;gap:2rem;}
+.dra-dots-row .rate-dots{gap:4px;}
+
+.duel-verdict{margin:1.5rem 0;}
+
+.duel-pc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;}
+@media(max-width:640px){.duel-pc-grid{grid-template-columns:1fr;}}
+
+.duel-cta-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin:2rem 0;}
+.duel-cta-row a{display:inline-flex;align-items:center;gap:.5rem;background:var(--brown);color:var(--cream);font-size:.88rem;font-weight:600;padding:.75rem 1.5rem;border-radius:100px;text-decoration:none;transition:background .2s,transform .2s;}
+.duel-cta-row a:hover{background:var(--amber);transform:translateY(-2px);}
+.duel-cta-row a.alt{background:#fff;color:var(--brown);border:1.5px solid var(--border);}
+.duel-cta-row a.alt:hover{border-color:var(--amber);color:var(--amber);background:#fff;}
+
+@media(max-width:640px){
+  .duel-hero{padding:2.5rem 1.2rem 2rem;}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domů","item":"https://www.darekpropsa.cz/"},{"@type":"ListItem","position":2,"name":"Souboj plemen - porovnání psích plemen","item":"https://www.darekpropsa.cz/souboj-plemen.html"}]}
+</script>
+</head>
+<body>
+<!--#include virtual="/partials/promo-bar.html" -->
+<!--#include virtual="/partials/header.html" -->
+
+<div class="duel-hero">
+  <div class="duel-hero-badge">⚔️ Interaktivní nástroj zdarma</div>
+  <h1>Souboj <span>plemen</span></h1>
+  <div class="duel-hero-sub">Vyberte dvě plemena a porovnejte je vedle sebe - povaha, péče, cena i vhodnost pro váš životní styl.</div>
+</div>
+
+<main class="page-wrap">
+  <a href="/" class="back-link">← Zpět na DárekProPsa.cz</a>
+
+  <div class="duel-picker">
+    <div class="duel-field">
+      <div class="duel-input-wrap">
+        <span class="duel-input-icon">🔍</span>
+        <input type="text" class="duel-input" id="pickerA" placeholder="Vyberte první plemeno…" autocomplete="off" />
+      </div>
+      <div class="duel-dropdown" id="dropdownA"></div>
+    </div>
+    <div class="duel-vs">VS</div>
+    <div class="duel-field">
+      <div class="duel-input-wrap">
+        <span class="duel-input-icon">🔍</span>
+        <input type="text" class="duel-input" id="pickerB" placeholder="Vyberte druhé plemeno…" autocomplete="off" />
+      </div>
+      <div class="duel-dropdown" id="dropdownB"></div>
+    </div>
+  </div>
+
+  <div id="duelEmpty" class="duel-empty">
+    <div class="de-emoji">🐶🐕</div>
+    <p>Vyberte dvě plemena výše a uvidíte srovnání.</p>
+    <div class="quick-picks" id="quickPicks"></div>
+  </div>
+
+  <div id="duelCompare" class="duel-compare">
+
+    <div class="duel-heads">
+      <div class="duel-head-card" id="headA"></div>
+      <div class="duel-vs-mid">VS</div>
+      <div class="duel-head-card" id="headB"></div>
+    </div>
+
+    <div class="facts-box" id="factsBox"></div>
+
+    <div class="duel-ratings" id="ratingsBox"></div>
+
+    <div class="info-box duel-verdict" id="verdictBox"></div>
+
+    <div class="duel-pc-grid" id="pcGrid"></div>
+
+    <div class="duel-cta-row">
+      <a href="/plemena.html">Prohlédnout všechna plemena</a>
+      <a href="/jake-plemeno-se-hodi-pro-tebe.html" class="alt">Nejste si jistí? Zkuste kvíz →</a>
+    </div>
+
+  </div>
+
+  <!-- SEO TEXT -->
+  <span class="section-anchor" id="o-nastroji"></span>
+  <div class="section-block">
+    <h2 class="section-title">📊 Jak funguje souboj plemen</h2>
+    <hr class="section-divider" />
+    <div class="prose">
+      <p>Nástroj <strong>Souboj plemen</strong> vezme dvě libovolná psí plemena z naší databáze a postaví je vedle sebe - povahu, nároky na pohyb, vhodnost do bytu, péči o srst, cenu štěněte i klady a zápory. Všechna data použitá ve srovnání pocházejí z našich vlastních podrobných <a href="/plemena.html">profilů plemen</a>, které průběžně aktualizujeme.</p>
+      <p>Hodnocení vlastností jsou na škále <strong>1–5 teček</strong> - čím víc teček, tím výraznější vlastnost. Nástroj zobrazí jen ty vlastnosti, které máme zjištěné u obou porovnávaných plemen - pokud některé plemeno nemá danou vlastnost zaznamenanou, nezobrazí se u žádného z nich. Pod srovnáním najdete krátký automaticky generovaný „verdikt“, který upozorní na největší rozdíly mezi vybranými plemeny.</p>
+      <div class="info-box"><strong>Tip:</strong> Pokud si nejste jistí, která dvě plemena porovnat, zkuste některou z připravených dvojic níže, nebo si nejdřív udělejte náš <a href="/jake-plemeno-se-hodi-pro-tebe.html">kvíz na výběr plemene</a>.</div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <span class="section-anchor" id="faq"></span>
+  <div class="section-block">
+    <h2 class="section-title">❓ Nejčastější otázky</h2>
+    <hr class="section-divider" />
+    <details class="faq-item">
+      <summary>Jak fungují hodnocení v souboji plemen?</summary>
+      <div class="faq-body">Každé plemeno má hodnocení na škále 1–5 teček u vlastností jako vhodnost do bytu, potřeba pohybu nebo náročnost péče o srst. Čím víc teček, tím výraznější vlastnost. Zobrazujeme jen ty vlastnosti, které máme zjištěné u obou porovnávaných plemen.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Můžu porovnat jakákoliv dvě plemena?</summary>
+      <div class="faq-body">Ano, můžete zvolit libovolnou dvojici ze všech plemen v nabídce - od čivavy po německou dogu. Nástroj vygeneruje srovnání okamžitě bez nutnosti načítat stránku.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Odkud pocházejí data o plemenech?</summary>
+      <div class="faq-body">Data vycházejí z našich vlastních podrobných profilů plemen na webu DárekProPsa.cz - hodnocení, cena štěněte, výška, hmotnost i klady a zápory jsou převzaté přímo z těchto profilů.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Chybí mi plemeno v nabídce, co s tím?</summary>
+      <div class="faq-body">Nabídka aktuálně zahrnuje plemena, která mají na webu vlastní podrobný profil - postupně jich přibývá. Pokud vám plemeno chybí, zkuste se podívat později, seznam průběžně doplňujeme.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Je porovnání plemen zdarma?</summary>
+      <div class="faq-body">Ano, celý nástroj je zcela zdarma a bez registrace. Stačí vybrat dvě plemena a výsledek se zobrazí okamžitě.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Jak vzniká výsledný verdikt pod srovnáním?</summary>
+      <div class="faq-body">Verdikt je automaticky generovaná věta, která upozorňuje na největší rozdíly mezi oběma plemeny v hodnoceních (rozdíl 2 a více bodů na škále 1–5). Nejde o AI generovaný text, ale o jednoduché porovnání číselných hodnot.</div>
+    </details>
+  </div>
+
+  <!-- RELATED -->
+  <h2 class="section-title">Mohlo by vás zajímat</h2>
+  <div class="related-grid">
+    <a href="/plemena.html" class="related-card">
+      <div class="related-card-emoji">🐶</div>
+      <div><h4>Plemena psů - přehled</h4><span>Všechny profily →</span></div>
+    </a>
+    <a href="/jake-plemeno-se-hodi-pro-tebe.html" class="related-card">
+      <div class="related-card-emoji">✨</div>
+      <div><h4>Jaké plemeno se hodí pro tebe?</h4><span>Kvíz →</span></div>
+    </a>
+    <a href="/psi-rasy-pro-byt.html" class="related-card">
+      <div class="related-card-emoji">🏠</div>
+      <div><h4>Rasy psů pro byt</h4><span>Interaktivní průvodce →</span></div>
+    </a>
+    <a href="/kolik-stoji-pes.html" class="related-card">
+      <div class="related-card-emoji">💰</div>
+      <div><h4>Kolik stojí pes</h4><span>Kalkulace nákladů →</span></div>
+    </a>
+    <a href="/chci-psa.html" class="related-card">
+      <div class="related-card-emoji">🐕</div>
+      <div><h4>Chci psa - rozcestník</h4><span>Než si pořídte psa →</span></div>
+    </a>
+    <a href="/generator-jmena-pro-psa.html" class="related-card">
+      <div class="related-card-emoji">🔤</div>
+      <div><h4>Generátor jména pro psa</h4><span>150+ jmen →</span></div>
+    </a>
+  </div>
+
+</main>
+
+<!-- BACK TO TOP -->
+<button id="to-top" aria-label="Zpět nahoru" title="Zpět nahoru">↑</button>
+
+<!--#include virtual="/partials/footer.html" -->
+<script>
+const BREEDS = {"francouzsky-buldocek":{"name":"Francouzský buldoček","emoji":"🐶","tagline":"Bytový společník","lead":"Přítulný bytový společník s netopýříma ušima a nezaměnitelnou grimasou. Poradíme vám vše o povaze, zdraví (a proč je tak důležité), péči, ceně i o tom, pro koho se francouzský buldoček hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":2,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":5},"pros":["Ideální do bytu i malého prostoru","Nenáročný na množství pohybu","Velmi přítulný a rodinný „klaun\"","Málo štěká, je celkem tichý","Krátká srst - snadná údržba"],"cons":["Zdravotní problémy s dýcháním (brachycefalie)","Nesnáší teplo a prakticky neplave","Chrápe a funí","Náchylný k obezitě","Vyšší náklady na veterináře"],"price":null,"height":"zhruba 27–35 cm v kohoutku","weight":"8–14 kg (standard preferuje spíš nižší hranici)"},"jezevchik":{"name":"Jezevčík","emoji":"🌭","tagline":"Malý pes, velká osobnost","lead":"Malý pes s velkým sebevědomím - jezevčík je temperamentní, loajální a chytrý. Patří k nejoblíbenějším plemenům v Česku. Přinášíme vše o typech a velikostech, povaze, zdraví páteře, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":3,"Potřeba pohybu":2,"Cvičitelnost":3,"Náročnost péče o srst":1,"Hlídací instinkt":4},"pros":["Skvělý bytový pes - kompaktní a adaptabilní","Mimořádně loajální ke své rodině","Dlouhé dožití (12–16 let i více)","Nízká potřeba pohybu - ideální pro méně aktivní majitele","Silná osobnost a charizma v malém těle"],"cons":["Riziko IVDD - záda vyžadují celoživotní prevenci","Tvrdohlavý - výcvik vyžaduje trpělivost","Hlasitý štěkač - výzva v bytovém domě","Sklony k nadváze, která záda ještě více zatěžuje","Nespolehlivé přivolání v přírodě (lovecký instinkt)"],"price":"15 000–30 000 Kč","height":null,"weight":null},"yorkshirsky-terier":{"name":"Yorkshirský teriér","emoji":"🎀","tagline":"Elegán do bytu","lead":"Pod hedvábnou srstí se skrývá pravý teriér - sebevědomý, odvážný a hlasitý. Yorkshirský teriér je jedno z nejoblíbenějších malých plemen v Česku. Přinášíme vše o povaze, náročné péči o srst, zdraví zubů a průdušnice, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":2,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Cvičitelnost":3,"Náročnost péče o srst":5,"Hlídací instinkt":5},"pros":["Ideální velikost do bytu i na cesty","Prakticky nelínaje - vhodnější pro alergiky","Dlouhověký, běžně se dožívá 13–16 let","Nízké nároky na pohyb - vhodný i pro seniory","Mimořádně přítulný a věrný společník"],"cons":["Náročná každodenní péče o srst nebo pravidelný grooming","Výrazný štěkač - problém v bytovém domě","Křehký - nevhodný pro rodiny s batolaty","Vysoké riziko problémů se zuby a průdušnicí","Časté plemeno v množírnách - nutná opatrnost při výběru"],"price":"12 000–25 000 Kč","height":null,"weight":null},"civava":{"name":"Čivava","emoji":"🌵","tagline":"Nejmenší plemeno světa","lead":"Nejmenší psí plemeno na světě s povahou, která se do dvou kilogramů rozhodně nevejde. Čivava je odvážná, věrná a překvapivě dlouhověká. Přinášíme vše o povaze, zdravotních rizicích, péči, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":1,"Vhodný pro začátečníky":3,"Potřeba pohybu":2,"Cvičitelnost":3,"Náročnost péče o srst":2,"Hlídací instinkt":5},"pros":["Nejdelší dožití mezi psími plemeny - běžně 15+ let","Ideální do bytu i pro cestování","Velmi nízké nároky na pohyb i krmivo","Mimořádně věrná a vázaná na svého člověka","Nenáročná péče o srst u obou variant"],"cons":["Extrémně křehká - nevhodná k malým dětem","Výrazný štěkač a nedůvěřivá k cizím lidem","Špatně snáší chlad, v zimě potřebuje obleček","Vysoké riziko problémů se zuby a průdušnicí","Bez důsledné socializace se stává ustrašenou a útočnou"],"price":"15 000–30 000 Kč","height":null,"weight":null},"american-bully":{"name":"American Bully","emoji":"💪","tagline":"Svalnatý společník","lead":"Svalnatý gentleman s měkkým srdcem - american bully je přátelský společník, který si vysloužil pověst rodinného psa. Poradíme vše o povaze, vhodnosti pro rodiny, zdravotních rizicích (klouby, kůže, dýchání), péči, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Cvičitelnost":3,"Náročnost péče o srst":1,"Hlídací instinkt":2},"pros":["Mimořádně loajální a mazlivý ke své rodině","Přátelský k dětem (se správnou socializací)","Krátká srst - minimální péče o kabát","Středně aktivní - nepotřebuje extrémní pohyb","Silná vizuální přítomnost - odrazuje bez agresivity"],"cons":["Nevhodný pro začátečníky bez zkušeností","Zdravotní rizika krátkočenichých plemen (dýchání, horko)","Může být dominantní vůči jiným psům","Předsudky a legislativní omezení v některých zemích","Vysoká pořizovací cena u seriózních chovů"],"price":"25 000–60 000 Kč","height":null,"weight":null},"mops":{"name":"Mops","emoji":"🐽","tagline":"Veselý společník","lead":"Vrásčitý klaun s kulatýma očima a stočeným ocáskem, který vás rozesměje i dojme. Poradíme vám vše o povaze, zdraví (a proč je u mopse klíčové), péči, ceně i o tom, pro koho se mops hodí -- a pro koho ne.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":2,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":5},"pros":["Ideální do bytu i malého prostoru","Velmi přítulný a veselý -- „klaun\" mezi psy","Nenáročný na množství pohybu","Dobrý s dětmi i dalšími zvířaty","Málo štěká, je relativně tichý"],"cons":["Zdravotní problémy s dýcháním (brachycefalie)","Náchylné oči -- vředy, cherry eye, suché oko","Chrápe a funí","Extrémně náchylný k obezitě","Hodně líná i přes krátkou srst"],"price":"20 000--40 000 Kč","height":"25--33 cm v kohoutku","weight":"6--8 kg (ideálně kolem 6,3--8,1 kg dle standardu)"},"pomorsky-spic":{"name":"Pomořanský špic","emoji":"🧸","tagline":"Chlupatý trpaslík","lead":"Malý pes s obrovským sebevědomím, bohatou hřívou a liščím výrazem. Poradíme vám vše o povaze, zdraví, péči o náročnou srst, ceně i o tom, pro koho se pomořanský špic hodí - a pro koho rozhodně ne.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":2,"Vhodný pro začátečníky":3,"Potřeba pohybu":2,"Náročnost péče o srst":4,"Štěkavost":5,"Fixace na člověka (nesnáší samotu)":4},"pros":["Krásný a výrazný vzhled s bohatou srstí","Inteligentní a učenlivý - rád se učí triky","Velmi loajální a oddaný svému majiteli","Skvěle se hodí do bytu","Dlouhé dožití (12–16 let)"],"cons":["Hodně štěká - jeden z nejštěkavějších plemen","Náročná péče o srst (pravidelné česání, neholit!)","Nevhodný pro rodiny s malými dětmi (křehký)","Může být dominantní k větším psům","Zdravotní problémy se zuby a koleny"],"price":"15 000–35 000 Kč","height":"18–24 cm v kohoutku","weight":"1,5–3,5 kg"},"pudl":{"name":"Pudl","emoji":"🎩","tagline":"Chytrák mezi psy","lead":"Druhý nejchytřejší pes na světě, elegantní sportovec a společník v jednom. Poradíme vám vše o povaze, velikostních variantách, náročné péči o srst, zdraví, ceně i o tom, pro koho se pudl hodí - a proč to zdaleka není jen „módní doplněk\".","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":4,"Náročnost péče o srst":5,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Extrémně inteligentní - 2. nejchytřejší plemeno","Prakticky nelíná - vhodný pro alergiky","Elegantní vzhled a vznešené vystupování","Univerzální - sport, společník, terapie","Dlouhé dožití (12–15 let)"],"cons":["VELMI náročná péče o srst (stříhání + kartáčování)","Potřebuje hodně mentální stimulace","Může být „příliš chytrý\" - vymýšlí neplecha","Vyšší celoživotní náklady na grooming","Sklon ke štěkání"],"price":"20 000–40 000 Kč","height":null,"weight":"2–30 kg (podle varianty)"},"shih-tzu":{"name":"Shih Tzu","emoji":"🦁","tagline":"Lví psík do klína","lead":"„Lví psík\" z tibetských klášterů a čínského císařského dvora, dnes jeden z nejoblíbenějších bytových společníků. Poradíme vám vše o povaze, náročné péči o srst, rizicích krátkého čenichu, zdraví, ceně i o tom, pro koho se Shih Tzu hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":5,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Ideální pes do bytu i pro seniory","Přátelský ke všem - lidem, dětem i zvířatům","Nízké nároky na pohyb","Málo štěká ve srovnání s jinými malými plemeny","Dlouhověký - běžně se dožívá 14–16 let"],"cons":["Velmi náročná a drahá péče o srst","Krátký čenich - problémy s dýcháním a horkem","Citlivé oči náchylné k poranění","Stěsnané zuby a rychlá tvorba zubního kamene","Umí být tvrdohlavý, čistotnost trvá déle"],"price":"18 000–35 000 Kč","height":"20–27 cm v kohoutku (ideálně kolem 25 cm)","weight":"4,5–8 kg"},"kavalir-king-charles-spanel":{"name":"Kavalír King Charles španěl","emoji":"👑","tagline":"Něžný mazlík","lead":"Nejmazlivější pes, jakého si lze představit - a zároveň plemeno, u kterého se rozhoduje o všem podle chovatele. Poradíme vám vše o povaze, srdeční vadě MVD a syringomyelii, péči, výživě, ceně i o tom, pro koho se kavalír hodí - a na co si dát pozor.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":5,"Potřeba pohybu":2,"Náročnost péče o srst":3,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":5},"pros":["Jedno z nejpřítulnějších plemen vůbec","Výborný s dětmi i seniory","Bezkonfliktní k lidem, psům i kočkám","Ideální velikost do bytu","Snadná výchova, vhodný pro začátečníky"],"cons":["Vysoké riziko srdeční vady (MVD)","Riziko syringomyelie - nutné MRI rodičů","Kratší průměrné dožití než u jiných malých plemen","Velmi špatně snáší samotu","Sklon k nadváze"],"price":"25 000–45 000 Kč","height":"30–33 cm v kohoutku","weight":"5,4–8 kg"},"shiba-inu":{"name":"Shiba inu","emoji":"🦊","tagline":"Nezávislý Japonec","lead":"Malý japonský špic s velkým sebevědomím a povahou spíš kočky než psa. Poradíme vám vše o nezávislé povaze, loveckém pudu a nespolehlivém přivolání, línání, zdraví, ceně i o tom, pro koho se shiba inu hodí - a proč to není plemeno pro prvního psa.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":3,"Náročnost péče o srst":3,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":2},"pros":["Mimořádně čistotná, prakticky bez zápachu","Zdravé a dlouhověké plemeno","Málo štěká, do bytu je tichá","Ideální velikost - 7–11 kg","Samostatná, nevyžaduje neustálou pozornost"],"cons":["Nespolehlivé přivolání - nepatří na volno","Nevhodná pro začátečníky","Dvakrát ročně extrémně líná","Konflikty se psy stejného pohlaví","Nesnáší nedobrovolnou manipulaci („shiba scream\")"],"price":"30 000–50 000 Kč","height":"psi 38–41 cm, feny 35–38 cm v kohoutku","weight":"7–11 kg"},"cesky-terier":{"name":"Český teriér","emoji":"🦡","tagline":"Klidný norník","lead":"Nejklidnější teriér, jakého u nás potkáte - a přitom stoprocentně české plemeno. Poradíme vám vše o povaze, stříhání charakteristické modrošedé srsti, zdraví, výchově, ceně i o tom, pro koho se český teriér hodí - a proč je vzácnější, než by si zasloužil.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Nejklidnější z teriérů - málo štěká","Ideální velikost a povaha do bytu","Nekonfliktní k lidem i psům","Zdravé a dlouhověké plemeno","Snadná výchova i pro začátečníky"],"cons":["Nutné stříhání každých 6–10 týdnů","Málo vrhů v ČR - dlouhé čekání na štěně","Protáhlé tělo znamená opatrnost na páteř","Lovecký pud - magnetem je každá díra","Citlivý na hlučnou domácnost"],"price":"18 000–32 000 Kč","height":"25–32 cm v kohoutku","weight":"6–10 kg"},"prazsky-krysarik":{"name":"Pražský krysařík","emoji":"🐁","tagline":"Nejmenší české plemeno","lead":"Nejmenší české plemeno s historií sahající ke dvorům českých králů - a povahou, která se do dvou kilogramů nevejde. Poradíme vám vše o povaze, křehkosti, zubech, zdraví, ceně i o tom, pro koho se pražský krysařík hodí - a proč nepatří k batolatům.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":2,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":1,"Štěkavost":4,"Fixace na člověka (nesnáší samotu)":5},"pros":["Nejmenší české plemeno - ideální do bytu","Minimální péče o srst","Velmi přítulný a společenský","Nízké nároky na pohyb","Skvělý parťák na cestování"],"cons":["Fyzicky křehký - riziko zlomenin","Nevhodný k batolatům","Sklony ke štěkání","Náchylný k problémům se zuby","Špatně snáší chlad - nutné oblečení"],"price":"15 000–28 000 Kč","height":"20–23 cm v kohoutku","weight":"1,5–3,5 kg"},"maltezsky-psik":{"name":"Maltézský psík","emoji":"☁️","tagline":"Bílý mazlík","lead":"Sněhobílý společník s historií sahající do antického Středomoří a povahou, která se točí výhradně kolem vás. Poradíme vám vše o povaze, náročné péči o bílou srst, slzných cestách, zdraví, ceně i o tom, pro koho se maltézský psík hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":5,"Štěkavost":4,"Fixace na člověka (nesnáší samotu)":5},"pros":["Prakticky nelíná - vhodný i do čistotné domácnosti","Ideální velikost do bytu a na cesty","Velmi přítulný a společenský","Minimální nároky na pohyb","Dlouhověký - běžně 12–15 let"],"cons":["Náročná denní péče o srst a drahý salon","Rezavé slzné zabarvení na bílé srsti","Sklony ke štěkání","Velmi špatně snáší samotu","Riziko kolapsu průdušnice - nutný postroj"],"price":"20 000–38 000 Kč","height":"psi 21–25 cm, feny 20–23 cm v kohoutku","weight":"3–4 kg"},"staffordshire-bulterier":{"name":"Staffordshire bulteriér","emoji":"😊","tagline":"Svaly a přítulnost","lead":"Svalnatý pes s pověstí, která neodpovídá skutečnosti - k lidem patří k nejpřítulnějším plemenům vůbec. Poradíme vám vše o povaze, snášenlivosti s jinými psy, nutných DNA testech, zdraví, ceně i o tom, pro koho se staffordshire bulteriér hodí.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":5},"pros":["Mimořádně přítulný a oddaný k lidem","Výborný s dětmi - trpělivý a robustní","Minimální péče o srst","Velikostí se vejde i do bytu","Klíčové dědičné vady lze vyloučit DNA testy"],"cons":["Možná nesnášenlivost s jinými psy","Velká síla - nutná důsledná výchova","Špatně snáší samotu","Náchylnost k alergiím","Nesnáší mráz ani velké horko"],"price":"20 000–38 000 Kč","height":"35–41 cm v kohoutku","weight":"psi 13–17 kg, feny 11–15,4 kg"},"anglicky-buldok":{"name":"Anglický buldok","emoji":"🇬🇧","tagline":"Klidný gaučový pes","lead":"Klidný anglický klasik s nezaměnitelnou tlamou - dnes už dávno ne bojový pes, ale pohodový společník do bytu i domu. Poradíme vám vše o povaze, zdraví, péči o kožní vrásky, výchově, ceně i o tom, pro koho se toto oblíbené plemeno hodí.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":3,"Potřeba pohybu":1,"Náročnost péče o srst":1,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":3},"pros":["Vynikající společník do bytu","Klidná, nekonfliktní a mírumilovná povaha","Skvělý s dětmi, tolerantní k dovádění","Nízké nároky na pohyb","Krátká srst nenáročná na česání"],"cons":["Dýchací potíže kvůli krátkému čenichu","Velmi špatně snáší horko","Vysoká pořizovací cena i provozní náklady","Sklon k nadváze","Hlasité chrápání a funění"],"price":"30 000–55 000 Kč","height":"obvykle 31–40 cm v kohoutku","weight":"psi cca 25 kg, feny cca 23 kg"},"bisonek":{"name":"Bišonek","emoji":"☁️","tagline":"Bílý obláček","lead":"Bílý obláček s černýma korálkovýma očima a věčně dobrou náladou. Poradíme vám vše o povaze, zdraví, péči o kudrnatou srst, výchově, ceně i o tom, pro koho se bišonek hodí - a proč je skvělou volbou i do bytu.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":5,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Veselá, přátelská a mazlivá povaha","Skvělý do bytu i pro začátečníky","Téměř nelíná, vhodný pro alergiky","Přiměřené nároky na pohyb","Dlouhověké, celkově zdravé plemeno"],"cons":["Vysoce náročná péče o srst","Vyšší náklady na pravidelný groomig","Špatně snáší dlouhou samotu","Zcela nevhodný jako hlídač","Sklon ke štěkání bez výchovy"],"price":"20 000–35 000 Kč","height":"23–30 cm v kohoutku","weight":"3–6 kg"},"baset":{"name":"Baset","emoji":"👂","tagline":"Dlouhé uši, klidná duše","lead":"Krátkonohý francouzský barvář s dlouhýma ušima, smutnýma očima a nezaměnitelným klidem. Poradíme vám vše o povaze, zdraví, péči o srst a uši, výchově, ceně i o tom, pro koho se baset hodí - a proč je i přes tvrdohlavost skvělým rodinným psem.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":2,"Náročnost péče o srst":2,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":2},"pros":["Klidná, mírumilovná a laskavá povaha","Výborný rodinný pes, skvělý s dětmi","Přiměřené nároky na pohyb","Minimální péče o srst","Vhodný i do bytu"],"cons":["Tvrdohlavá, svéhlavá povaha","Náchylnost k zánětům uší","Riziko potíží s páteří","Vysoký sklon k nadváze","Zcela nevhodný jako hlídač"],"price":"20 000–35 000 Kč","height":"33–38 cm v kohoutku","weight":"20–29 kg"},"bostonsky-terier":{"name":"Bostonský teriér","emoji":"🐾","tagline":"Americký gentleman","lead":"Malý „gentleman v smokingu\" s velkýma ušima a veselou náladou. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se bostonský teriér hodí - a proč je skvělou volbou i do bytu.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Veselá, přátelská a přizpůsobivá povaha","Skvělý do bytu i pro začátečníky","Minimální péče o srst","Přiměřené nároky na pohyb","Dobrý společník na cestování"],"cons":["Dýchací potíže kvůli krátkému čenichu","Horší snášenlivost horka","Zvýšené riziko očních problémů","Zcela nevhodný jako hlídač","Špatně snáší dlouhou samotu"],"price":"25 000–40 000 Kč","height":"38–43 cm v kohoutku","weight":"dělí se do tří kategorií - do 6,8 kg, 6,8–9 kg a 9–11,3 kg"},"havansky-psik":{"name":"Havanský psík","emoji":"🐩","tagline":"Kubánský mazlík","lead":"Veselý kubánský mazlík s dlouhou hebkou srstí a povahou stvořenou pro rodinu. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se havanský psík hodí - a proč patří mezi nejpřátelštější malá plemena vůbec.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Veselá, přátelská a mazlivá povaha","Výborný rodinný pes, skvělý s dětmi","Skvělý do bytu i pro začátečníky","Přiměřené nároky na pohyb","Dlouhověké, celkově zdravé plemeno"],"cons":["Náročná péče o dlouhou srst","Vyšší náklady na pravidelný groomig","Špatně snáší dlouhou samotu","Zcela nevhodný jako hlídač","Sklon ke štěkání bez výchovy"],"price":"20 000–35 000 Kč","height":"21–29 cm v kohoutku","weight":"3–6 kg"},"papillon":{"name":"Papillon","emoji":"🦋","tagline":"Motýlí uši, velké srdce","lead":"Elegantní drobeček s motýlíma ušima a duší mnohem větší, než napovídá jeho velikost. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se papillon hodí - a proč je i přes svou křehkost překvapivě čilý a učenlivý.","ratings":{"Vhodnost do bytu":5,"Vhodný pro rodiny s dětmi":2,"Vhodný pro začátečníky":4,"Potřeba pohybu":2,"Náročnost péče o srst":3,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Mimořádně chytrý a učenlivý","Skvělý do bytu i pro začátečníky","Dlouhověké, celkově zdravé plemeno","Přiměřené nároky na pohyb","Nezaměnitelný, elegantní vzhled"],"cons":["Křehká, drobná stavba těla","Riziko úrazu u malých dětí","Nevhodný s velkými nemotornými psy","Zcela nevhodný jako hlídač","Sklon ke štěkání bez výchovy"],"price":"20 000–35 000 Kč","height":"20–28 cm v kohoutku","weight":"2–5 kg"},"sarpej":{"name":"Šarpej","emoji":"🐶","tagline":"Vrásčitý mudrc","lead":"Starobylé čínské plemeno se snadno rozpoznatelnou vrásčitou kůží a modře zbarveným jazykem. Poradíme vám vše o povaze, zdravotních specifikách spojených s kůží, péči, výcviku, výživě a ceně štěněte tohoto nezávislého, ale oddaného psa.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":2,"Potřeba pohybu":2,"Náročnost péče o srst":3,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":2},"pros":["Klidná, důstojná povaha","Vhodný i do bytu","Nízká štěkavost","Nenáročná péče o srst","Nezaměnitelný, originální vzhled"],"cons":["Náchylnost k entropiu a kožním zánětům","Šarpejská horečka jako plemenné riziko","Náročná péče o kožní záhyby","Nezávislá, místy tvrdohlavá povaha","Rezervovanost k cizím lidem a psům"],"price":"20 000–35 000 Kč","height":"44–51 cm v kohoutku","weight":"18–30 kg"},"whippet":{"name":"Whippet","emoji":"🐕","tagline":"Gaučový sprinter","lead":"Nejrychlejší pes své váhové kategorie, a přitom jeden z nejklidnějších gaučových společníků. Poradíme vám vše o povaze, historii anglického dostihového chrtíka, vhodnosti pro rodiny, zdraví, péči i o ceně štěněte.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":4,"Potřeba pohybu":3,"Náročnost péče o srst":1,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":4},"pros":["Nejrychlejší pes své váhové kategorie","Doma mimořádně klidný gaučový společník","Nenáročná péče o krátkou srst","Nízká štěkavost","Vhodný i do menšího bytu"],"cons":["Silně mrzne v chladném počasí","Silný lovecký pud vůči malým zvířatům","Tenká kůže náchylná k oděrkám","Nevhodný do domácnosti s kočkami a hlodavci","Citlivost na některá anestetika"],"price":"20 000–35 000 Kč","height":"psi 47–51 cm, feny 44–47 cm v kohoutku","weight":"11–20 kg, podle výšky a pohlaví"},"nemecky-ovcak":{"name":"Německý ovčák","emoji":"🐕‍🦺","tagline":"Pracovní univerzál","lead":"Inteligentní, oddaný a všestranný pracovní pes - i náročný parťák, který potřebuje pohyb, výcvik a čas. Poradíme vše o povaze, výchově, zdraví (klouby, torze), péči, ceně a o tom, pro koho se ovčák hodí.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Cvičitelnost":5,"Náročnost péče o srst":4,"Hlídací instinkt":5},"pros":["Mimořádně inteligentní a cvičitelný","Věrný a oddaný rodině","Výborný hlídač a pracovní pes","Všestranný - výcvik, sporty, služba","S dobrou socializací skvělý s dětmi"],"cons":["Potřebuje hodně pohybu a mentální práce","Silně líná po celý rok","Zdravotní rizika (klouby, torze, DM)","Vyžaduje zkušenější a důsledné vedení","Nevhodný do malého bytu bez aktivity"],"price":"20 000–40 000 Kč","height":"psi 60–65 cm, feny 55–60 cm","weight":"zhruba 22–40 kg podle pohlaví a linie"},"zlaty-retrivr":{"name":"Zlatý retrívr","emoji":"🦮","tagline":"Rodinný klasik","lead":"Vysněný rodinný pes - přátelský, trpělivý a jeden z nejlépe cvičitelných. Poradíme vše o povaze, vhodnosti pro rodiny a začátečníky, zdraví (klouby, sklon k nádorům), péči o srst, ceně a o tom, pro koho se retrívr hodí.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":5,"Potřeba pohybu":4,"Cvičitelnost":5,"Náročnost péče o srst":4,"Hlídací instinkt":1},"pros":["Skvělý a spolehlivý rodinný pes","Výborný a trpělivý s dětmi","Jeden z nejlépe cvičitelných psů","Přátelský a vyrovnaný k lidem i psům","Ideální i pro začátečníky"],"cons":["Hodně líná - zlaté chlupy všude","Potřebuje hodně pohybu a společnosti","Špatně snáší samotu (separační úzkost)","Sklon k obezitě a k nádorům","Není hlídač - vítá i cizí"],"price":"20 000–35 000 Kč","height":"psi zhruba 56–61 cm, feny 51–56 cm","weight":"přibližně 25–34 kg"},"labradorsky-retrivr":{"name":"Labradorský retrívr","emoji":"🐕","tagline":"Nejoblíbenější plemeno","lead":"Nejoblíbenější pes světa - labrador je přátelský, energický a k lidem upřímně nadšený. Poradíme vše o povaze, vhodnosti pro rodiny a začátečníky, zdraví (klouby, obezita), péči o srst, ceně a o tom, pro koho se labrador hodí.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":5,"Potřeba pohybu":4,"Cvičitelnost":5,"Náročnost péče o srst":3,"Hlídací instinkt":1},"pros":["Skvělý rodinný pes pro začátečníky i zkušené","Výborný s dětmi, přátelský ke všem","Jeden z nejlépe cvičitelných psů","Kratší srst - méně péče než u zlatého retrívra","Ideální sportovní partner (canicross, aport, plavání)"],"cons":["Silné sklony k obezitě - hlídání váhy je nutnost","Jako štěně bouřlivý a destruktivní, dospívá pomalu","Potřebuje hodně pohybu a společnosti","Tahá na vodítku (bez výcviku)","Není hlídač - vítá i cizí"],"price":"20 000–35 000 Kč","height":"psi 56–57 cm, feny 54–56 cm","weight":"přibližně 25–36 kg"},"bigl":{"name":"Bígl","emoji":"🦴","tagline":"Nos na první místě","lead":"Věčně dobře naložený smečkový honič s nosem, který přebije jakýkoli povel. Bígl je skvělý rodinný pes - pokud přijmete, že přivolání a hlídání váhy budou vaše dvě celoživotní témata.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Cvičitelnost":2,"Náročnost péče o srst":1,"Hlídací instinkt":2},"pros":["Výjimečně přátelský ke všem lidem i psům","Skvělý a trpělivý pes pro rodiny s dětmi","Odolné zdraví a dlouhé dožití","Minimální nároky na péči o srst","Silně motivovaný jídlem - snadné odměňování"],"cons":["Nespolehlivé přivolání - nos vždy vyhraje","Hlasitý a nosný projev, špatně snáší samotu","Extrémní sklon k obezitě a krádežím jídla","Útěkář - vyžaduje důkladné oplocení","Jako hlídač zcela nepoužitelný"],"price":"15 000–30 000 Kč","height":null,"weight":null},"bernsky-salasnicky-pes":{"name":"Bernský salašnický pes","emoji":"🏔️","tagline":"Klidný obr","lead":"Velký, klidný a přítulný pes s nádhernou trojbarevnou srstí. Poradíme vám vše o povaze, zdraví (a proč je dožití tak krátké), péči o dlouhou srst, ceně i o tom, pro koho se bernský salašnický pes hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Ideální rodinný pes - jeden z nejlepších","Klidný, laskavý a trpělivý","Skvělý s dětmi","Krásný, výrazný vzhled","Velmi věrný a oddaný"],"cons":["Velmi krátké dožití (7–10 let)","Vysoké riziko rakoviny (až 50 %)","Extrémní línání po celý rok","Velký pes - potřeba prostoru i vyšší náklady","Nesnáší horko"],"price":"25 000–50 000 Kč","height":"58–70 cm v kohoutku (psi větší, feny menší)","weight":"36–50 kg"},"nemecky-boxer":{"name":"Německý boxer","emoji":"🥊","tagline":"Hravý svalovec","lead":"Svalnatý, energický pes se srdcem velkého dítěte. Poradíme vám vše o povaze, zdraví (pozor na nádory a srdce), péči, výživě, ceně i o tom, pro koho se německý boxer hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Náročnost péče o srst":1,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":5},"pros":["Vynikající rodinný pes","Skvělý s dětmi - trpělivý a ochranitelský","Hravý a energický - zábava pro celou rodinu","Loajální strážce","Minimální péče o srst"],"cons":["Vysoký výskyt rakoviny mezi plemeny","Kratší průměrné dožití","Bouřlivý a bláznivý v mládí","Nesnáší extrémní teploty (horko i zimu)","Může být tvrdohlavý"],"price":"15 000–35 000 Kč","height":"53–63 cm v kohoutku (psi vyšší, feny menší)","weight":"25–32 kg"},"chodsky-pes":{"name":"Chodský pes","emoji":"🌲","tagline":"České národní plemeno","lead":"České národní plemeno s vlkošedou srstí, obnovené z historických pramenů Chodska. Poradíme vám vše o povaze, chuti pracovat, sportovním využití, zdraví, péči, ceně i o tom, pro koho se chodský pes hodí - a proč patří mezi nejzdravější plemena u nás.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":4,"Potřeba pohybu":4,"Náročnost péče o srst":3,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Jedno z nejzdravějších plemen u nás","Výborný rodinný pes, skvělý s dětmi","Učenlivý a ochotný spolupracovat","Ideální velikost - 17–25 kg","Univerzální sportovec i záchranář"],"cons":["Hlasitý ohlašovač - v bytě může být problém","Vysoká potřeba pohybu a práce","Silné sezónní línání","Špatně snáší dlouhou samotu","Zatím neuznaný FCI - omezené uplatnění na mezinárodních výstavách"],"price":"15 000–28 000 Kč","height":"psi 52–55 cm, feny 49–52 cm v kohoutku","weight":"psi 20–25 kg, feny 17–21 kg"},"bily-svycarsky-ovcak":{"name":"Bílý švýcarský ovčák","emoji":"❄️","tagline":"Mírný bělouš","lead":"Ovčák se vzhledem, který nepřehlédnete, a povahou výrazně mírnější než jeho německý příbuzný. Poradíme vám vše o citlivé povaze, péči o bílou srst, mutaci MDR1, zdraví, ceně i o tom, pro koho se bílý švýcarský ovčák hodí - a pro koho ne.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Náročnost péče o srst":3,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":5},"pros":["Výborný rodinný pes, skvělý s dětmi","Mírnější a méně ostrý než německý ovčák","Velmi učenlivý, ideální do sportu","Rovnější hřbet a zdravější stavba","Nezapáchá, srst se čistí sama"],"cons":["Sezónně velmi silně líná","Vysoké nároky na pohyb a zaměstnání","Citlivý - tvrdé metody ho zablokují","Špatně snáší dlouhou samotu","Mutace MDR1 - nutný DNA test"],"price":"20 000–38 000 Kč","height":"psi 58–66 cm, feny 53–61 cm v kohoutku","weight":"psi 30–40 kg, feny 25–35 kg"},"cesky-fousek":{"name":"Český fousek","emoji":"🦆","tagline":"Univerzál do revíru","lead":"Nejrozšířenější české lovecké plemeno a univerzál, který zvládne práci v poli, v lese i ve vodě. Poradíme vám vše o povaze, obrovské potřebě práce, trimování hrubé srsti, zdraví, ceně i o tom, pro koho se český fousek hodí - a proč to není pes do bytu.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":5,"Náročnost péče o srst":3,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Univerzální lovecký pes - pole, les i voda","Doma klidný a vyrovnaný","Výborný s dětmi","Zdravé plemeno chované na užitkovost","Odolný vůči počasí i terénu"],"cons":["Bez práce je frustrovaný a ničivý","Do bytu se prakticky nehodí","Silný lovecký pud - náročné přivolání","Nutné trimování srsti 2× ročně","Vousy zachytávají vodu a nečistoty"],"price":"15 000–28 000 Kč","height":"psi 60–66 cm, feny 58–62 cm v kohoutku","weight":"psi 28–34 kg, feny 22–28 kg"},"bordoska-doga":{"name":"Bordoská doga","emoji":"🍷","tagline":"Trpělivý rodinný obr","lead":"Francouzský molossovitý obr s vrásčitou tlamou a obřím srdcem - v přeneseném i doslovném slova smyslu. Poradíme vám vše o povaze, zdraví, péči o kůži, výchově, ceně i o tom, pro koho se bordoská doga hodí a proč patří mezi nejkratčeji žijící plemena.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":2,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Mimořádně klidná a oddaná rodině","Výborný trpělivý společník pro děti","Přirozený, neagresivní hlídač domu","Nižší nároky na intenzitu pohybu","Krátká srst nenáročná na česání"],"cons":["Krátká průměrná délka života (5–8 let)","Vysoké riziko srdečních chorob","Silné slintání a hlasité chrápání","Vysoké náklady na veterinární péči","Špatně snáší horko a velkou zátěž"],"price":"25 000–45 000 Kč","height":"psi 60–68 cm, feny 58–66 cm v kohoutku","weight":"psi minimálně 50 kg, feny minimálně 45 kg (často 55–65 kg)"},"bullmastif":{"name":"Bullmastif","emoji":"🐕","tagline":"Tichý noční hlídač","lead":"Anglický „noční hlídač“ s tichou silou - bullmastif byl vyšlechtěn k zadržení pytláků beze slova a beze kousnutí. Poradíme vám vše o povaze, zdraví, péči, výchově, ceně i o tom, pro koho se toto klidné, ale mohutné plemeno hodí.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":2,"Náročnost péče o srst":1,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":4},"pros":["Klidný a tichý, nepřehnaně štěkavý hlídač","Oddaný rodině, trpělivý s dětmi","Nižší nároky na intenzitu pohybu","Krátká srst nenáročná na péči","Přirozený strážní instinkt bez výcviku"],"cons":["Kratší průměrná délka života (7–9 let)","Zvýšené riziko nádorových onemocnění","Velká síla vyžaduje důsledné vedení","Špatně snáší horko a intenzivní zátěž","Vysoké náklady na krmivo a veterinární péči"],"price":"25 000–40 000 Kč","height":"psi 64–69 cm, feny 61–66 cm v kohoutku","weight":"psi 50–59 kg, feny 41–50 kg"},"samojed":{"name":"Samojed","emoji":"❄️","tagline":"Usměvavý bílý špic","lead":"Zářivě bílý sibiřský špic s věčným úsměvem na tváři. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se samojed hodí - a proč z něj rozhodně nebude hlídač.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Náročnost péče o srst":4,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":5},"pros":["Mimořádně přátelský ke všem lidem","Skvělý rodinný pes, výborný s dětmi","Nezaměnitelný, oblíbený vzhled","Vhodný pro tažné psí sporty","Dobré zdraví a nadprůměrné dožití"],"cons":["Zcela nevhodný jako hlídač","Vysoké nároky na pohyb","Náročná péče o srst, silné línání","Špatně snáší dlouhou samotu","Zvýšené riziko cukrovky"],"price":"30 000–50 000 Kč","height":"psi 54–60 cm, feny 50–56 cm v kohoutku","weight":"20–30 kg"},"kokrspanel":{"name":"Kokršpaněl","emoji":"🌸","tagline":"Veselý společník","lead":"Veselý anglický lovecký pes s hedvábnýma ušima a srdcem na dlani. Poradíme vám vše o povaze, zdraví, péči o srst a uši, výchově, ceně i o tom, pro koho se kokršpaněl hodí - a proč patří mezi nejoblíbenější rodinná plemena.","ratings":{"Vhodnost do bytu":4,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":4,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Veselá, přátelská a přítulná povaha","Výborný rodinný pes, skvělý s dětmi","Snadno vychovatelný, i pro začátečníky","Přiměřené nároky na pohyb","Skvělý čich, dobrý na čichové hry"],"cons":["Náchylnost k zánětům uší","Náročná pravidelná péče o srst","Sklon k nadváze","Zcela nevhodný jako hlídač","Riziko dědičných očních onemocnění"],"price":"20 000–35 000 Kč","height":"psi 39–41 cm, feny 37–39 cm v kohoutku","weight":"13–14,5 kg"},"setr":{"name":"Setr","emoji":"🐕","tagline":"Ohnivě kaštanový aristokrat","lead":"Ohnivě kaštanový irský aristokrat s hedvábnou srstí a nezastavitelnou energií. Poradíme vám vše o povaze, zdraví, péči o srst, výcviku, ceně i o tom, pro koho se irský setr hodí - a proč potřebuje aktivního majitele s velkou trpělivostí.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Náročnost péče o srst":3,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":3},"pros":["Veselá, přátelská a mazlivá povaha","Výborný rodinný pes, skvělý s dětmi","Nezaměnitelný, elegantní vzhled","Přátelský ke všem lidem i psům","Skvělý parťák do psích sportů"],"cons":["Obrovská potřeba pohybu","Pomalé dospívání, dlouho štěněčí","Náročná péče o srst","Zcela nevhodný jako hlídač","Riziko torze žaludku"],"price":"20 000–35 000 Kč","height":"psi 62–67 cm, feny 55–62 cm v kohoutku","weight":"25–32 kg"},"knirac":{"name":"Knírač","emoji":"🐕","tagline":"Vousatý všestranný pes","lead":"Německý všestranný pes s výrazným vousatým čenichem a huňatým obočím. Poradíme vám vše o povaze, zdraví, péči o drátěnou srst, výchově, ceně i o tom, pro koho se knírač hodí - a proč patří mezi nejvšestrannější pracovní plemena.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":3},"pros":["Inteligentní a všestranný","Věrný a oddaný rodině","Přirozeně dobrý hlídač","Téměř nelíná, vhodný pro alergiky","Dlouhověké, zdravé plemeno"],"cons":["Sebevědomá, silná povaha","Náročné trimování srsti","Nevhodný pro úplné začátečníky","Sklon ke štěkání bez výchovy","Riziko pankreatitidy"],"price":"18 000–30 000 Kč","height":"45–50 cm v kohoutku","weight":"14–20 kg"},"bernardyn":{"name":"Bernardýn","emoji":"🏔️","tagline":"Horský záchranář","lead":"Mohutný švýcarský horský obr s laskavým výrazem a legendární minulostí záchranáře v Alpách. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se bernardýn hodí - a proč je i navzdory velikosti výborným rodinným psem.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":2,"Potřeba pohybu":2,"Náročnost péče o srst":3,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":3},"pros":["Mimořádně klidná a laskavá povaha","Výborný s dětmi, trpělivý","Snadno vychovatelný","Přiměřené nároky na pohyb","Impozantní, nezaměnitelný vzhled"],"cons":["Krátká délka života","Vysoké riziko kloubních problémů","Výrazné línání srsti","Vysoké náklady na krmivo a veterinu","Špatně snáší horké počasí"],"price":"25 000–40 000 Kč","height":"psi 70–90 cm, feny 65–80 cm v kohoutku","weight":"54–90 kg, výjimečně i více"},"novofundlandsky-pes":{"name":"Novofundlandský pes","emoji":"🌊","tagline":"Vodní zachránce","lead":"Mohutný kanadský vodní obr s laskavou povahou a plovacími blánami mezi prsty. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se novofundlandský pes hodí - a proč patří mezi nejoddanější velká plemena.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":2,"Potřeba pohybu":2,"Náročnost péče o srst":4,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":3},"pros":["Mimořádně klidná a laskavá povaha","Výborný s dětmi, trpělivý","Skvělý plavec","Snadno vychovatelný","Přiměřené nároky na pohyb"],"cons":["Náročná péče o srst","Vysoké riziko kloubních a srdečních problémů","Výrazné línání srsti","Vysoké náklady na krmivo a veterinu","Špatně snáší horké počasí"],"price":"25 000–40 000 Kč","height":"psi 71–74 cm, feny 66–69 cm v kohoutku","weight":"psi 60–68 kg, feny 45–55 kg"},"leonberger":{"name":"Leonberger","emoji":"🦁","tagline":"Lví hříva, měkké srdce","lead":"Německý horský obr s lvíhřívou a měkkým srdcem. Poradíme vám vše o povaze, zdraví, péči o dlouhou srst, výchově, ceně i o tom, pro koho se leonberger hodí - a proč patří mezi nejklidnější velká plemena vůbec.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":3},"pros":["Mimořádně klidná a laskavá povaha","Výborný s dětmi, trpělivý","Snadno vychovatelný","Dobrý plavec","Impozantní, nezaměnitelný vzhled"],"cons":["Krátká délka života","Vysoké riziko kloubních problémů","Náročná péče o dlouhou srst","Vysoké náklady na krmivo a veterinu","Špatně snáší horké počasí"],"price":"25 000–40 000 Kč","height":"psi 72–80 cm, feny 65–75 cm v kohoutku","weight":"psi 54–77 kg, feny 41–61 kg"},"nemecka-doga":{"name":"Německá doga","emoji":"🐴","tagline":"Jemný obr","lead":"Obří, ale mimořádně vyrovnaný pes, kterému se přezdívá „Apollo mezi psy“. Poradíme vám vše o povaze, vhodnosti pro rodinu, zdravotních rizicích spojených s obřím vzrůstem, péči, výživě, výchově a ceně štěněte tohoto německého národního plemene.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Náročnost péče o srst":1,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":4},"pros":["Mimořádně klidná a nekonfliktní povaha","Výborný, oddaný rodinný pes","Nenáročná péče o krátkou srst","Nízká štěkavost","Vznešený, výjimečný vzhled"],"cons":["Krátký věk dožití - obvykle jen 7–10 let","Vysoké riziko žaludeční torze","Vysoké náklady na krmivo a veterinární péči","Potřeba velkého prostoru a XXL vybavení","Náchylnost k srdečním a kloubním onemocněním"],"price":"25 000–45 000 Kč","height":"psi min. 80 cm, feny min. 72 cm v kohoutku (ideál bývá vyšší)","weight":"psi 54–90 kg, feny 45–59 kg"},"airedale-terier":{"name":"Airedale teriér","emoji":"🐕","tagline":"Král teriérů","lead":"„Král teriérů\" - největší a jeden z nejvšestrannějších teriérů vůbec. Poradíme vám vše o povaze, energii, náročné péči o drátěnou srst, zdraví, výcviku a ceně štěněte tohoto sebevědomého anglického plemene.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":4,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":3},"pros":["Inteligentní a všestranný pes","Dobré celkové zdraví","Srst téměř nelíná","Oddaný a hravý k vlastní rodině","Vhodný na výcvik a psí sporty"],"cons":["Nezávislá, místy tvrdohlavá povaha","Náročná péče o srst - nutnost trimování","Vysoká potřeba pohybu a podnětů","Silný kořistnický pud","Může být dominantní k jiným psům"],"price":"20 000–35 000 Kč","height":"psi i feny orientačně 56–61 cm v kohoutku","weight":"23–29 kg"},"anglicky-springr-spanel":{"name":"Anglický špringršpaněl","emoji":"🐾","tagline":"Energický vyháněč","lead":"Nejstarší anglický vyháněcí (flushing) španěl a předek většiny dnešních španělských plemen. Poradíme vám vše o povaze, energii, zdraví, péči o srst, výcviku a ceně štěněte tohoto všestranného loveckého i rodinného psa.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":3,"Potřeba pohybu":4,"Náročnost péče o srst":3,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Přátelská, nekonfliktní povaha","Výborný rodinný pes, skvělý s dětmi","Mimořádně učenlivý a chce se líbit","Všestranné využití - lov, sport, společník","Dobré celkové zdraví a dožití"],"cons":["Vysoká potřeba pohybu a mentální práce","Silný lovecký a čichový pud","Náchylnost k zánětům uší","Sklon k obezitě při nedostatku pohybu","Náročnější péče o osrstěné partie"],"price":"15 000–30 000 Kč","height":"psi 48–51 cm, feny 45–48 cm v kohoutku","weight":"18–25 kg"},"irsky-vlkodav":{"name":"Irský vlkodav","emoji":"🐺","tagline":"Nejvyšší pes na světě","lead":"Nejvyšší plemeno psa na světě a přitom jeden z nejmírnějších obrů, jaké potkáte. Poradíme vám vše o povaze, historii lovce vlků, zdravotních rizicích spojených s obřím vzrůstem, péči, výživě, výchově i o tom, pro koho se irský vlkodav opravdu hodí.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Náročnost péče o srst":2,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":3},"pros":["Mimořádně klidná a nekonfliktní povaha","Výborný, trpělivý rodinný pes","Nízká štěkavost","Mírnější pohybové nároky, než by velikost naznačovala","Nenáročná péče o srst"],"cons":["Nejkratší věk dožití mezi plemeny - obvykle jen 6–8 let","Vysoké riziko srdečních chorob a rakoviny kostí","Vysoké náklady na krmivo a veterinární péči","Potřeba velkého prostoru a XXL vybavení","Silný lovecký pud vůči malým zvířatům"],"price":"35 000–60 000 Kč","height":"psi min. 79 cm, feny min. 71 cm v kohoutku (standard udává minimum, reálně bývají vyšší)","weight":"psi 54–70 kg, feny 40–55 kg"},"kolie":{"name":"Kolie","emoji":"🐕","tagline":"Lassie mezi psy","lead":"Elegantní dlouhosrstý pastevecký pes, který se díky filmové Lassie stal jedním z nejznámějších plemen na světě. Poradíme vám vše o povaze, historii skotských ovčáků, vhodnosti pro rodiny, zdraví, náročné péči o bohatou srst i o ceně štěněte.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":5,"Vhodný pro začátečníky":4,"Potřeba pohybu":3,"Náročnost péče o srst":4,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Výborný, ochranitelský rodinný pes","Jemná a citlivá povaha, snadná výchova","Vysoká inteligence a učenlivost","Klidnější a snáze zvladatelná než border kolie","Elegantní, snadno rozpoznatelný vzhled"],"cons":["Náročná péče o dlouhou srst","Silné sezónní línání dvakrát ročně","Sklon k honění a štěkání na pohyb","Citlivost na hrubé zacházení","Dědičná zdravotní rizika specifická pro plemeno (CEA, MDR1)"],"price":"18 000–30 000 Kč","height":"psi 56–61 cm, feny 51–56 cm v kohoutku","weight":"psi 20–29 kg, feny 18–25 kg"},"bulterier":{"name":"Bulteriér","emoji":"🐶","tagline":"Vejčitá hlava, velké srdce","lead":"Nezaměnitelné plemeno s vejčitou hlavou a bezstarostným, hravým temperamentem. Poradíme vám vše o povaze, historii anglického bull teriéra, vhodnosti pro rodiny, zdravotních rizicích, péči, výchově i o ceně štěněte.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":3,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Nezaměnitelný, výrazný vzhled","Hravá a společenská povaha","Nenáročná péče o krátkou srst","Silné pouto s rodinou","Odolné, robustní plemeno"],"cons":["Tvrdohlavost náročná na výchovu","Riziko konfliktů se psy stejného pohlaví","Sklon ke kompulzivnímu chování bez stimulace","Riziko vrozené hluchoty u bílých jedinců","Nesnáší dlouhé osamocení"],"price":"20 000–35 000 Kč","height":"45–55 cm v kohoutku (standard výšku přesně neurčuje, důležitý je poměr k hmotnosti)","weight":"22–38 kg, psi bývají těžší než feny"},"border-kolie":{"name":"Border kolie","emoji":"🐑","tagline":"Nejchytřejší pes světa","lead":"Nejinteligentnější plemeno na světě - a zároveň jedno z nejnáročnějších. Border kolie potřebuje práci, ne jen procházku. Přinášíme vše o povaze, obrovských nárocích na pohyb, zdravotních testech, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Cvičitelnost":5,"Náročnost péče o srst":3,"Hlídací instinkt":3},"pros":["Mimořádně inteligentní a učenlivá","Špičkový sportovní partner do všech psích disciplín","Silná vazba na majitele a ochota spolupracovat","Zdravé a dlouhověké plemeno","Většinu dědičných vad lze u rodičů otestovat"],"cons":["Extrémní nároky na pohyb i mentální práci","Bez práce si najde vlastní zábavu - obvykle problematickou","Sklon k obsesivnímu chování (stíny, světla, auta)","Citlivá na hluk, stres a tvrdé zacházení","Zcela nevhodná pro začátečníky a málo aktivní domácnosti"],"price":"20 000–40 000 Kč","height":null,"weight":null},"jack-russell-terier":{"name":"Jack Russell teriér","emoji":"⚡","tagline":"Energie v malém těle","lead":"Malý pes s energií, která by stačila třem velkým. Jack Russell teriér je nebojácný, chytrý a nesmírně živý - a rozhodně to není klidný mazlíček do klína. Přinášíme vše o povaze, loveckém pudu, zdraví, výchově a ceně štěněte.","ratings":{"Vhodnost do bytu":3,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Cvičitelnost":4,"Náročnost péče o srst":2,"Hlídací instinkt":4},"pros":["Mimořádně zdravé a dlouhověké plemeno","Chytrý a učenlivý - skvělý ve psích sportech","Velká osobnost v praktické velikosti","Nenáročný na péči o srst (hladkosrstý typ)","Veselý, odvážný a nesmírně přítulný k rodině"],"cons":["Obrovská potřeba pohybu a zaměstnání","Silný lovecký pud - nespolehlivé přivolání","Hlasitý štěkač a vášnivý kopáč","Může být konfliktní k jiným psům","Nevhodný do domácnosti s hlodavci nebo králíky"],"price":"12 000–25 000 Kč","height":null,"weight":null},"sibersky-husky":{"name":"Sibiřský husky","emoji":"🐺","tagline":"Vytrvalec pro aktivní","lead":"Modré oči, vlčí elegance a nekonečná energie - sibiřský husky je plemeno, které doslova bere dech. Ale je to také jedno z nejnáročnějších plemen pro chov. Poradíme vše o povaze, výchově, zdraví, útěkách, línání a ceně.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Cvičitelnost":2,"Náročnost péče o srst":5,"Hlídací instinkt":1},"pros":["Mimořádně krásný a charakteristický vzhled","Přátelský a hravý k lidem i psům","Relativně zdravý s dlouhým dožitím","Ideální sportovní partner pro aktivní lidi","Nevyžaduje agresivní výcvik - pozitivní motivace funguje"],"cons":["Extrémní línání - srst doslova všude","Silný útěkářský instinkt - nutný bezpečný plot","Vyjí a vokalizuje - problematické v bytovém domě","Velmi vysoká potřeba pohybu (2+ h denně)","Nespolehlivé přivolání - nelze pustit volně"],"price":"20 000–35 000 Kč","height":"psi 53–60 cm, feny 51–56 cm","weight":"psi 20–27 kg, feny 16–23 kg"},"dalmatin":{"name":"Dalmatín","emoji":"🐾","tagline":"Elegantní atlet","lead":"Elegantní atletický pes s nezaměnitelnými skvrnami a nekonečnou energií. Poradíme vám vše o povaze, zdraví (pozor na hluchotu a urátové kameny), péči, ceně i o tom, pro koho se dalmatín hodí - a pro koho rozhodně ne.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Náročnost péče o srst":2,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Krásný a nezaměnitelný vzhled","Skvělý parťák pro běh a cyklistiku","Inteligentní a učenlivý","Přátelský a věrný rodině","Dlouhé dožití (10–13 let)"],"cons":["Extrémně náročný na pohyb (min. 2 hodiny denně)","Velmi línající srst (bílé chlupy všude, celoročně)","Riziko vrozené hluchoty (až 30 %)","Speciální nároky na výživu (metabolismus purinů)","Nevhodný pro líné nebo zaneprázdněné majitele"],"price":"15 000–35 000 Kč","height":"54–61 cm v kohoutku","weight":"24–32 kg"},"rotvajler":{"name":"Rotvajler","emoji":"🛡️","tagline":"Klidná síla","lead":"Mohutný strážce s klidnou silou a neochvějnou loajalitou. Poradíme vám vše o povaze, zdraví, výchově, ceně i o tom, pro koho se rotvajler hodí - a pro koho rozhodně ne.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":4,"Náročnost péče o srst":2,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Vynikající strážce a ochránce","Hluboce loajální a oddaný rodině","Klidný a vyrovnaný temperament","Inteligentní a učenlivý","Odolná, nenáročná srst"],"cons":["Rozhodně NENÍ pro začátečníky","Vyžaduje důslednou výchovu a socializaci","Kratší dožití (8–10 let)","Zdravotní problémy - klouby, rakovina","Může být nebezpečný bez správné socializace"],"price":"20 000–45 000 Kč","height":"psi 61–69 cm, feny 56–63 cm v kohoutku","weight":"36–60 kg (psi obvykle 50–60 kg, feny 36–48 kg)"},"australsky-ovcak":{"name":"Australský ovčák","emoji":"🤠","tagline":"Chytrý pracant","lead":"Chytrý pracant s hlavou plnou nápadů, který navzdory jménu vznikl v Americe. Poradíme vám vše o povaze, obrovské potřebě práce, genetice merle a MDR1, zdraví, péči, ceně i o tom, pro koho se australský ovčák hodí - a pro koho rozhodně ne.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Náročnost péče o srst":3,"Štěkavost":4,"Fixace na člověka (nesnáší samotu)":5},"pros":["Mimořádně inteligentní a učenlivý","Skvělý sportovní parťák pro agility i canicross","Velmi vázaný na rodinu, přítulný","Zdravé a dlouhověké plemeno","Vhodná velikost - zvládnutelný i pro ženy"],"cons":["Obrovská potřeba práce - nuda = destrukce","Nevhodný pro úplné začátečníky","Pastevecký instinkt (honění dětí, cyklistů)","Sezónně velmi silně líná","Špatně snáší dlouhou samotu"],"price":"25 000–45 000 Kč","height":"psi 51–58 cm, feny 46–53 cm v kohoutku","weight":"16–32 kg podle pohlaví a linie"},"belgicky-ovcak-malinois":{"name":"Belgický ovčák malinois","emoji":"🚓","tagline":"Pracovní extrém","lead":"Nejrozšířenější služební pes na světě a zároveň plemeno, které se nejčastěji dostává do špatných rukou. Poradíme vám vše o extrémním pracovním nasazení, výcviku, zdraví, ceně i o tom, pro koho se malinois hodí - a proč pro naprostou většinu lidí ne.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Náročnost péče o srst":2,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":5},"pros":["Nejlepší pracovní pes současnosti","Velmi zdravé plemeno bez extrémních rysů","Učí se extrémně rychle","Nervově pevný a odvážný","Minimální péče o srst"],"cons":["Naprosto nevhodný pro začátečníky","2–3 hodiny práce denně, každý den","Silné kořistnické chování - reaguje na pohyb","V mládí extrémně bouřlivý","Do bytu se prakticky nehodí"],"price":"18 000–40 000 Kč","height":"psi 60–66 cm, feny 56–62 cm v kohoutku","weight":"psi 25–30 kg, feny 20–25 kg"},"ceskoslovensky-vlcak":{"name":"Československý vlčák","emoji":"🌙","tagline":"Vlk v rodině","lead":"Plemeno, které vzniklo křížením německého ovčáka s karpatským vlkem - a vlčí dědictví je na něm dodnes znát. Poradíme vám vše o povaze, náročné výchově, útěkářství, zdraví, ceně i o tom, pro koho se československý vlčák hodí - a proč pro většinu lidí ne.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Náročnost péče o srst":3,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":4},"pros":["Mimořádná vytrvalost a odolnost","Velmi zdravé plemeno s dlouhým dožitím","Prakticky neštěká","Silné pouto s rodinou","Vynikající čich - využití v záchranářské kynologii"],"cons":["Zcela nevhodný pro začátečníky","2–3 hodiny skutečné zátěže denně","Geniální útěkář - nutný plot 180 cm","Nedůvěřivý k cizím, náročná socializace","Nespolehlivé přivolání, silný lovecký pud"],"price":"20 000–40 000 Kč","height":"psi minimálně 65 cm, feny minimálně 60 cm v kohoutku (standard uvádí spodní hranici)","weight":"psi minimálně 26 kg, feny minimálně 20 kg"},"cane-corso":{"name":"Cane corso","emoji":"🇮🇹","tagline":"Italský strážce","lead":"Italský potomek starořímských bojových psů, dnes především suverénní strážce statků a rodin. Poradíme vám vše o povaze, zdraví, péči, výchově, ceně i o tom, pro koho se cane corso hodí - a proč rozhodně není plemenem pro první zkušenost se psem.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":4,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":4},"pros":["Vynikající přirozený strážce domu a rodiny","Oddaný a ochranitelský k vlastní rodině","Relativně vyrovnané zdraví, delší dožití","Krátká srst nenáročná na péči","Vysoce inteligentní a učenlivý"],"cons":["Silný teritoriální a strážní pud","Nevhodný pro první psa v životě","Vysoké nároky na pohyb a mentální práci","Vyžaduje intenzivní a včasnou socializaci","Velká síla vyžaduje důsledné vedení"],"price":"25 000–45 000 Kč","height":"psi 64–70 cm, feny 58–66 cm v kohoutku","weight":"obvykle 40–50 kg"},"aljassky-malamut":{"name":"Aljašský malamut","emoji":"🐻","tagline":"Tažný obr severu","lead":"Nejstarší a nejmohutnější severský tažný pes, vyšlechtěný k tahání těžkých nákladů přes zamrzlou Aljašku. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se toto silné plemeno hodí.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":4,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Náročnost péče o srst":4,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":3},"pros":["Mimořádně silný a vytrvalý pracant","Přátelský a láskyplný k rodině","Skvělý parťák na tažné sporty","Výborně snáší zimu a mráz","Dobré zdraví u odpovědně chovaných linií"],"cons":["Zcela nevhodný jako hlídač","Extrémně vysoké nároky na pohyb","Silné sezónní línání","Sklon ke kopání a útěkům","Vyžaduje zkušeného, důsledného majitele"],"price":"25 000–40 000 Kč","height":"psi cca 63,5 cm, feny cca 58,5 cm v kohoutku","weight":"psi 36–43 kg, feny 32–38 kg"},"vizsla":{"name":"Vizsla","emoji":"🐕","tagline":"Maďarský ohař na suchý zip","lead":"Rusově zlatý maďarský ohař s duší přilepenou k majiteli. Poradíme vám vše o povaze, zdraví, péči o srst, výcviku, ceně i o tom, pro koho se vizsla hodí - a proč patří k nejnáročnějším plemenům na pohyb a pozornost.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":2,"Potřeba pohybu":5,"Náročnost péče o srst":1,"Štěkavost":2,"Fixace na člověka (nesnáší samotu)":5},"pros":["Mimořádně oddaná a láskyplná povaha","Inteligentní a rychle se učí","Minimální nároky na péči o srst","Skvělý parťák do psích sportů","Elegantní, nezaměnitelný vzhled"],"cons":["Obrovská potřeba pohybu a pozornosti","Velmi špatně snáší samotu","Citlivá na hrubé zacházení","Špatně snáší chlad","Zvýšené riziko epilepsie a nádorů"],"price":"25 000–45 000 Kč","height":"psi 58–64 cm, feny 54–60 cm v kohoutku","weight":"psi 22–30 kg, feny 18–25 kg"},"vymarsky-ohar":{"name":"Výmarský ohař","emoji":"🌫️","tagline":"Šedý přízrak","lead":"Stříbřitě šedý „šedý přízrak\" s jantarovýma očima a nekonečnou energií. Poradíme vám vše o povaze, zdraví, péči o srst, výcviku, ceně i o tom, pro koho se výmarský ohař hodí - a proč potřebuje zkušeného a aktivního majitele.","ratings":{"Vhodnost do bytu":1,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":5,"Náročnost péče o srst":1,"Štěkavost":3,"Fixace na člověka (nesnáší samotu)":4},"pros":["Nezaměnitelný, elegantní vzhled","Oddaná, přítulná povaha k rodině","Inteligentní a rychle se učí","Minimální nároky na péči o srst","Dobrý hlídač díky ostražitosti"],"cons":["Obrovská potřeba pohybu a zátěže","Nevhodný pro začátečníky","Panovačná, tvrdohlavá povaha","Riziko torze žaludku","Špatně snáší samotu"],"price":"25 000–40 000 Kč","height":"psi 62–70 cm, feny 57–65 cm v kohoutku","weight":"psi 30–40 kg, feny 25–35 kg"},"akita-inu":{"name":"Akita inu","emoji":"🎌","tagline":"Japonský národní poklad","lead":"Důstojné japonské plemeno se srdcem věrného Hačikóa. Poradíme vám vše o povaze, zdraví, péči o srst, výchově, ceně i o tom, pro koho se akita inu hodí - a proč vyžaduje zkušeného a důsledného majitele.","ratings":{"Vhodnost do bytu":2,"Vhodný pro rodiny s dětmi":3,"Vhodný pro začátečníky":1,"Potřeba pohybu":3,"Náročnost péče o srst":3,"Štěkavost":1,"Fixace na člověka (nesnáší samotu)":2},"pros":["Výjimečně věrná a oddaná rodině","Tichý, nepřehnaně štěkavý hlídač","Nezaměnitelný, důstojný vzhled","Přiměřené nároky na pohyb","Dobře snáší zimu i samotu přes den"],"cons":["Sklon k agresi vůči jiným psům","Nevhodná pro první psa v životě","Silné sezónní línání","Méně bezprostřední náklonnost","Vyžaduje důslednou celoživotní socializaci"],"price":"25 000–40 000 Kč","height":"psi 64–70 cm, feny 58–64 cm v kohoutku","weight":"34–50 kg"}};
+
+const RATING_ORDER = ["Vhodnost do bytu","Vhodný pro rodiny s dětmi","Vhodný pro začátečníky","Potřeba pohybu","Náročnost péče o srst","Štěkavost","Fixace na člověka (nesnáší samotu)","Cvičitelnost","Hlídací instinkt"];
+const AXIS_EMOJI = {
+  "Vhodnost do bytu":"🏠",
+  "Vhodný pro rodiny s dětmi":"👨‍👩‍👧",
+  "Vhodný pro začátečníky":"🧑‍🎓",
+  "Potřeba pohybu":"🏃",
+  "Náročnost péče o srst":"✂️",
+  "Štěkavost":"📢",
+  "Fixace na člověka (nesnáší samotu)":"💕",
+  "Cvičitelnost":"🧠",
+  "Hlídací instinkt":"🛡️"
+};
+
+const AXIS_MORE = {
+  "Vhodnost do bytu": function(x,y){return x+" se hodí do bytu lépe než "+y+".";},
+  "Vhodný pro rodiny s dětmi": function(x,y){return x+" je vhodnější pro rodiny s dětmi než "+y+".";},
+  "Vhodný pro začátečníky": function(x,y){return x+" je vhodnější pro začátečníky než "+y+".";},
+  "Potřeba pohybu": function(x,y){return x+" potřebuje výrazně víc pohybu než "+y+".";},
+  "Náročnost péče o srst": function(x,y){return x+" má náročnější péči o srst než "+y+".";},
+  "Štěkavost": function(x,y){return x+" štéká výrazně víc než "+y+".";},
+  "Fixace na člověka (nesnáší samotu)": function(x,y){return x+" hůř snáší samotu než "+y+".";},
+  "Cvičitelnost": function(x,y){return x+" se cvičí snáz než "+y+".";},
+  "Hlídací instinkt": function(x,y){return x+" má silnější hlídací instinkt než "+y+".";}
+};
+
+const QUICK_PICKS = [
+  ["labradorsky-retrivr","zlaty-retrivr"],
+  ["jezevchik","baset"],
+  ["mops","francouzsky-buldocek"],
+  ["border-kolie","kolie"],
+  ["sibersky-husky","aljassky-malamut"],
+  ["nemecky-ovcak","belgicky-ovcak-malinois"],
+  ["civava","yorkshirsky-terier"],
+  ["bigl","kokrspanel"],
+  ["rotvajler","cane-corso"],
+  ["pudl","shih-tzu"]
+];
+
+function normalize(s){
+  return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+const state = { a: null, b: null };
+const slugs = Object.keys(BREEDS).sort(function(x,y){ return BREEDS[x].name.localeCompare(BREEDS[y].name, 'cs'); });
+
+const pickerA = document.getElementById('pickerA');
+const pickerB = document.getElementById('pickerB');
+const dropdownA = document.getElementById('dropdownA');
+const dropdownB = document.getElementById('dropdownB');
+
+function renderDropdown(which){
+  const input = which === 'a' ? pickerA : pickerB;
+  const dropdown = which === 'a' ? dropdownA : dropdownB;
+  const excludeSlug = which === 'a' ? state.b : state.a;
+  const q = normalize(input.value.trim());
+  const matches = slugs.filter(function(slug){
+    if (slug === excludeSlug) return false;
+    if (!q) return true;
+    return normalize(BREEDS[slug].name).indexOf(q) !== -1;
+  }).slice(0, 30);
+
+  dropdown.innerHTML = '';
+  if (matches.length === 0){
+    const empty = document.createElement('div');
+    empty.className = 'duel-dd-empty';
+    empty.textContent = 'Plemeno nenalezeno.';
+    dropdown.appendChild(empty);
+  } else {
+    matches.forEach(function(slug){
+      const b = BREEDS[slug];
+      const item = document.createElement('div');
+      item.className = 'duel-dd-item';
+      item.innerHTML = '<span>'+b.emoji+'</span><span>'+b.name+'</span>';
+      item.addEventListener('click', function(){
+        selectBreed(which, slug);
+      });
+      dropdown.appendChild(item);
+    });
+  }
+  dropdown.classList.add('open');
+}
+
+function closeDropdowns(){
+  dropdownA.classList.remove('open');
+  dropdownB.classList.remove('open');
+}
+
+function selectBreed(which, slug){
+  const b = BREEDS[slug];
+  if (which === 'a'){
+    state.a = slug;
+    pickerA.value = b.emoji + ' ' + b.name;
+  } else {
+    state.b = slug;
+    pickerB.value = b.emoji + ' ' + b.name;
+  }
+  closeDropdowns();
+  renderResult();
+  updateUrl();
+  if (typeof gtag === 'function'){ gtag('event','souboj_plemen_select',{slot:which, breed:slug}); }
+}
+
+pickerA.addEventListener('focus', function(){ renderDropdown('a'); });
+pickerB.addEventListener('focus', function(){ renderDropdown('b'); });
+pickerA.addEventListener('input', function(){ renderDropdown('a'); });
+pickerB.addEventListener('input', function(){ renderDropdown('b'); });
+document.addEventListener('click', function(e){
+  if (!e.target.closest('.duel-field')){ closeDropdowns(); }
+});
+
+function updateUrl(){
+  const params = new URLSearchParams();
+  if (state.a) params.set('a', state.a);
+  if (state.b) params.set('b', state.b);
+  const qs = params.toString();
+  const newUrl = window.location.pathname + (qs ? '?' + qs : '');
+  try { history.replaceState(null, '', newUrl); } catch (e) {}
+}
+
+function factRow(label, valA, valB){
+  if (valA == null && valB == null) return '';
+  return '<div class="fact-row"><div class="fact-val">'+(valA||'-')+'</div><div class="fact-label">'+label+'</div><div class="fact-val">'+(valB||'-')+'</div></div>';
+}
+
+function priceCell(b){
+  if (b.price) return b.price;
+  return '<a href="/'+b.slug+'.html">viz profil plemene →</a>';
+}
+
+function pcCol(title, items, cls){
+  return '<div class="pc-col '+cls+'"><h3>'+title+'</h3><ul>'+items.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul></div>';
+}
+
+function renderResult(){
+  const empty = document.getElementById('duelEmpty');
+  const compare = document.getElementById('duelCompare');
+
+  if (!state.a || !state.b){
+    empty.style.display = '';
+    compare.classList.remove('active');
+    return;
+  }
+  empty.style.display = 'none';
+  compare.classList.add('active');
+
+  const a = Object.assign({slug: state.a}, BREEDS[state.a]);
+  const b = Object.assign({slug: state.b}, BREEDS[state.b]);
+
+  document.getElementById('headA').innerHTML =
+    '<div class="duel-head-emoji">'+a.emoji+'</div><div class="duel-head-name">'+a.name+'</div><div class="duel-head-tagline">'+a.tagline+'</div><a class="duel-head-link" href="/'+a.slug+'.html">Celý profil →</a>';
+  document.getElementById('headB').innerHTML =
+    '<div class="duel-head-emoji">'+b.emoji+'</div><div class="duel-head-name">'+b.name+'</div><div class="duel-head-tagline">'+b.tagline+'</div><a class="duel-head-link" href="/'+b.slug+'.html">Celý profil →</a>';
+
+  let factsHtml = '';
+  factsHtml += factRow('Cena štěněte', priceCell(a), priceCell(b));
+  factsHtml += factRow('Výška', a.height, b.height);
+  factsHtml += factRow('Hmotnost', a.weight, b.weight);
+  document.getElementById('factsBox').innerHTML = factsHtml;
+
+  const sharedAxes = RATING_ORDER.filter(function(axis){
+    return a.ratings.hasOwnProperty(axis) && b.ratings.hasOwnProperty(axis);
+  });
+
+  let ratingsHtml = '';
+  sharedAxes.forEach(function(axis){
+    const va = a.ratings[axis], vb = b.ratings[axis];
+    ratingsHtml += '<div class="duel-rating-axis"><div class="dra-label">'+(AXIS_EMOJI[axis]||'')+' '+axis+'</div><div class="dra-dots-row">'+
+      dotsHtml(va) + '<span style="width:8px"></span>' + dotsHtml(vb) +
+      '</div></div>';
+  });
+  document.getElementById('ratingsBox').innerHTML = ratingsHtml;
+
+  const diffs = [];
+  sharedAxes.forEach(function(axis){
+    const diff = a.ratings[axis] - b.ratings[axis];
+    if (Math.abs(diff) >= 2){
+      diffs.push({axis: axis, diff: diff});
+    }
+  });
+  diffs.sort(function(x,y){ return Math.abs(y.diff) - Math.abs(x.diff); });
+
+  let verdictHtml;
+  if (diffs.length === 0){
+    verdictHtml = '<strong>Obě plemena jsou si v hodnocení velmi podobná</strong> - rozhodovat budou spíš osobní preference.';
+  } else {
+    const sentences = diffs.slice(0,2).map(function(d){
+      const fn = AXIS_MORE[d.axis];
+      if (d.diff > 0) return fn(a.name, b.name);
+      return fn(b.name, a.name);
+    });
+    verdictHtml = '<strong>Hlavní rozdíly:</strong> ' + sentences.join(' ');
+  }
+  document.getElementById('verdictBox').innerHTML = verdictHtml;
+
+  document.getElementById('pcGrid').innerHTML =
+    pcCol('👍 Klady - ' + a.name, a.pros, 'pros') +
+    pcCol('👍 Klady - ' + b.name, b.pros, 'pros') +
+    pcCol('👎 Zápory - ' + a.name, a.cons, 'cons') +
+    pcCol('👎 Zápory - ' + b.name, b.cons, 'cons');
+
+  window.scrollTo({ top: document.querySelector('.duel-picker').offsetTop - 90, behavior: 'smooth' });
+}
+
+function dotsHtml(val){
+  let dots = '';
+  for (let i=1;i<=5;i++){
+    dots += '<i class="'+(i<=val?'on':'')+'"></i>';
+  }
+  return '<span class="rate-dots">'+dots+'</span>';
+}
+
+const quickPicksEl = document.getElementById('quickPicks');
+QUICK_PICKS.forEach(function(pair){
+  if (!BREEDS[pair[0]] || !BREEDS[pair[1]]) return;
+  const chip = document.createElement('button');
+  chip.type = 'button';
+  chip.className = 'qp-chip';
+  chip.textContent = BREEDS[pair[0]].name + ' vs ' + BREEDS[pair[1]].name;
+  chip.addEventListener('click', function(){
+    state.a = pair[0];
+    state.b = pair[1];
+    pickerA.value = BREEDS[pair[0]].emoji + ' ' + BREEDS[pair[0]].name;
+    pickerB.value = BREEDS[pair[1]].emoji + ' ' + BREEDS[pair[1]].name;
+    updateUrl();
+    renderResult();
+  });
+  quickPicksEl.appendChild(chip);
+});
+
+(function initFromUrl(){
+  const params = new URLSearchParams(window.location.search);
+  const qa = params.get('a');
+  const qb = params.get('b');
+  if (qa && BREEDS[qa]){
+    state.a = qa;
+    pickerA.value = BREEDS[qa].emoji + ' ' + BREEDS[qa].name;
+  }
+  if (qb && BREEDS[qb]){
+    state.b = qb;
+    pickerB.value = BREEDS[qb].emoji + ' ' + BREEDS[qb].name;
+  }
+  renderResult();
+})();
+</script>
+<script>
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn => {
+    btn.addEventListener('click', e => { e.stopPropagation(); const grp = btn.closest('.nav-group'); const isOpen = grp.classList.contains('open'); document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); if (!isOpen) grp.classList.add('open'); });
+  });
+  document.addEventListener('click', () => { document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); });
+  (function(){ const burger=document.getElementById('burger'),drawer=document.getElementById('mob-drawer'); if(!burger||!drawer)return; burger.addEventListener('click',e=>{e.stopPropagation();const open=!drawer.classList.contains('open');burger.classList.toggle('open',open);drawer.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);}); drawer.querySelectorAll('.mob-section-head[type="button"]').forEach(btn=>{btn.addEventListener('click',()=>{const sec=btn.closest('.mob-section'),isOpen=sec.classList.contains('open');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));if(!isOpen)sec.classList.add('open');});}); document.addEventListener('click',()=>{burger.classList.remove('open');drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));}); drawer.addEventListener('click',e=>e.stopPropagation()); })();
+  (function(){
+    var btn=document.getElementById('to-top');
+    var ticking=false;
+    window.addEventListener('scroll',function(){
+      if(ticking)return;
+      ticking=true;
+      requestAnimationFrame(function(){
+        btn.classList.toggle('show',window.scrollY>600);
+        ticking=false;
+      });
+    },{passive:true});
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  })();
+</script>
+</body>
+</html>

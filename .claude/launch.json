@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "darekpropsa-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/michalcervinka/Downloads/public_html/.claude/serve.py"],
+      "port": 8787
+    }
+  ]
+}

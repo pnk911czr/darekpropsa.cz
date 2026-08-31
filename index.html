@@ -1,0 +1,2700 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta name="seznam-wmt" content="6Sx0fxjeoxAdqZjL6MdqYRAnveJVi8g1" />
+<link rel="icon" type="image/png" href="/favicon.ico" />
+<link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E6423NX43L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E6423NX43L');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF6EF" />
+  <link rel="preload" as="image" href="/assets/img/foto-obsah-balik.webP" fetchpriority="high" />
+  <title>Dárek pro psa - Tipy, průvodce a balíčky | DárekProPsa.cz</title>
+  <meta name="description" content="Hledáte originální dárek pro psa? Průvodce světem psích dárků - tipy, rady a balíčky plné pamlsků a překvapení. Zjistěte, co váš pes opravdu ocení." />
+  <meta name="keywords" content="dárek pro psa, dárkový balíček pro psa, pamlsky pro psy, narozeniny psa, vánoční dárek pro psa" />
+  <link rel="canonical" href="https://www.darekpropsa.cz/" />
+  <meta property="og:title" content="Dárek pro psa - Tipy a průvodce | DárekProPsa.cz" />
+  <meta property="og:description" content="Průvodce světem dárků pro psy. Tipy, rady a inspirace - co váš pes opravdu ocení." />
+  <meta property="og:url" content="https://www.darekpropsa.cz/" />
+  <meta property="og:type" content="website" />
+<meta property="og:image" content="https://www.darekpropsa.cz/assets/img/foto-obsah-balik.webP" />
+<meta property="og:image:width" content="800" />
+<meta property="og:image:height" content="533" />
+<meta property="og:image:alt" content="Dárkový balíček pro psa - pamlsky, hračky a překvapení" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.darekpropsa.cz/assets/img/foto-obsah-balik.webP" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+<style>
+/* ══════════════════════════════════════════
+   DÁREKPROPSA.CZ · redesign 2026
+   ══════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Section headings ── */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--amber);
+}
+.eyebrow::before { content: ''; width: 22px; height: 2px; background: var(--amber); border-radius: 2px; }
+.sec-head { text-align: left; margin-bottom: 2.2rem; }
+.sec-head.center { text-align: center; }
+.sec-head.center .eyebrow::before { display: none; }
+.sec-title {
+  font-family: var(--font-d);
+  font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+  font-weight: 800; color: var(--brown);
+  line-height: 1.12; margin-top: 0.6rem;
+  letter-spacing: -0.01em;
+}
+.sec-sub { color: var(--muted); font-size: 1rem; margin-top: 0.7rem; max-width: 560px; }
+.sec-head.center .sec-sub { margin-left: auto; margin-right: auto; }
+
+/* ══════════ DAILY STRIP (kalendář + horoskop) ══════════ */
+.daily-strip {
+  background: var(--warm);
+  border-bottom: 1px solid var(--line);
+  padding: 0.7rem 1.5rem;
+}
+.daily-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: flex; align-items: center; gap: 1.2rem;
+  flex-wrap: wrap; justify-content: center;
+}
+.daily-group { display: flex; align-items: center; gap: 0.5rem; }
+.daily-sep { width: 1px; height: 34px; background: var(--line); }
+.psi-kal-item {
+  text-align: center; padding: 0.4rem 0.9rem; border-radius: 12px;
+  background: rgba(255,255,255,0.55); border: 1px solid var(--line);
+  min-width: 88px; transition: transform 0.2s;
+}
+.psi-kal-item.today {
+  background: var(--amber); border-color: var(--amber);
+  box-shadow: 0 4px 14px rgba(200,116,42,0.3);
+}
+.psi-kal-lbl { font-size: 0.58rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); display: block; }
+.psi-kal-item.today .psi-kal-lbl { color: rgba(255,255,255,0.85); }
+.psi-kal-name { font-family: var(--font-d); font-size: 0.95rem; font-weight: 700; color: var(--brown); display: block; line-height: 1.25; }
+.psi-kal-item.today .psi-kal-name { color: #fff; font-size: 1.02rem; }
+.psi-kal-date { font-size: 0.62rem; color: var(--muted); display: block; }
+.psi-kal-item.today .psi-kal-date { color: rgba(255,255,255,0.75); }
+
+.horok-mini { display: flex; align-items: center; gap: 0.6rem; }
+.horok-mini-symbol { font-size: 1.9rem; line-height: 1; }
+.horok-mini-name { font-family: var(--font-d); font-size: 1.05rem; font-weight: 700; color: var(--brown); display: block; line-height: 1.2; }
+.horok-mini-dates { font-size: 0.66rem; color: var(--muted); display: block; }
+
+.strip-toggle {
+  font-size: 0.76rem; color: var(--muted); background: rgba(255,255,255,0.5);
+  border: 1px solid var(--line); border-radius: 100px;
+  padding: 0.35rem 0.9rem; cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+.strip-toggle:hover { border-color: var(--amber); color: var(--amber); }
+
+.strip-detail {
+  display: none; background: var(--warm);
+  border-bottom: 1px solid var(--line);
+  padding: 1rem 1.5rem 1.3rem;
+}
+.strip-detail.open { display: block; }
+.strip-detail-inner { max-width: 1180px; margin: 0 auto; }
+
+.psi-kal-months { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
+.psi-kal-month { background: var(--cream); border-radius: 12px; border: 1px solid var(--line); padding: 0.8rem 1rem; }
+.psi-kal-month h4 { font-family: var(--font-d); font-size: 0.88rem; font-weight: 700; color: var(--brown); margin-bottom: 0.45rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--line); }
+.psi-kal-entry { display: flex; gap: 6px; font-size: 0.74rem; padding: 1px 0; }
+.psi-kal-d { color: var(--muted); min-width: 18px; }
+.psi-kal-n { color: var(--ink); }
+.psi-kal-entry.hl .psi-kal-n { color: var(--amber); font-weight: 600; }
+@media (max-width: 900px) { .psi-kal-months { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .psi-kal-months { grid-template-columns: repeat(2, 1fr); gap: 0.55rem; } }
+
+#horok-detail-box { max-width: 640px; margin: 0 auto; text-align: center; }
+#horok-traits { display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: center; margin-bottom: 0.8rem; }
+#horok-traits span {
+  font-size: 0.8rem; padding: 0.32rem 0.85rem; border-radius: 100px;
+  background: rgba(255,255,255,0.6); border: 1px solid var(--line);
+  color: var(--brown); font-weight: 500;
+}
+#horok-text { font-size: 0.9rem; color: var(--muted); line-height: 1.7; margin-bottom: 0.8rem; }
+#horok-gift {
+  font-size: 0.84rem; color: var(--brown); text-align: left;
+  padding: 0.65rem 0.95rem; background: var(--amber-soft);
+  border-left: 3px solid var(--amber); border-radius: 0 10px 10px 0;
+  margin-bottom: 0.8rem;
+}
+#horok-link { font-size: 0.82rem; color: var(--amber); font-weight: 600; text-decoration: none; }
+#horok-link:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .daily-sep { display: none; }
+  .daily-inner { gap: 0.6rem; }
+  .psi-kal-item { min-width: 76px; padding: 0.35rem 0.6rem; }
+  .psi-kal-item:not(.today) { display: none; }
+}
+
+/* ══════════ HERO ══════════ */
+.hero {
+  position: relative; overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 78% 22%, #EDD9B4 0%, transparent 65%),
+    radial-gradient(ellipse 55% 45% at 12% 85%, #F0E4CB 0%, transparent 60%),
+    var(--cream);
+  padding: 4rem 1.5rem 3.2rem;
+}
+.hero-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.05fr 0.95fr;
+  gap: 3.5rem; align-items: center;
+}
+.hero-text { animation: fadeUp 0.7s ease 0.05s both; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  background: #fff; border: 1px solid var(--line);
+  color: var(--brown); font-size: 0.78rem; font-weight: 600;
+  padding: 0.42rem 1rem; border-radius: 100px;
+  margin-bottom: 1.5rem; box-shadow: var(--shadow-sm);
+}
+.hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sage); box-shadow: 0 0 0 3px rgba(122,140,110,0.2); }
+h1 {
+  font-family: var(--font-d);
+  font-size: clamp(2.5rem, 5.5vw, 4.3rem);
+  font-weight: 900; line-height: 1.04;
+  color: var(--brown); letter-spacing: -0.02em;
+  margin-bottom: 1.3rem;
+}
+h1 .hl { color: var(--amber); position: relative; display: inline-block; white-space: nowrap; }
+h1 .hl svg { position: absolute; left: 0; right: 0; bottom: -0.12em; width: 100%; height: 0.22em; }
+.hero-sub {
+  font-size: clamp(1rem, 1.9vw, 1.12rem); color: var(--muted);
+  font-weight: 400; max-width: 470px; line-height: 1.7;
+  margin-bottom: 2rem;
+}
+.hero-actions { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
+.btn-main {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  background: var(--brown); color: var(--cream);
+  font-size: 1rem; font-weight: 600;
+  padding: 0.95rem 1.9rem; border-radius: 100px;
+  text-decoration: none;
+  transition: background 0.22s, transform 0.2s, box-shadow 0.22s;
+  box-shadow: 0 8px 26px rgba(59,35,20,0.22);
+}
+.btn-main:hover { background: var(--amber); transform: translateY(-2px); box-shadow: 0 12px 34px rgba(200,116,42,0.35); }
+.btn-main svg { transition: transform 0.2s; }
+.btn-main:hover svg { transform: translateX(3px); }
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: transparent; color: var(--brown);
+  border: 1.5px solid rgba(59,35,20,0.2);
+  font-size: 0.95rem; font-weight: 600;
+  padding: 0.9rem 1.6rem; border-radius: 100px;
+  text-decoration: none; transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.btn-ghost:hover { border-color: var(--amber); color: var(--amber); background: rgba(255,255,255,0.5); }
+
+.hero-photo-wrap { animation: fadeUp 0.7s ease 0.2s both; display: flex; justify-content: center; position: relative; }
+.hero-photo-frame { position: relative; }
+.hero-photo-frame::before {
+  content: ''; position: absolute; inset: -14px;
+  border-radius: 40px;
+  background: conic-gradient(from 210deg, var(--amber-light), transparent 40%, var(--sage) 70%, transparent);
+  opacity: 0.22; z-index: 0; filter: blur(2px);
+}
+.hero-photo {
+  width: 100%; max-width: 520px; height: auto;
+  border-radius: var(--r-lg); object-fit: cover;
+  position: relative; z-index: 1;
+  border: 4px solid #fff;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 900px) {
+  .hero { padding: 2rem 1.2rem 2.4rem; }
+  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-photo-wrap { order: -1; }
+  .hero-text { text-align: center; }
+  .hero-sub { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-photo { max-width: 440px; }
+}
+@media (max-width: 480px) {
+  .btn-main, .btn-ghost { width: 100%; justify-content: center; }
+  .hero-photo { max-width: 100%; }
+}
+
+/* ══════════ BENTO HUB (rozcestník) ══════════ */
+.hub { padding: 4.5rem 1.5rem 3.5rem; }
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 128px;
+  gap: 0.9rem;
+  max-width: 1180px; margin: 0 auto;
+}
+.tile {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end;
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--r-md); padding: 1.25rem 1.35rem;
+  text-decoration: none; overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s;
+  box-shadow: var(--shadow-sm);
+}
+.tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(200,116,42,0.35); }
+.tile-emoji {
+  color: var(--brown-2); line-height: 1; margin-bottom: auto;
+  transition: transform 0.25s ease;
+}
+.tile-emoji svg { width: 1.9rem; height: 1.9rem; display: block; }
+.tile:hover .tile-emoji { transform: scale(1.12) rotate(-4deg); }
+.tile-tag { font-size: 0.63rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--amber); margin-bottom: 0.25rem; }
+.tile h3 { font-family: var(--font-d); font-size: 1.06rem; font-weight: 800; color: var(--brown); line-height: 1.22; letter-spacing: -0.005em; }
+.tile p { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; line-height: 1.5; }
+.tile-arrow {
+  position: absolute; top: 1.1rem; right: 1.15rem;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--amber-soft); color: var(--amber);
+  font-size: 0.82rem; opacity: 0; transform: translate(-4px, 4px);
+  transition: opacity 0.2s, transform 0.22s;
+}
+.tile:hover .tile-arrow { opacity: 1; transform: translate(0,0); }
+
+.tile.t-big { grid-column: span 2; grid-row: span 2; }
+.tile.t-wide { grid-column: span 2; }
+.tile.t-tall { grid-row: span 2; }
+
+.tile.t-featured {
+  background: linear-gradient(145deg, var(--brown) 0%, #4E3018 100%);
+  border-color: transparent;
+}
+.tile.t-featured .tile-tag { color: var(--amber-light); }
+.tile.t-featured h3 { color: var(--cream); font-size: 1.3rem; }
+.tile.t-featured p { color: rgba(250,246,239,0.65); }
+.tile.t-featured .tile-emoji { color: var(--amber-light); }
+.tile.t-featured .tile-emoji svg { width: 2.6rem; height: 2.6rem; }
+.tile.t-featured::after {
+  content: ''; position: absolute; width: 60%; height: 100%;
+  right: -10%; bottom: -30%; border-radius: 50%;
+  background: radial-gradient(circle, rgba(232,148,58,0.18), transparent 70%);
+  pointer-events: none;
+}
+.tile.t-green { background: linear-gradient(145deg, #F0F3EC, #E7EDE1); }
+.tile.t-warm { background: linear-gradient(145deg, #FBF3E4, #F6E9D2); }
+
+.tile-cities { display: flex; gap: 0.35rem; flex-wrap: wrap; margin-top: 0.55rem; }
+.tile-cities a {
+  font-size: 0.72rem; font-weight: 600; color: var(--brown-2);
+  background: rgba(59,35,20,0.06); border-radius: 100px; padding: 0.2rem 0.6rem;
+  text-decoration: none; transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+.tile-cities a:hover { background: var(--amber); color: #fff; transform: translateY(-1px); }
+.tile-title-link { text-decoration: none; color: inherit; }
+.tile-title-link:hover h3 { color: var(--amber); }
+.tile.t-cities:hover { transform: none; }
+.tile.t-cities .tile-arrow { text-decoration: none; }
+.tile.t-cities:hover .tile-arrow { opacity: 1; transform: translate(0,0); }
+@media (max-width: 900px) {
+  .hub-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 118px; }
+  .tile.t-big { grid-column: span 2; }
+  .tile.t-cities { grid-row: span 2; }
+}
+@media (max-width: 480px) {
+  .hub { padding: 3rem 1rem 2.5rem; }
+  .hub-grid { gap: 0.65rem; grid-auto-rows: 112px; }
+  .tile { padding: 1rem 1.05rem; }
+  .tile h3 { font-size: 0.95rem; }
+  .tile.t-featured h3 { font-size: 1.15rem; }
+  .tile p { display: none; }
+  .tile.t-big p, .tile.t-featured p { display: block; font-size: 0.76rem; }
+  .tile-cities { gap: 0.28rem; margin-top: 0.45rem; }
+  .tile-cities a { font-size: 0.66rem; padding: 0.16rem 0.5rem; }
+}
+
+/* ══════════ STATS BAND ══════════ */
+.stats-band { padding: 3.5rem 1.5rem; }
+.stats-inner {
+  max-width: 1180px; margin: 0 auto;
+  background: linear-gradient(135deg, var(--brown) 0%, #4A2C18 100%);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 3rem 2.5rem;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  position: relative; overflow: hidden;
+}
+.stats-inner::before {
+  content: ''; position: absolute; top: -50%; right: -8%; width: 55%; height: 160%;
+  background: radial-gradient(circle, rgba(232,148,58,0.16), transparent 70%);
+  pointer-events: none;
+}
+.stat-item {
+  text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.3rem;
+  position: relative;
+}
+.stat-item + .stat-item::before {
+  content: ''; position: absolute; left: -1rem; top: 15%; bottom: 15%;
+  width: 1px; background: rgba(250,246,239,0.14);
+}
+.stat-ico {
+  width: 46px; height: 46px; border-radius: 50%;
+  background: rgba(250,246,239,0.08); border: 1px solid rgba(250,246,239,0.12);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.stat-ico svg { width: 22px; height: 22px; color: var(--amber-light); }
+.stat-num {
+  font-family: var(--font-d); font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 900; color: var(--amber-light); line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 4px 24px rgba(232,148,58,0.3);
+}
+.stat-lbl { font-size: 0.9rem; color: rgba(250,246,239,0.75); font-weight: 500; }
+@media (max-width: 720px) {
+  .stats-band { padding: 2rem 1rem; }
+  .stats-inner { grid-template-columns: 1fr 1fr; gap: 1.8rem 1rem; padding: 2.2rem 1.5rem; border-radius: var(--r-md); }
+  .stat-item + .stat-item::before { display: none; }
+  .stat-num { font-size: 2.2rem; }
+  .stat-lbl { font-size: 0.8rem; }
+}
+
+/* ══════════ SEZÓNNÍ TÉMA ══════════ */
+.season-band {
+  background: linear-gradient(90deg, rgba(200,116,42,0.10), rgba(232,148,58,0.16), rgba(200,116,42,0.10));
+  border-bottom: 1px solid var(--line);
+  padding: 0.75rem 1.5rem;
+}
+.season-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: flex; align-items: center; gap: 0.9rem;
+  flex-wrap: wrap; justify-content: center;
+}
+.season-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--amber); color: #fff;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 0.32rem 0.85rem; border-radius: 100px; white-space: nowrap;
+}
+.season-title { font-family: var(--font-d); font-size: 1.02rem; font-weight: 800; color: var(--brown); white-space: nowrap; }
+.season-links { display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: center; }
+.season-links a {
+  font-size: 0.8rem; font-weight: 600; color: var(--brown);
+  background: rgba(255,255,255,0.75); border: 1px solid var(--line);
+  border-radius: 100px; padding: 0.32rem 0.85rem;
+  text-decoration: none; transition: background 0.15s, color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+.season-links a:hover { background: var(--amber); border-color: var(--amber); color: #fff; }
+@media (max-width: 640px) {
+  .season-band { padding: 0.7rem 1rem; }
+  .season-inner { gap: 0.5rem; }
+  .season-title { font-size: 0.92rem; }
+}
+
+/* ══════════ BLOG SEARCH ══════════ */
+.bp-search-wrap { position: relative; max-width: 440px; margin: 0 auto 1rem; }
+.bp-search-ico { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.bp-search {
+  width: 100%; padding: 0.75rem 1.1rem 0.75rem 2.6rem;
+  border-radius: 100px; border: 1.5px solid var(--line);
+  background: #fff; font-family: var(--font-b); font-size: 0.92rem; color: var(--ink);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.bp-search::placeholder { color: var(--muted); opacity: 0.7; }
+.bp-search:focus { outline: none; border-color: var(--amber); box-shadow: 0 0 0 3px rgba(200,116,42,0.12); }
+
+/* ══════════ BACK TO TOP ══════════ */
+#to-top {
+  position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 450;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--brown); color: var(--cream);
+  border: none; cursor: pointer; font-size: 1.15rem;
+  box-shadow: var(--shadow-md);
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity 0.25s, transform 0.25s, background 0.2s, visibility 0.25s;
+}
+#to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
+#to-top:hover { background: var(--amber); }
+
+/* ══════════ SROVNÁNÍ BALÍČKŮ ══════════ */
+.compare { padding: 4.5rem 1.5rem; background: var(--warm); position: relative; overflow: hidden; }
+.compare::before {
+  content: '🦴'; position: absolute; font-size: 14rem; opacity: 0.04;
+  top: -2rem; right: -3rem; transform: rotate(20deg); pointer-events: none;
+}
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; max-width: 820px; margin: 0 auto; }
+.compare-card {
+  background: var(--cream); border-radius: var(--r-md);
+  padding: 2rem 1.9rem; border: 1.5px solid var(--line);
+  position: relative; transition: transform 0.22s, box-shadow 0.22s;
+}
+.compare-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.compare-card.featured { border-color: var(--amber); background: #fff; box-shadow: var(--shadow-md); }
+.compare-flag {
+  position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+  background: var(--amber); color: #fff; font-size: 0.7rem; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.32rem 1rem; border-radius: 100px; white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(200,116,42,0.35);
+}
+.compare-label { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 0.35rem; display: block; }
+.compare-name { font-family: var(--font-d); font-size: 1.55rem; font-weight: 900; color: var(--brown); }
+.compare-price { font-size: 1.7rem; font-weight: 800; color: var(--amber); font-family: var(--font-d); margin: 0.15rem 0 1.15rem; display: block; }
+.compare-price small { font-size: 0.85rem; color: var(--muted); font-family: var(--font-b); font-weight: 500; }
+.compare-list { list-style: none; margin-bottom: 1.4rem; }
+.compare-list li { padding: 0.32rem 0; font-size: 0.92rem; color: #4A3520; display: flex; align-items: flex-start; gap: 0.55rem; line-height: 1.5; }
+.compare-list li::before { content: '✓'; color: var(--sage); font-weight: 800; flex-shrink: 0; margin-top: 0.05rem; }
+.compare-for { font-size: 0.84rem; color: var(--muted); font-style: italic; margin-bottom: 1.3rem; padding: 0.7rem 0.95rem; background: var(--amber-soft); border-radius: 10px; }
+.btn-compare {
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  background: var(--brown); color: var(--cream);
+  font-size: 0.92rem; font-weight: 600;
+  padding: 0.85rem 1.2rem; border-radius: 100px;
+  text-decoration: none; transition: background 0.2s, transform 0.2s;
+}
+.btn-compare:hover { background: var(--amber); transform: translateY(-2px); }
+@media (max-width: 640px) { .compare-grid { grid-template-columns: 1fr; max-width: 420px; } }
+
+/* ══════════ FEATURES ══════════ */
+.features { padding: 4.5rem 1.5rem; }
+.features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; max-width: 1180px; margin: 0 auto; }
+.feature-card {
+  background: #fff; border-radius: var(--r-md);
+  padding: 1.8rem 1.6rem; border: 1px solid var(--line);
+  transition: transform 0.22s, box-shadow 0.22s;
+  box-shadow: var(--shadow-sm);
+}
+.feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.feature-icon {
+  width: 52px; height: 52px; border-radius: 16px;
+  display: grid; place-items: center; font-size: 1.6rem;
+  background: var(--amber-soft); margin-bottom: 1rem;
+}
+.feature-card h3 { font-family: var(--font-d); font-size: 1.08rem; font-weight: 800; color: var(--brown); margin-bottom: 0.45rem; line-height: 1.25; }
+.feature-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.65; }
+@media (max-width: 960px) { .features-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .features-grid { grid-template-columns: 1fr; } }
+
+/* ══════════ RECENZE ══════════ */
+.reviews { padding: 4.5rem 1.5rem; background: var(--brown); color: var(--cream); position: relative; overflow: hidden; }
+.reviews::before { content: '🐾'; position: absolute; font-size: 18rem; opacity: 0.035; top: -4rem; left: -4rem; pointer-events: none; }
+.reviews .eyebrow { color: var(--amber-light); }
+.reviews .sec-title { color: var(--cream); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; max-width: 1180px; margin: 0 auto; }
+.review-card {
+  background: rgba(250,246,239,0.06);
+  border: 1px solid rgba(250,246,239,0.12);
+  border-radius: var(--r-md); padding: 1.6rem;
+  backdrop-filter: blur(4px);
+}
+.review-stars { color: #F5C842; font-size: 0.92rem; margin-bottom: 0.6rem; letter-spacing: 2px; }
+.review-text { font-size: 0.94rem; color: rgba(250,246,239,0.9); line-height: 1.7; margin-bottom: 0.9rem; font-style: italic; }
+.review-author { font-size: 0.78rem; color: rgba(250,246,239,0.5); font-weight: 500; }
+.reviews-note { text-align: center; margin-top: 1.8rem; font-size: 0.85rem; color: rgba(250,246,239,0.55); position: relative; }
+.reviews-note a { color: var(--amber-light); font-weight: 600; }
+@media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; max-width: 520px; } }
+
+/* ══════════ BLOG ══════════ */
+.blog-section { padding: 4.5rem 1.5rem; max-width: 1180px; margin: 0 auto; }
+.bp-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; margin-bottom: 1rem; }
+.bp-pill {
+  padding: 0.42rem 1.1rem; border-radius: 100px;
+  border: 1.5px solid var(--line); background: #fff;
+  font-size: 0.82rem; font-weight: 600; cursor: pointer;
+  transition: all 0.15s; color: var(--brown-2); line-height: 1.4;
+}
+.bp-pill:hover { border-color: var(--amber); color: var(--amber); }
+.bp-pill.active { background: var(--brown); border-color: var(--brown); color: #fff; }
+.bp-count { text-align: center; font-size: 0.8rem; color: var(--muted); margin-bottom: 1.4rem; }
+
+.blog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
+.blog-card {
+  position: relative;
+  background: #fff; border-radius: var(--r-sm);
+  padding: 1.15rem 1.15rem 1.05rem;
+  text-decoration: none; border: 1px solid var(--line);
+  display: block; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+.blog-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--amber); opacity: 0; transition: opacity 0.2s;
+}
+.blog-card:hover { border-color: rgba(200,116,42,0.4); transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.blog-card:hover::before { opacity: 1; }
+.blog-card-emoji { font-size: 1.5rem; display: block; line-height: 1; margin-bottom: 0.5rem; }
+.blog-card-tag { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--amber); font-weight: 700; display: block; margin-bottom: 0.3rem; }
+.blog-card h3 { font-family: var(--font-d); font-size: 0.94rem; font-weight: 700; color: var(--brown); line-height: 1.32; margin: 0; }
+.blog-card.hidden-card { display: none; }
+.blog-card.bp-hidden { display: none !important; }
+#blog-show-more {
+  background: var(--brown); color: var(--cream);
+  font-size: 0.92rem; font-weight: 600;
+  padding: 0.8rem 2.1rem; border-radius: 100px; border: none; cursor: pointer;
+  box-shadow: var(--shadow-sm); transition: background 0.2s, transform 0.2s;
+}
+#blog-show-more:hover { background: var(--amber); transform: translateY(-2px); }
+@media (max-width: 960px) { .blog-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) {
+  .blog-grid { grid-template-columns: repeat(2, 1fr); gap: 0.55rem; }
+  .blog-card { padding: 0.95rem; }
+  .blog-card h3 { font-size: 0.85rem; }
+}
+
+/* ══════════ SEO CONTENT ══════════ */
+.seo-content { max-width: 780px; margin: 0 auto; padding: 4.5rem 1.5rem; }
+.seo-content h2 {
+  font-family: var(--font-d); font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+  font-weight: 800; color: var(--brown); margin: 3.2rem 0 1rem; line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.seo-content section:first-child h2 { margin-top: 0; }
+.seo-content h3 { font-family: var(--font-d); font-size: 1.15rem; font-weight: 700; color: var(--brown); margin: 2rem 0 0.6rem; }
+.seo-content p { font-size: 1rem; color: #4A3520; line-height: 1.85; margin-bottom: 1rem; }
+.seo-content a { color: var(--amber); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(200,116,42,0.35); text-underline-offset: 3px; transition: color 0.2s; }
+.seo-content a:hover { color: var(--brown); }
+.seo-content ul { list-style: none; margin: 0.8rem 0 1.2rem; }
+.seo-content ul li { padding: 0.4rem 0 0.4rem 1.7rem; position: relative; font-size: 1rem; color: #4A3520; line-height: 1.7; }
+.seo-content ul li::before { content: '🐾'; position: absolute; left: 0; font-size: 0.75rem; top: 0.6rem; }
+.seo-divider { border: none; border-top: 1.5px solid var(--line); margin: 3.2rem 0; }
+.tip-box {
+  background: var(--warm); border: 1px solid var(--line);
+  border-left: 4px solid var(--amber);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  padding: 1.15rem 1.4rem; margin: 1.5rem 0;
+}
+.tip-box p { margin: 0; font-size: 0.94rem; }
+
+/* ══════════ FAQ ══════════ */
+.faq-section { background: var(--warm); padding: 4.5rem 1.5rem; }
+.faq-inner { max-width: 780px; margin: 0 auto; }
+.faq-item {
+  background: var(--cream); border: 1px solid var(--line);
+  border-radius: var(--r-sm); margin-bottom: 0.6rem;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  overflow: hidden;
+}
+.faq-item.open { border-color: rgba(200,116,42,0.35); box-shadow: var(--shadow-sm); }
+.faq-q {
+  width: 100%; background: none; border: none; text-align: left;
+  padding: 1.1rem 1.3rem;
+  font-family: var(--font-d); font-size: 1.02rem; font-weight: 700; color: var(--brown);
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+}
+.faq-q:hover { color: var(--amber); }
+.faq-icon {
+  font-size: 1.1rem; transition: transform 0.3s; flex-shrink: 0; color: var(--amber);
+  width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--amber-soft);
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; padding: 0 1.3rem; }
+.faq-item.open .faq-a { max-height: 500px; padding-bottom: 1.2rem; }
+.faq-a p { font-size: 0.95rem; color: var(--muted); line-height: 1.75; }
+.faq-a a { color: var(--amber); font-weight: 600; }
+
+/* ══════════ CTA BLOCK ══════════ */
+.cta-block {
+  background: linear-gradient(150deg, #2B1810 0%, var(--brown) 55%, #4A2C18 100%);
+  color: var(--cream); padding: 5rem 1.5rem; position: relative; overflow: hidden;
+}
+.cta-block::before { content: '🐾'; position: absolute; font-size: 20rem; opacity: 0.04; top: -4rem; right: -4rem; pointer-events: none; }
+.cta-inner {
+  max-width: 1040px; margin: 0 auto;
+  display: grid; grid-template-columns: 0.9fr 1.1fr;
+  gap: 3.5rem; align-items: center;
+}
+.cta-text h2 {
+  font-family: var(--font-d);
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 900; margin-bottom: 1.2rem; line-height: 1.08; letter-spacing: -0.015em;
+}
+.cta-text h2 span { color: var(--amber-light); }
+.cta-text p { font-size: 1.05rem; opacity: 0.75; max-width: 420px; margin: 0 0 0.6rem; line-height: 1.65; }
+.cta-text .cta-perex { font-size: 0.86rem; opacity: 0.45; margin-bottom: 2rem; }
+.btn-light {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  background: var(--cream); color: var(--brown);
+  font-size: 1.02rem; font-weight: 600;
+  padding: 0.95rem 2.1rem; border-radius: 100px; text-decoration: none;
+  transition: background 0.25s, transform 0.2s, color 0.2s;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.3);
+}
+.btn-light:hover { background: var(--amber-light); color: #fff; transform: translateY(-2px); }
+.cta-photo-frame { position: relative; }
+.cta-photo {
+  width: 100%; max-width: 460px; height: auto;
+  border-radius: var(--r-lg); object-fit: cover;
+  border: 4px solid rgba(232,148,58,0.25);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+}
+.cta-photo-badge {
+  position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%);
+  background: var(--amber); color: #fff; border-radius: 100px;
+  padding: 0.5rem 1.25rem; font-size: 0.82rem; font-weight: 600; white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(200,116,42,0.45);
+}
+.cta-photo-wrap { display: flex; justify-content: center; }
+@media (max-width: 820px) {
+  .cta-inner { grid-template-columns: 1fr; gap: 2.6rem; text-align: center; }
+  .cta-text p { margin: 0 auto 0.6rem; }
+  .cta-photo { max-width: 340px; }
+}
+
+/* ══════════ FOOTER ══════════ */
+footer { background: #1E0F07; color: rgba(250,246,239,0.55); font-size: 0.85rem; }
+
+@media (max-width: 1024px) {
+  .footer-brand { grid-column: 1/-1; }
+}
+
+/* ══════════ ANIMACE ══════════ */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<!-- PROMO BAR -->
+<!--#include virtual="/partials/promo-bar.html" -->
+<!-- HEADER -->
+<!--#include virtual="/partials/header.html" -->
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><span class="dot"></span> Průvodce světem psích dárků &amp; péče</div>
+      <h1>Dárek pro psa,<br>ze kterého <span class="hl">vyje radostí<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 Q 50 2 100 7 T 197 5" fill="none" stroke="#C8742A" stroke-width="4" stroke-linecap="round" opacity="0.4"/></svg></span></h1>
+      <p class="hero-sub">
+        Nevíte, co koupit psovi? Poradíme, jak vybrat ten nejlepší dárek - a ukážeme, kde ho sehnat.
+        Balíčky plné pamlsků, hraček a překvapení od 599 Kč.
+      </p>
+      <div class="hero-actions">
+        <a href="https://balikpropsy.cz" target="_blank" rel="noopener" class="btn-main">
+          Prohlédnout balíčky
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#rozcestnik" class="btn-ghost">Prozkoumat nástroje</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-frame">
+        <img
+          src="/assets/img/foto-obsah-balik.webP"
+          alt="Obsah dárkového balíčku pro psa - pamlsky, hračky a překvapení"
+          class="hero-photo"
+          width="800" height="533"
+          loading="eager" fetchpriority="high"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.2c-2.8 0-5 2-5 4.4 0 1.3 1 2.1 2.3 2.1.9 0 1.6-.4 2.7-.4s1.8.4 2.7.4c1.3 0 2.3-.8 2.3-2.1 0-2.4-2.2-4.4-5-4.4z"/><circle cx="6.3" cy="10.3" r="1.7"/><circle cx="9.7" cy="6.3" r="1.7"/><circle cx="14.3" cy="6.3" r="1.7"/><circle cx="17.7" cy="10.3" r="1.7"/></svg></span>
+      <span class="stat-num" data-count="25000" data-suffix="+">0</span>
+      <span class="stat-lbl">použití nástrojů letos</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22.5v-17z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2.5v-17z"/></svg></span>
+      <span class="stat-num" data-count="78" data-suffix="" data-count-source="blog">0</span>
+      <span class="stat-lbl">článků a nástrojů zdarma</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+      <span class="stat-num" data-count="12" data-suffix="">0</span>
+      <span class="stat-lbl">průvodců českými městy</span>
+    </div>
+    <div class="stat-item reveal">
+      <span class="stat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><line x1="4" y1="13" x2="20" y2="13"/><line x1="12" y1="13" x2="12" y2="20"/></svg></span>
+      <span class="stat-num" data-count="800" data-suffix="+">0</span>
+      <span class="stat-lbl">obdarovaných psů</span>
+    </div>
+  </div>
+</section>
+
+<!-- DAILY STRIP: svátek + horoskop -->
+<div class="daily-strip">
+  <div class="daily-inner">
+    <div class="daily-group psi-kal-slider" id="kal-trio"></div>
+    <button class="strip-toggle" id="kal-btn" onclick="kalToggle()">Celý kalendář ▼</button>
+    <div class="daily-sep" aria-hidden="true"></div>
+    <div class="daily-group horok-mini">
+      <span class="horok-mini-symbol" id="horok-symbol"></span>
+      <div>
+        <span class="psi-kal-lbl">Znamení měsíce</span>
+        <span class="horok-mini-name" id="horok-nazev"></span>
+        <span class="horok-mini-dates" id="horok-datumy"></span>
+      </div>
+    </div>
+    <button class="strip-toggle" id="horok-btn" onclick="horokToggle()">Horoskop ▼</button>
+  </div>
+</div>
+<div class="strip-detail" id="kal-full">
+  <div class="strip-detail-inner">
+    <div class="psi-kal-months" id="kal-months"></div>
+  </div>
+</div>
+<div class="strip-detail" id="horok-detail">
+  <div class="strip-detail-inner">
+    <div id="horok-detail-box">
+      <div id="horok-traits"></div>
+      <p id="horok-text"></p>
+      <p id="horok-gift"></p>
+      <a id="horok-link" href="blog/psi-horoskop-2026.html">Celý psí horoskop 2026 →</a>
+    </div>
+  </div>
+</div>
+
+<!-- SEZÓNNÍ TÉMA -->
+<div class="season-band">
+  <div class="season-inner">
+    <span class="season-badge"><span id="season-ico"></span> Aktuální téma</span>
+    <span class="season-title" id="season-title"></span>
+    <div class="season-links" id="season-links"></div>
+  </div>
+</div>
+
+<!-- BENTO HUB - ROZCESTNÍK -->
+<section class="hub" id="rozcestnik">
+  <div class="sec-head center wrap">
+    <span class="eyebrow">Rozcestník</span>
+    <h2 class="sec-title">Kam dnes se psem?</h2>
+    <p class="sec-sub">Interaktivní nástroje, mapy a průvodce - vše zdarma, vše pro pejskaře.</p>
+  </div>
+  <div class="hub-grid">
+
+    <a href="https://balikpropsy.cz" target="_blank" rel="noopener" class="tile t-big t-featured reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><line x1="4" y1="13" x2="20" y2="13"/><line x1="12" y1="13" x2="12" y2="20"/></svg></span>
+      <span class="tile-tag">Náš tip</span>
+      <h3>Dárkové balíčky pro psy</h3>
+      <p>START od 599 Kč nebo MAXI za 1 299 Kč - ručně skládané, přizpůsobené vašemu psovi. Na BalíkProPsy.cz.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="jake-plemeno-se-hodi-pro-tebe.html" class="tile t-warm reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.2c-2.8 0-5 2-5 4.4 0 1.3 1 2.1 2.3 2.1.9 0 1.6-.4 2.7-.4s1.8.4 2.7.4c1.3 0 2.3-.8 2.3-2.1 0-2.4-2.2-4.4-5-4.4z"/><circle cx="6.3" cy="10.3" r="1.7"/><circle cx="9.7" cy="6.3" r="1.7"/><circle cx="14.3" cy="6.3" r="1.7"/><circle cx="17.7" cy="10.3" r="1.7"/></svg></span>
+      <span class="tile-tag">Kvíz</span>
+      <h3>Jaké plemeno se hodí pro tebe?</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="smi-pes-jist.html" class="tile t-green reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.8c-.7-1.7-2.3-2.8-4.2-2.6.2 1.8 1.6 3.3 3.4 3.5"/><path d="M12 8.2c-4.3 0-7 2.9-7 6.6C5 18.6 7.6 21 10 21c.9 0 1.4-.4 2-.4s1.1.4 2 .4c2.4 0 5-2.4 5-6.2 0-3.7-2.7-6.6-7-6.6z"/></svg></span>
+      <span class="tile-tag">Semafor</span>
+      <h3>Smí pes jíst…?</h3>
+      <p>Vyhledávač 70+ potravin</p>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="kalkulacka-krmiva-pro-psa.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18c0 5-4 9-9 9s-9-4-9-9z"/><path d="M7.5 11c0-2.2 1-4 2.5-5.3"/></svg></span>
+      <span class="tile-tag">Kalkulačka</span>
+      <h3>Kolik krmiva denně?</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="je-muj-pes-nemocny.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 3 9 2-6 2 2h5"/></svg></span>
+      <span class="tile-tag">Kontrola příznaků</span>
+      <h3>Je můj pes nemocný?</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="psi-parky-a-vybehy-v-cr.html" class="tile t-wide reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg></span>
+      <span class="tile-tag">Interaktivní mapa</span>
+      <h3>Psí parky a výběhy v celé ČR</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="psi-wordle.html" class="tile t-warm reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="tile-tag">Denní hra</span>
+      <h3>Psí Wordle</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="generator-jmena-pro-psa.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="M6 6l2.2 2.2M15.8 15.8 18 18M18 6l-2.2 2.2M8.2 15.8 6 18"/></svg></span>
+      <span class="tile-tag">Generátor</span>
+      <h3>Jméno pro psa</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <div class="tile t-wide t-cities reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v7a2 2 0 0 0 4 0V2"/><path d="M8 9v13"/><path d="M17 2c-1.7 0-3 2.5-3 5.5S15.3 13 17 13s3-2.5 3-5.5S18.7 2 17 2z"/><path d="M17 13v9"/></svg></span>
+      <span class="tile-tag">Mapa míst</span>
+      <a class="tile-title-link" href="psi-pratelska-mista-v-cr.html"><h3>Psí přátelské restaurace, kavárny a hotely</h3></a>
+      <span class="tile-cities">
+        <a href="pruvodce-praha.html">Praha</a>
+        <a href="pruvodce-brno.html">Brno</a>
+        <a href="pruvodce-ostrava.html">Ostrava</a>
+        <a href="pruvodce-plzen.html">Plzeň</a>
+        <a href="pruvodce-olomouc.html">Olomouc</a>
+        <a href="pruvodce-zlin.html">Zlín</a>
+        <a href="pruvodce-karlovy-vary.html">K. Vary</a>
+        <a href="pruvodce-liberec.html">Liberec</a>
+        <a href="pruvodce-ceske-budejovice.html">Č. Budějovice</a>
+        <a href="pruvodce-hradec-kralove.html">Hr. Králové</a>
+        <a href="pruvodce-pardubice.html">Pardubice</a>
+        <a href="pruvodce-usti-nad-labem.html">Ústí n. L.</a>
+      </span>
+      <a class="tile-arrow" href="psi-pratelska-mista-v-cr.html" aria-label="Otevřít mapu psích přátelských míst">→</a>
+    </div>
+
+    <a href="psi-utulky-v-cr-najdi-utulek-ve-svem-kraji.html" class="tile t-green reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10.2V20h14v-9.8"/><path d="M12 17c-1.8-1.2-3-2.4-3-3.8a1.8 1.8 0 0 1 3-1.3 1.8 1.8 0 0 1 3 1.3c0 1.4-1.2 2.6-3 3.8z"/></svg></span>
+      <span class="tile-tag">Adopce</span>
+      <h3>Útulky v ČR</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+    <a href="prvni-pomoc-pro-psa.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M12 9v6M9 12h6"/></svg></span>
+      <span class="tile-tag">Krizový návod</span>
+      <h3>První pomoc pro psa</h3>
+      <span class="tile-arrow">→</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- SROVNÁNÍ BALÍČKŮ -->
+<section class="compare" id="srovnani">
+  <div class="sec-head center wrap">
+    <span class="eyebrow">Pomůžeme vybrat</span>
+    <h2 class="sec-title">START nebo MAXI?<br>Porovnáme to za vás</h2>
+  </div>
+  <div class="compare-grid">
+
+    <div class="compare-card reveal">
+      <span class="compare-label">Malý balíček</span>
+      <div class="compare-name">Balík „START“</div>
+      <span class="compare-price">599 Kč</span>
+      <ul class="compare-list">
+        <li>5 prémiových pamlsků</li>
+        <li>2 hračky nebo vychytávky</li>
+        <li>1 praktická pomůcka</li>
+        <li>Přizpůsobeno plemeni a váze</li>
+      </ul>
+      <p class="compare-for">Ideální pro: první objednávku, menší psy, dárek pro kamaráda</p>
+      <a href="https://balikpropsy.cz" target="_blank" rel="noopener" class="btn-compare">
+        Koupit START na BalíkProPsy.cz →
+      </a>
+    </div>
+
+    <div class="compare-card featured reveal">
+      <span class="compare-flag">⭐ Nejoblíbenější</span>
+      <span class="compare-label">Velký balíček</span>
+      <div class="compare-name">Balík „MAXI“</div>
+      <span class="compare-price">1 299 Kč</span>
+      <ul class="compare-list">
+        <li>10 prémiových pamlsků</li>
+        <li>4 hračky nebo vychytávky</li>
+        <li>2 praktické pomůcky</li>
+        <li>Sezónní bonus navíc</li>
+      </ul>
+      <p class="compare-for">Ideální pro: velké psy, narozeniny, Vánoce, opravdové hýčkání</p>
+      <a href="https://balikpropsy.cz" target="_blank" rel="noopener" class="btn-compare">
+        Koupit MAXI na BalikProPsy.cz →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="sec-head center wrap">
+    <span class="eyebrow">Proč právě BalíkProPsy.cz</span>
+    <h2 class="sec-title">Co dělá tyto balíčky výjimečnými</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <span class="feature-icon">🎲</span>
+      <h3>Překvapení je součást zážitku</h3>
+      <p>Obsah balíčku se záměrně neprozrazuje - pes neví, co ho čeká. Právě to dělá rozbalování nezapomenutelným momentem.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">✋</span>
+      <h3>Každý balíček skládají ručně</h3>
+      <p>Do poznámky napište plemeno nebo váhu psa. Přizpůsobí velikost hraček i typ pamlsků - bezpečné a vhodné pro vašeho pejska.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">💰</span>
+      <h3>Hodnota vždy vyšší než cena</h3>
+      <p>Obsah balíčku má vždy vyšší tržní hodnotu než jeho cena. Prémiové produkty za ceny, které v běžných obchodech nenajdete.</p>
+    </div>
+    <div class="feature-card reveal">
+      <span class="feature-icon">🛡️</span>
+      <h3>Vrácení do 30 dní bez řečí</h3>
+      <p>Pes balíček nechce? Nepoužité zboží vrátíte do 30 dní. Férové a rychlé jednání - vaše spokojenost je na prvním místě.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RECENZE -->
+<section class="reviews" id="recenze">
+  <div class="sec-head center wrap">
+    <span class="eyebrow">Co říkají zákazníci</span>
+    <h2 class="sec-title">Ověřeno největšími mlsouny 🐾</h2>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">„Byla jsem mile překvapena složením. Spokojenost - mohu doporučit!“</p>
+      <div class="review-author">Tereza S. · ověřená recenze Google</div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">„Rychlá doprava. Objednáno na Valentýna pro našeho Azyho - myslím, že si pošmákne.“</p>
+      <div class="review-author">Radek Č. · ověřená recenze Google</div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">„Hezky zpracovaná stránka, balíček přišel rychle a pes byl nadšený!“</p>
+      <div class="review-author">Kozel B. · ověřená recenze Google</div>
+    </div>
+  </div>
+  <p class="reviews-note">Všechny recenze najdete na <a href="https://balikpropsy.cz/#bp-reviews" target="_blank" rel="noopener">BalikProPsy.cz</a> · Hodnocení ověřeno přes Google</p>
+</section>
+
+<!-- VELKÉ ROZCESTNÍKY (pilíře) -->
+<style>
+  /* Pilířové dlaždice: víc textu než tools hub → potřebují auto výšku, ať se ikona neořízne */
+  #rozcestniky .hub-grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: auto; max-width: 1180px; }
+  #rozcestniky .tile { justify-content: flex-start; min-height: 156px; }
+  #rozcestniky .tile-emoji { margin-bottom: 0.7rem; }
+  #rozcestniky .tile-emoji svg { width: 2rem; height: 2rem; }
+  @media (max-width: 1024px) {
+    #rozcestniky .hub-grid { grid-template-columns: repeat(3, 1fr); grid-auto-rows: auto; }
+  }
+  @media (max-width: 860px) {
+    #rozcestniky .hub-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; }
+    #rozcestniky .tile { min-height: 140px; }
+    #rozcestniky .tile p { display: block; }
+  }
+  @media (max-width: 520px) {
+    #rozcestniky .hub-grid { grid-template-columns: 1fr; }
+  }
+</style>
+<section class="hub" id="rozcestniky">
+  <div class="sec-head center wrap">
+    <span class="eyebrow">Velké rozcestníky</span>
+    <h2 class="sec-title">Průvodci podle tématu</h2>
+    <p class="sec-sub">Kompletní rozcestníky, které vás provedou celým tématem - od zdraví po cestování. Vše přehledně na jednom místě.</p>
+  </div>
+  <div class="hub-grid">
+    <a href="zdravi-psa.html" class="tile t-green reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 3 9 2-6 2 2h5"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Zdraví psa</h3>
+      <p>Nemoci, prevence, první pomoc i výživa - 25+ průvodců a nástrojů.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="cestovani-se-psem.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 5-5 2 2-5 5-2z"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Cestování se psem</h3>
+      <p>Doprava, psí místa a průvodci českými městy.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="vychova-a-chovani-psa.html" class="tile t-warm reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/><path d="M22 8v6"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Výchova a chování</h3>
+      <p>Výcvik, řeč těla, psychika i psí sporty.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="darky-pro-psa.html" class="tile t-warm reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><line x1="4" y1="13" x2="20" y2="13"/><line x1="12" y1="13" x2="12" y2="20"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Dárky pro psa</h3>
+      <p>Tipy, dárkové balíčky a nápady k svátkům.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="chci-psa.html" class="tile t-green reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.2c-2.8 0-5 2-5 4.4 0 1.3 1 2.1 2.3 2.1.9 0 1.6-.4 2.7-.4s1.8.4 2.7.4c1.3 0 2.3-.8 2.3-2.1 0-2.4-2.2-4.4-5-4.4z"/><circle cx="6.3" cy="10.3" r="1.7"/><circle cx="9.7" cy="6.3" r="1.7"/><circle cx="14.3" cy="6.3" r="1.7"/><circle cx="17.7" cy="10.3" r="1.7"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Chci psa</h3>
+      <p>Výběr plemene, náklady a jak psa pořídit bezpečně.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="psi-zakony-a-povinnosti.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7 2 13a3 3 0 0 0 6 0L5 7z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0l-3-6z"/><path d="M8 21h8"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Zákony a povinnosti</h3>
+      <p>Evidence, poplatky, očkování a pojištění 2026.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="plemena.html" class="tile reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13.2c-2.8 0-5 2-5 4.4 0 1.3 1 2.1 2.3 2.1.9 0 1.6-.4 2.7-.4s1.8.4 2.7.4c1.3 0 2.3-.8 2.3-2.1 0-2.4-2.2-4.4-5-4.4z"/><circle cx="6.3" cy="10.3" r="1.7"/><circle cx="9.7" cy="6.3" r="1.7"/><circle cx="14.3" cy="6.3" r="1.7"/><circle cx="17.7" cy="10.3" r="1.7"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Plemena psů</h3>
+      <p>Profily 13+ plemen - povaha, péče i vhodnost pro váš byt.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+    <a href="cestovani-se-psem.html#mesta" class="tile t-green reveal">
+      <span class="tile-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+      <span class="tile-tag">Rozcestník</span>
+      <h3>Průvodci českými městy</h3>
+      <p>Praha, Brno, Ostrava a další - kam se psem ve městě.</p>
+      <span class="tile-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="svet-psu">
+  <div class="sec-head center">
+    <span class="eyebrow">Čtení pro pejskaře</span>
+    <h2 class="sec-title">Svět psů</h2>
+  </div>
+  <div class="bp-search-wrap">
+    <svg class="bp-search-ico" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="search" id="bp-search" class="bp-search" placeholder="Hledat článek… (např. klíště, úzkost, dort)" aria-label="Hledat článek" autocomplete="off">
+  </div>
+  <div class="bp-filters">
+    <button class="bp-pill active" data-cat="Vše">Vše</button>
+    <button class="bp-pill" data-cat="Dárky">Dárky</button>
+    <button class="bp-pill" data-cat="Zdraví">Zdraví</button>
+    <button class="bp-pill" data-cat="Péče">Péče</button>
+    <button class="bp-pill" data-cat="Plemena">Plemena</button>
+    <button class="bp-pill" data-cat="Průvodce">Průvodce</button>
+    <button class="bp-pill" data-cat="Nástroje">Nástroje</button>
+    <button class="bp-pill" data-cat="Zábava">Zábava</button>
+    <button class="bp-pill" data-cat="Zákony">Zákony</button>
+    <button class="bp-pill" data-cat="Narozeniny">Narozeniny</button>
+    <button class="bp-pill" data-cat="Mapy">Mapy</button>
+    <button class="bp-pill" data-cat="Výcvik">Výcvik</button>
+    <button class="bp-pill" data-cat="Svátky">Svátky</button>
+  </div>
+  <div class="bp-count">106 článků</div>
+  <div class="blog-grid">
+   <a href="zdravi-psa.html" class="blog-card reveal" data-cat="Zdraví">
+      <span class="blog-card-emoji">🩺</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Zdraví psa - velký rozcestník</h3>
+    </a>
+   <a href="cestovani-se-psem.html" class="blog-card reveal" data-cat="Mapy">
+      <span class="blog-card-emoji">🧭</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Cestování se psem - rozcestník</h3>
+    </a>
+   <a href="vychova-a-chovani-psa.html" class="blog-card reveal" data-cat="Výcvik">
+      <span class="blog-card-emoji">🎓</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Výchova a chování - rozcestník</h3>
+    </a>
+   <a href="darky-pro-psa.html" class="blog-card reveal" data-cat="Dárky">
+      <span class="blog-card-emoji">🎁</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Dárky pro psa - rozcestník</h3>
+    </a>
+   <a href="darek-pro-psa.html" class="blog-card reveal" data-cat="Dárky">
+      <span class="blog-card-emoji">🎁</span>
+      <span class="blog-card-tag">Velký průvodce</span>
+      <h3>Dárek pro psa - co koupit a jak vybrat</h3>
+    </a>
+   <a href="chci-psa.html" class="blog-card reveal" data-cat="Průvodce">
+      <span class="blog-card-emoji">🐶</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Chci psa - rozcestník</h3>
+    </a>
+   <a href="plemena.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Plemena psů - velký přehled</h3>
+    </a>
+   <a href="psi-zakony-a-povinnosti.html" class="blog-card reveal" data-cat="Zákony">
+      <span class="blog-card-emoji">⚖️</span>
+      <span class="blog-card-tag">Rozcestník</span>
+      <h3>Zákony a povinnosti - rozcestník</h3>
+    </a>
+   <a href="nemecky-ovcak.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕‍🦺</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Německý ovčák - profil plemene</h3>
+    </a>
+   <a href="zlaty-retrivr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦮</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Zlatý retrívr - profil plemene</h3>
+    </a>
+   <a href="labradorsky-retrivr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Labradorský retrívr - profil plemene</h3>
+    </a>
+   <a href="francouzsky-buldocek.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐶</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Francouzský buldoček - profil plemene</h3>
+    </a>
+   <a href="jezevchik.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌭</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Jezevčík - profil plemene</h3>
+    </a>
+   <a href="sibersky-husky.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐺</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Sibiřský husky - profil plemene</h3>
+    </a>
+   <a href="border-kolie.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐑</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Border kolie - profil plemene</h3>
+    </a>
+   <a href="bigl.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦴</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bígl - profil plemene</h3>
+    </a>
+   <a href="jack-russell-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">⚡</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Jack Russell teriér - profil plemene</h3>
+    </a>
+   <a href="yorkshirsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🎀</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Yorkshirský teriér - profil plemene</h3>
+    </a>
+   <a href="civava.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌵</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Čivava - profil plemene</h3>
+    </a>
+   <a href="american-bully.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">💪</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>American Bully - profil plemene</h3>
+    </a>
+   <a href="mops.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐽</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Mops - profil plemene</h3>
+    </a>
+   <a href="pomorsky-spic.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🧸</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pomořanský špic - profil plemene</h3>
+    </a>
+   <a href="rotvajler.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🛡️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Rotvajler - profil plemene</h3>
+    </a>
+   <a href="dalmatin.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Dalmatín - profil plemene</h3>
+    </a>
+   <a href="bernsky-salasnicky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏔️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bernský salašnický pes - profil plemene</h3>
+    </a>
+   <a href="pudl.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🎩</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pudl - profil plemene</h3>
+    </a>
+   <a href="nemecky-boxer.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🥊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Německý boxer - profil plemene</h3>
+    </a>
+   <a href="australsky-ovcak.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🤠</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Australský ovčák - profil plemene</h3>
+    </a>
+   <a href="shih-tzu.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Shih Tzu - profil plemene</h3>
+    </a>
+   <a href="kavalir-king-charles-spanel.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">👑</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kavalír King Charles španěl - profil plemene</h3>
+    </a>
+   <a href="shiba-inu.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Shiba inu - profil plemene</h3>
+    </a>
+   <a href="chodsky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌲</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Chodský pes - profil plemene</h3>
+    </a>
+   <a href="cesky-fousek.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦆</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Český fousek - profil plemene</h3>
+    </a>
+   <a href="cesky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦡</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Český teriér - profil plemene</h3>
+    </a>
+   <a href="prazsky-krysarik.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pražský krysařík - profil plemene</h3>
+    </a>
+   <a href="ceskoslovensky-vlcak.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌙</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Československý vlčák - profil plemene</h3>
+    </a>
+   <a href="bily-svycarsky-ovcak.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">❄️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bílý švýcarský ovčák - profil plemene</h3>
+    </a>
+   <a href="staffordshire-bulterier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">😊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Staffordshire bulteriér - profil plemene</h3>
+    </a>
+   <a href="belgicky-ovcak-malinois.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🚓</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Belgický ovčák malinois - profil plemene</h3>
+    </a>
+   <a href="maltezsky-psik.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">☁️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Maltézský psík - profil plemene</h3>
+    </a>
+   <a href="bordoska-doga.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🍷</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bordoská doga - profil plemene</h3>
+    </a>
+   <a href="bullmastif.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bullmastif - profil plemene</h3>
+    </a>
+   <a href="cane-corso.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🇮🇹</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Cane corso - profil plemene</h3>
+    </a>
+   <a href="anglicky-buldok.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🇬🇧</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Anglický buldok - profil plemene</h3>
+    </a>
+   <a href="akita-inu.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🎌</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Akita inu - profil plemene</h3>
+    </a>
+   <a href="samojed.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">❄️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Samojed - profil plemene</h3>
+    </a>
+   <a href="aljassky-malamut.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐻</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Aljašský malamut - profil plemene</h3>
+    </a>
+   <a href="kokrspanel.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌸</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kokršpaněl - profil plemene</h3>
+    </a>
+   <a href="vizsla.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Vizsla - profil plemene</h3>
+    </a>
+   <a href="vymarsky-ohar.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌫️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Výmarský ohař - profil plemene</h3>
+    </a>
+   <a href="bisonek.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">☁️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bišonek - profil plemene</h3>
+    </a>
+   <a href="baset.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">👂</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Baset - profil plemene</h3>
+    </a>
+   <a href="setr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Setr - profil plemene</h3>
+    </a>
+   <a href="bostonsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bostonský teriér - profil plemene</h3>
+    </a>
+   <a href="papillon.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦋</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Papillon - profil plemene</h3>
+    </a>
+   <a href="havansky-psik.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐩</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Havanský psík - profil plemene</h3>
+    </a>
+   <a href="knirac.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Knírač - profil plemene</h3>
+    </a>
+   <a href="bernardyn.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏔️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bernardýn - profil plemene</h3>
+    </a>
+   <a href="novofundlandsky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Novofundlandský pes - profil plemene</h3>
+    </a>
+   <a href="leonberger.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Leonberger - profil plemene</h3>
+    </a>
+   <a href="nemecka-doga.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐴</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Německá doga - profil plemene</h3>
+    </a>
+   <a href="airedale-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Airedale teriér - profil plemene</h3>
+    </a>
+   <a href="anglicky-springr-spanel.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Anglický špringršpaněl - profil plemene</h3>
+    </a>
+   <a href="sarpej.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐶</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Šarpej - profil plemene</h3>
+    </a>
+   <a href="irsky-vlkodav.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐺</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Irský vlkodav - profil plemene</h3>
+    </a>
+   <a href="kolie.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kolie - profil plemene</h3>
+    </a>
+   <a href="whippet.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Whippet - profil plemene</h3>
+    </a>
+   <a href="bulterier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐶</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bulteriér - profil plemene</h3>
+    </a>
+   <a href="americky-stafordsirsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">💪</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Americký stafordšírský teriér - profil plemene</h3>
+    </a>
+   <a href="rhodesky-ridgeback.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Rhodéský ridgeback - profil plemene</h3>
+    </a>
+   <a href="dobrman.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🖤</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Dobrman - profil plemene</h3>
+    </a>
+   <a href="welsh-corgi.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Welšský korgi - profil plemene</h3>
+    </a>
+   <a href="cau-cau.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Čau-čau - profil plemene</h3>
+    </a>
+   <a href="anglicky-chrt.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">💨</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Anglický chrt - profil plemene</h3>
+    </a>
+   <a href="nemecky-kratkosrsty-ohar.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Německý krátkosrstý ohař - profil plemene</h3>
+    </a>
+   <a href="australsky-honacky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐄</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Australský honácký pes - profil plemene</h3>
+    </a>
+   <a href="west-highland-white-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🤍</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>West Highland White Teriér - profil plemene</h3>
+    </a>
+   <a href="bloodhound.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">👃</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bloodhound - profil plemene</h3>
+    </a>
+   <a href="afgansky-chrt.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏜️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Afghánský chrt - profil plemene</h3>
+    </a>
+   <a href="tibetska-doga.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏔️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Tibetská doga - profil plemene</h3>
+    </a>
+   <a href="komondor.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐑</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Komondor - profil plemene</h3>
+    </a>
+   <a href="basenji.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🤫</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Basenji - profil plemene</h3>
+    </a>
+   <a href="tibetsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏔️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Tibetský teriér - profil plemene</h3>
+    </a>
+   <a href="pekinsky-palacovy-pejsek.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏮</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pekingský palácový pejsek - profil plemene</h3>
+    </a>
+   <a href="portugalsky-vodni-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Portugalský vodní pes - profil plemene</h3>
+    </a>
+   <a href="skotsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🥃</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Skotský teriér - profil plemene</h3>
+    </a>
+   <a href="border-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐎</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Border teriér - profil plemene</h3>
+    </a>
+   <a href="bobtail.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🎩</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bobtail - profil plemene</h3>
+    </a>
+   <a href="puli.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐎</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Puli - profil plemene</h3>
+    </a>
+   <a href="xoloitzcuintli.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌵</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Xoloitzcuintli - profil plemene</h3>
+    </a>
+   <a href="anglicky-mastin.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏰</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Anglický mastin - profil plemene</h3>
+    </a>
+   <a href="pyrenejsky-horsky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🏔️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pyrenejský horský pes - profil plemene</h3>
+    </a>
+   <a href="kangal.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🛡️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kangal - profil plemene</h3>
+    </a>
+   <a href="cinsky-chocholaty-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐉</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Čínský chocholatý pes - profil plemene</h3>
+    </a>
+   <a href="cairn-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🎬</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Cairn teriér - profil plemene</h3>
+    </a>
+   <a href="saluki.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">👑</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Saluki - profil plemene</h3>
+    </a>
+   <a href="briard.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🥖</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Briard - profil plemene</h3>
+    </a>
+   <a href="lagotto-romagnolo.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🍄</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Lagotto Romagnolo - profil plemene</h3>
+    </a>
+   <a href="beauceron.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐄</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Beauceron - profil plemene</h3>
+    </a>
+   <a href="australsky-kelpie.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦘</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Australský kelpie - profil plemene</h3>
+    </a>
+   <a href="azawakh.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐆</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Azawakh - profil plemene</h3>
+    </a>
+   <a href="norfolk-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🍂</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Norfolk teriér - profil plemene</h3>
+    </a>
+   <a href="chesapeake-bay-retrivr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦆</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Chesapeake Bay retrívr - profil plemene</h3>
+    </a>
+   <a href="novoskotsky-retrivr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🍁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Novoskotský retrívr - profil plemene</h3>
+    </a>
+   <a href="neapolsky-mastin.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌋</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Neapolský mastin - profil plemene</h3>
+    </a>
+   <a href="dogo-argentino.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐗</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Dogo Argentino - profil plemene</h3>
+    </a>
+   <a href="seltie.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Šeltie - profil plemene</h3>
+    </a>
+   <a href="kavkazska-ovcarka.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐻</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kavkazská ovčárka - profil plemene</h3>
+    </a>
+   <a href="americky-buldok.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Americký buldok - profil plemene</h3>
+    </a>
+   <a href="lhasa-apso.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦁</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Lhasa Apso - profil plemene</h3>
+    </a>
+   <a href="americky-pitbulterier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Americký pitbulteriér - profil plemene</h3>
+    </a>
+   <a href="pointer.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pointer - profil plemene</h3>
+    </a>
+   <a href="trpaslici-pinc.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕‍🦺</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Trpasličí pinč - profil plemene</h3>
+    </a>
+   <a href="boerboel.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🛡️</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Boerboel - profil plemene</h3>
+    </a>
+   <a href="presa-canario.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🇮🇨</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Presa Canario - profil plemene</h3>
+    </a>
+   <a href="foxterier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Foxteriér - profil plemene</h3>
+    </a>
+   <a href="psenicny-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Pšeničný teriér - profil plemene</h3>
+    </a>
+   <a href="bretonsky-ohar.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Bretaňský ohař - profil plemene</h3>
+    </a>
+   <a href="kuvasz.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kuvasz - profil plemene</h3>
+    </a>
+   <a href="anatolsky-pastevecky-pes.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐾</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Anatolský pastevecký pes - profil plemene</h3>
+    </a>
+   <a href="maremmsky-ovcak.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐑</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Maremmský ovčák - profil plemene</h3>
+    </a>
+   <a href="kerry-blue-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Kerry blue teriér - profil plemene</h3>
+    </a>
+   <a href="welsky-terier.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🐕</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Welšský teriér - profil plemene</h3>
+    </a>
+   <a href="keeshond.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦊</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Keeshond - profil plemene</h3>
+    </a>
+   <a href="flat-coated-retrivr.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🦮</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Flatcoated retrívr - profil plemene</h3>
+    </a>
+   <a href="americky-kokrspanel.html" class="blog-card reveal" data-cat="Plemena">
+      <span class="blog-card-emoji">🌸</span>
+      <span class="blog-card-tag">Profil plemene</span>
+      <h3>Americký kokršpaněl - profil plemene</h3>
+    </a>
+   <a href="prujem-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+      <span class="blog-card-emoji">🩺</span>
+      <span class="blog-card-tag">Zdraví & péče</span>
+      <h3>Průjem u psa - příčiny a co dělat</h3>
+    </a>
+    <a href="pes-se-boji-bourky.html" class="blog-card reveal" data-cat="Péče">
+      <span class="blog-card-emoji">⛈️</span>
+      <span class="blog-card-tag">Chování & psychika</span>
+      <h3>Pes se bojí bouřky a ohňostrojů</h3>
+    </a>
+    <a href="proc-pes-zere-travu.html" class="blog-card reveal" data-cat="Péče">
+      <span class="blog-card-emoji">🌱</span>
+      <span class="blog-card-tag">Chování psa</span>
+      <h3>Proč pes žere trávu?</h3>
+    </a>
+   <a href="blog/10-tipu-darek-pro-psa.html" class="blog-card reveal" data-cat="Dárky">
+      <span class="blog-card-emoji">🎁</span>
+      <span class="blog-card-tag">Tipy & rady</span>
+      <h3>10 tipů na dárek pro psa</h3>
+    </a>
+    <a href="blog/darek-pro-pejskare.html" class="blog-card reveal" data-cat="Dárky">
+      <span class="blog-card-emoji">💝</span>
+      <span class="blog-card-tag">Dárky</span>
+      <h3>Dárek pro pejskaře</h3>
+    </a>
+<a href="blog/co-koupit-psovi-k-narozeninam.html" class="blog-card reveal" data-cat="Narozeniny">      <span class="blog-card-emoji">🎂</span>
+      <span class="blog-card-tag">Narozeniny</span>
+      <h3>Co koupit psovi k narozeninám?</h3>
+    </a>
+<a href="blog/co-pes-smi-a-nesmi-jist.html" class="blog-card reveal" data-cat="Zdraví">      <span class="blog-card-emoji">🍖</span>
+      <span class="blog-card-tag">Zdraví & výživa</span>
+      <h3>Co pes smí a nesmí jíst?</h3>
+    </a>
+<a href="blog/velikonocni-darek-pro-psa.html" class="blog-card reveal" data-cat="Svátky">      <span class="blog-card-emoji">🐣</span>
+      <span class="blog-card-tag">Velikonoce</span>
+      <h3>Velikonoční dárek pro psa</h3>
+    </a>
+<a href="blog/vitani-noveho-pejska.html" class="blog-card reveal" data-cat="Péče">      <span class="blog-card-emoji">🏠</span>
+      <span class="blog-card-tag">Nový pes</span>
+      <h3>Vítání nového pejska</h3>
+    </a>
+<a href="blog/jak-poznat-ze-je-pes-nemocny.html" class="blog-card reveal" data-cat="Zdraví">      <span class="blog-card-emoji">🏥</span>
+      <span class="blog-card-tag">Zdraví & péče</span>
+      <h3>Jak poznat že je pes nemocný?</h3>
+    </a>
+<a href="blog/darkovy-balicek-pro-psa.html" class="blog-card reveal" data-cat="Dárky">      <span class="blog-card-emoji">🎁</span>
+      <span class="blog-card-tag">Dárkový balíček</span>
+      <h3>Dárkový balíček pro psa - proč je nejlepší volba</h3>
+    </a>
+<a href="blog/nejcastejsi-psi-nemoci.html" class="blog-card reveal" data-cat="Zdraví">      <span class="blog-card-emoji">🦠</span>
+      <span class="blog-card-tag">Zdraví & péče</span>
+      <h3>Nejčastější psí nemoci - příznaky a prevence</h3>
+    </a>
+<a href="blog/blechy-u-psa-jak-je-poznat-odstranit-a-zabranit-navratu.html" class="blog-card reveal" data-cat="Péče">      <span class="blog-card-emoji">🦟</span>
+      <span class="blog-card-tag">Zdraví & péče</span>
+      <h3>Blechy u psa - jak je poznat a odstranit</h3>
+    </a>
+<a href="blog/jarni-pece-o-psa-co-udelat-po-zime.html" class="blog-card reveal" data-cat="Péče">      <span class="blog-card-emoji">🌸</span>
+      <span class="blog-card-tag">Péče & zdraví</span>
+      <h3>Jarní péče o psa - co udělat po zimě</h3>
+    </a>
+<a href="blog/pes-v-lete-co-pripravit-na-horko.html" class="blog-card reveal" data-cat="Péče">      <span class="blog-card-emoji">☀️</span>
+      <span class="blog-card-tag">Léto & péče</span>
+      <h3>Pes v létě - jak ho ochránit před horkem</h3>
+    </a>
+<a href="blog/Jak-odmenovat-psa-pamlsky.html" class="blog-card reveal" data-cat="Výcvik">      <span class="blog-card-emoji">🍖</span>
+      <span class="blog-card-tag">Výcvik & pamlsky</span>
+      <h3>Jak správně odměňovat psa pamlsky</h3>
+    </a>
+<a href="blog/psi-horoskop-2026.html" class="blog-card reveal" data-cat="Zábava">      <span class="blog-card-emoji">⭐</span>
+      <span class="blog-card-tag">Horoskop & zábava</span>
+      <h3>Psí horoskop 2026 - jaký je váš pes?</h3>
+    </a>
+<a href="blog/poplatky-za-psa-2026.html" class="blog-card reveal" data-cat="Zákony">      <span class="blog-card-emoji">📋</span>
+      <span class="blog-card-tag">Práva & povinnosti</span>
+      <h3>Poplatky za psa 2026 - co musíte vědět</h3>
+    </a>
+<a href="jake-plemeno-se-hodi-pro-tebe.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🐶</span>
+  <span class="blog-card-tag">Výběr psa</span>
+  <h3>Jaké plemeno psa se hodí pro tebe? Kvíz</h3>
+</a>
+<a href="souboj-plemen.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">⚔️</span>
+  <span class="blog-card-tag">Výběr psa</span>
+  <h3>Souboj plemen - porovnej dvě plemena vedle sebe</h3>
+</a>
+<a href="kalkulacka-krmiva-pro-psa.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">⚖️</span>
+  <span class="blog-card-tag">Výživa & krmení</span>
+  <h3>Kalkulačka krmiva - kolik gramů denně?</h3>
+</a>
+<a href="psi-parky-a-vybehy-v-cr.html" class="blog-card reveal" data-cat="Mapy">
+  <span class="blog-card-emoji">🗺️</span>
+  <span class="blog-card-tag">Mapa & výběhy</span>
+  <h3>Psí parky a výběhy v ČR - interaktivní mapa</h3>
+</a>
+<a href="ockovani-podle-veku-prehled-a-terminy.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">💉</span>
+  <span class="blog-card-tag">Zdraví & péče</span>
+  <h3>Očkování psa - přehled termínů podle věku</h3>
+</a>
+<a href="generator-jmena-pro-psa.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🐶</span>
+  <span class="blog-card-tag">Jména & inspirace</span>
+  <h3>Generátor jména pro psa - 150+ jmen s významem</h3>
+</a>
+<a href="psi-pratelska-mista-v-cr.html" class="blog-card reveal" data-cat="Mapy">
+  <span class="blog-card-emoji">🍽️</span>
+  <span class="blog-card-tag">Cestování se psem</span>
+  <h3>Psí přátelská místa v ČR - restaurace, kavárny, hotely</h3>
+</a>
+<a href="psi-wordle.html" class="blog-card reveal" data-cat="Zábava">
+  <span class="blog-card-emoji">🎮</span>
+  <span class="blog-card-tag">Hra & zábava</span>
+  <h3>Psí Wordle - hádej psí jméno každý den</h3>
+</a>
+<a href="pruvodce-brno.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Brnem - výběhy, restaurace, hotely, výlety</h3>
+</a>
+<a href="pruvodce-praha.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Prahou - výběhy, restaurace, hotely, výlety</h3>
+</a>
+<a href="pruvodce-ostrava.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Ostravou - výběhy, Beskydy, restaurace</h3>
+</a>
+<a href="pruvodce-plzen.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Plzní - výběhy, řeky, Šumava</h3>
+</a>
+<a href="pruvodce-olomouc.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Olomoucí - fontány, Jeseníky, řeka Morava</h3>
+</a>
+<a href="centralni-evidence-psu-2026.html" class="blog-card reveal" data-cat="Zákony">
+  <span class="blog-card-emoji">📋</span>
+  <span class="blog-card-tag">Práva & povinnosti</span>
+  <h3>Centrální evidence psů 2026 - vše co musíte vědět</h3>
+</a>
+<a href="zakaz-uvazovani-psu-2026.html" class="blog-card reveal" data-cat="Zákony">
+  <span class="blog-card-emoji">⛓️</span>
+  <span class="blog-card-tag">Zákon & povinnosti</span>
+  <h3>Zákaz uvazování psů 2026 - co je zakázáno a jaké hrozí pokuty</h3>
+</a>
+<a href="pojisteni-psa-srovnani-2026.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🛡️</span>
+  <span class="blog-card-tag">Srovnání & finance</span>
+  <h3>Velké srovnání pojištění psa 2026 - PetExpert, Generali, Direct a další</h3>
+</a>
+<a href="cestovani-se-psem-do-zahranici-2026.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">✈️</span>
+  <span class="blog-card-tag">Cestování se psem</span>
+  <h3>Cestování se psem do zahraničí 2026 - petpas, nová pravidla EU, dovolená</h3>
+</a>
+<a href="ztraceny-pes-co-delat-2026.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🔍</span>
+  <span class="blog-card-tag">Krizový návod</span>
+  <h3>Ztracený pes - co dělat krok za krokem (návod 2026)</h3>
+</a>
+<a href="smi-pes-jist.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🍎</span>
+  <span class="blog-card-tag">Interaktivní nástroj</span>
+  <h3>Smí pes jíst...? Vyhledávač 70+ potravin se semaforem</h3>
+</a>
+<a href="rec-tela-psa-slovnik.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">💬</span>
+  <span class="blog-card-tag">Interaktivní slovník</span>
+  <h3>Řeč těla psa - velký slovník 50+ signálů</h3>
+</a>
+<a href="pes-v-aute-v-lete-2026.html" class="blog-card reveal" data-cat="Péče">
+  <span class="blog-card-emoji">🚗</span>
+  <span class="blog-card-tag">Varovný článek</span>
+  <h3>Pes v autě v létě - kdy volat policii, smím rozbít okno?</h3>
+</a>
+<a href="je-muj-pes-nemocny.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🩺</span>
+  <span class="blog-card-tag">Interaktivní nástroj</span>
+  <h3>Je můj pes nemocný? Kontrola příznaků se semaforem</h3>
+</a>
+<a href="pruvodce-zlin.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Zlínem - výběhy, restaurace, hotely, pet shopy, výlety</h3>
+</a>
+<a href="kastrace-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">✂️</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Kastrace psa 2026 - kdy, jak, cena, výhody i nevýhody</h3>
+</a>
+<a href="kliste-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🌿</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Klíšťata u psa 2026 - jak odstranit, nemoci a prevence</h3>
+</a>
+<a href="separacni-uzkost-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🧠</span>
+  <span class="blog-card-tag">Psychika psa</span>
+  <h3>Separační úzkost u psa - příznaky, příčiny a jak ji vyřešit</h3>
+</a>
+<a href="prvni-pomoc-pro-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🚨</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>První pomoc pro psa - co dělat při otravě, záchvatu, krvácení a úpalu</h3>
+</a>
+<a href="pes-ve-vlaku-a-autobusu.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">🚂</span>
+  <span class="blog-card-tag">Cestování</span>
+  <h3>Pes ve vlaku a autobusu 2026 - pravidla a ceny (ČD, RegioJet, MHD)</h3>
+</a>
+<a href="psi-rasy-pro-byt.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🏠</span>
+  <span class="blog-card-tag">Výběr psa</span>
+  <h3>Nejlepší rasy psů pro byt - interaktivní průvodce výběrem</h3>
+</a>
+<a href="canicross-a-psi-sporty.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🏃</span>
+  <span class="blog-card-tag">Psí sporty</span>
+  <h3>Canicross 2026 - jak začít, vybavení, trénink a závody v ČR</h3>
+</a>
+<a href="psi-rec-co-pes-rika.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">🐾</span>
+  <span class="blog-card-tag">Psí psychologie</span>
+  <h3>Co váš pes opravdu říká - 50 situací přeložených do češtiny</h3>
+</a>
+<a href="psi-alergie.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🐾</span>
+  <span class="blog-card-tag">Zdraví</span>
+  <h3>Psí alergie: příznaky, typy a léčba</h3>
+</a>
+<a href="agility-pro-psy.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🐕</span>
+  <span class="blog-card-tag">Psí sporty</span>
+  <h3>Agility pro psy 2026 - jak začít, překážky a trénink</h3>
+</a>
+<a href="recept-na-psi-dort.html" class="blog-card reveal" data-cat="Dárky">
+  <span class="blog-card-emoji">🎂</span>
+  <span class="blog-card-tag">Recepty pro psy</span>
+  <h3>Recept na dokonalý psí dort 2026 - pečený, nepečený a bezpečné suroviny</h3>
+</a>
+<a href="jedovate-rostliny-pro-psy.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">☠️</span>
+  <span class="blog-card-tag">Zdraví a bezpečnost</span>
+  <h3>Jedovaté rostliny pro psy: Velký seznam a první pomoc</h3>
+</a>
+<a href="kolik-stoji-pes.html" class="blog-card reveal" data-cat="Nástroje">
+  <span class="blog-card-emoji">💰</span>
+  <span class="blog-card-tag">Příprava a finance</span>
+  <h3>Kolik stojí pes 2026: Kompletní kalkulačka nákladů a veteriny</h3>
+</a>
+<a href="cisteni-zubu-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🦷</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Čištění zubů psa 2026 - jak, čím, jak často, cena a prevence</h3>
+</a>
+<a href="rozmnozovani-psu.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🐾</span>
+  <span class="blog-card-tag">Chov & reprodukce</span>
+  <h3>Rozmnožování psů 2026 - hárání, páření, březost a porod</h3>
+</a>
+<a href="vodici-a-asistencni-psi.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🦮</span>
+  <span class="blog-card-tag">Psí hrdinové</span>
+  <h3>Vodicí a asistenční psi 2026 - typy, výcvik a jak psa získat</h3>
+</a>
+<a href="mnozirny-psu-jak-je-poznat.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🚨</span>
+  <span class="blog-card-tag">Ochrana zvířat</span>
+  <h3>Množírny psů - jak je poznat, jak nahlásit a jak nenaletět</h3>
+</a>
+<a href="temna-strana-zachrany-psu.html" class="blog-card reveal" data-cat="Zákony">
+  <span class="blog-card-emoji">🌓</span>
+  <span class="blog-card-tag">Ochrana zvířat</span>
+  <h3>Temná strana „záchrany" psů - kdy je záchrana spíš týráním?</h3>
+</a>
+<a href="vycvik-psa-doma.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🎓</span>
+  <span class="blog-card-tag">Výcvik & výchova</span>
+  <h3>Výcvik psa doma 2026 - 15 povelů, tréninkový plán a kvíz</h3>
+</a>
+<a href="nacvik-cistoty-stenete.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🚽</span>
+  <span class="blog-card-tag">Výcvik & výchova</span>
+  <h3>Nácvik čistoty u štěněte - kompletní návod</h3>
+</a>
+<a href="stekani-psa-jak-odnaucit.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🗣️</span>
+  <span class="blog-card-tag">Výcvik & výchova</span>
+  <h3>Štěkání psa - jak ho odnaučit</h3>
+</a>
+<a href="kousani-a-hryzani-stenete.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🦷</span>
+  <span class="blog-card-tag">Výcvik & výchova</span>
+  <h3>Kousání a hryzání štěněte - jak na to</h3>
+</a>
+<a href="socializace-stenete.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🐾</span>
+  <span class="blog-card-tag">Výcvik & výchova</span>
+  <h3>Socializace štěněte - kritické období</h3>
+</a>
+<a href="pruvodce-karlovy-vary.html" class="blog-card reveal" data-cat="Průvodce">
+<span class="blog-card-emoji">🏙️</span>
+<span class="blog-card-tag">Městští průvodci</span>
+<h3>Psí průvodce Karlovými Vary - výběhy, restaurace, hotely a výlety</h3> </a>
+<a href="pruvodce-liberec.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Libercem - výběhy, Ještěd, Jizerky</h3>
+</a>
+<a href="pruvodce-ceske-budejovice.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Českými Budějovicemi - výběhy, Hluboká, Krumlov</h3>
+</a>
+<a href="pruvodce-hradec-kralove.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Hradcem Králové - výběhy, Labe, Kuks</h3>
+</a>
+<a href="pruvodce-pardubice.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Pardubicemi - výběhy, Kunětická hora, Labe</h3>
+</a>
+<a href="pruvodce-usti-nad-labem.html" class="blog-card reveal" data-cat="Průvodce">
+  <span class="blog-card-emoji">📍</span>
+  <span class="blog-card-tag">Psí průvodce</span>
+  <h3>Psí průvodce Ústím nad Labem - výběhy, Střekov, Milešovka</h3>
+</a>
+<a href="psi-demence.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🌙</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Psí demence 2026 - příznaky podle DISHA, diagnostika a péče</h3>
+</a>
+<a href="dysplazie-kycelniho-kloubu-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🦴</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Dysplazie kyčelního kloubu 2026 - příznaky, léčba, rehabilitace</h3>
+</a>
+<a href="psi-fyzioterapie-a-rehabilitace.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🏊</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Psí fyzioterapie a rehabilitace 2026 - metody, cena, kdy ji potřebuje</h3>
+</a>
+<a href="mentalni-stimulace-a-enrichment-pro-psa.html" class="blog-card reveal" data-cat="Výcvik">
+  <span class="blog-card-emoji">🧩</span>
+  <span class="blog-card-tag">Výchova a chování</span>
+  <h3>Mentální stimulace a enrichment pro psa v bytě - DIY nápady a plán</h3>
+</a>
+<a href="epilepsie-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">⚡</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Epilepsie u psa 2026 - příznaky záchvatu, co dělat a léčba</h3>
+</a>
+<a href="cukrovka-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🩸</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Cukrovka (diabetes) u psa 2026 - příznaky, inzulín a léčba</h3>
+</a>
+<a href="boas-syndrom-kratkolebych-plemen.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🫁</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>BOAS - syndrom krátkolebých plemen 2026</h3>
+</a>
+<a href="boule-a-nadory-u-psa.html" class="blog-card reveal" data-cat="Zdraví">
+  <span class="blog-card-emoji">🔍</span>
+  <span class="blog-card-tag">Zdraví psa</span>
+  <h3>Boule a nádory u psa 2026 - kdy se bát a jak rozeznat</h3>
+</a>
+<div id="blog-show-more-wrap" style="grid-column:1/-1;text-align:center;padding:0.7rem 0 0.3rem;">
+  <button id="blog-show-more">Zobrazit více článků ↓</button>
+</div>
+  </div>
+</section>
+
+<!-- SEO CONTENT -->
+<article class="seo-content">
+
+  <section id="jak-vybrat">
+    <h2>Jak vybrat správný dárek pro psa?</h2>
+    <p>
+      Výběr dárku pro psa není vždy jednoduchý - každý pes je jiný, má jiné chutě, velikost i povahu.
+      Záleží na jeho věku, plemeni a na tom, co ho nejvíce baví. Nejuniverzálnějším řešením,
+      které funguje téměř vždy, je <a href="https://balikpropsy.cz" target="_blank" rel="noopener">dárkový balíček pro psa</a>
+      plný pamlsků, hraček a překvapení.
+    </p>
+    <p>
+      Balíčkový formát má jednu velkou výhodu: pes vyzkouší víc druhů dobrot najednou a vy zjistíte,
+      co mu chutná nejvíc. Zároveň je balíček připravený rovnou k předání - nemusíte nic přebalovat
+      ani zařizovat.
+    </p>
+
+    <div class="tip-box">
+      <p>💡 <strong>Tip:</strong> Na <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalikProPsy.cz</a> si do poznámky při objednávce stačí napsat plemeno nebo váhu psa - a celý balíček přizpůsobí na míru. Funguje to i při alergiích nebo dietních omezeních.</p>
+    </div>
+
+    <h3>Dárek podle věku psa</h3>
+    <p>Věk psa hraje důležitou roli při výběru pamlsků. Obecně platí:</p>
+    <ul>
+      <li>Štěňata (do 1 roku) - měkké pamlsky, lehce stravitelné dobroty, žádné tvrdé kosti</li>
+      <li>Dospělí psi (1–7 let) - široký výběr, od sušeného masa po dentální tyčinky</li>
+      <li>Senioři (7+ let) - měkčí pamlsky, klouby šetřící doplňky, lehčí dobroty</li>
+    </ul>
+
+    <h3>START nebo MAXI - jak se rozhodnout?</h3>
+    <p>
+      <strong>Balík START</strong> je skvělý jako první objednávka nebo dárek pro menšího psa.
+      <strong>Balík MAXI</strong> ocení velcí psi a ti, kdo chtějí svému mazlíčkovi dopřát
+      opravdové hýčkání - třeba k narozeninám nebo pod vánoční stromeček.
+      Oba balíčky mají <strong>vyšší hodnotu obsahu než jejich cena</strong> a jsou ručně skládané.
+      Detailní srovnání najdete přímo na <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalikProPsy.cz</a>.
+    </p>
+  </section>
+
+  <hr class="seo-divider" />
+
+  <section id="vanocni-darek-pro-psa">
+    <h2>Vánoční dárek pro psa - co letos pod stromeček?</h2>
+    <p>
+      Vánoce jsou svátek pro celou rodinu - a to včetně čtyřnohých členů.
+      Stále více pejskařů hledá originální <strong>vánoční dárek pro psa</strong>,
+      který jejich mazlíčka opravdu potěší. Dárkový balíček je přesně tohle -
+      krásně zabalený, připravený k položení pod stromeček.
+    </p>
+    <p>
+      Mnoho psů dokáže dárek rozbalit sami, což je samo o sobě neskutečná podívaná.
+      Pokud chcete letos pod stromečkem překvapit i svého čtyřnohého kamaráda,
+      mrkněte na <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalikProPsy.cz</a> -
+      objednávky odesílají do 24 hodin.
+    </p>
+
+    <h3>Tipy na vánoční dárek pro psa</h3>
+    <ul>
+      <li>Dárkový balíček s pamlsky a překvapením - klasika, která nikdy nezklame</li>
+      <li>Sušené maso - přírodní, bez konzervantů, dlouho vydrží</li>
+      <li>Dentální tyčinky - zdravý dárek, který zároveň čistí zuby</li>
+      <li>Himalájské tyčky - odolné dobroty, ze kterých má pes radost hodiny</li>
+      <li>Mix pamlsků a hraček v jednom balení - to nejlepší z obou světů</li>
+    </ul>
+  </section>
+
+  <hr class="seo-divider" />
+
+  <section id="darek-pro-pejskare">
+    <h2>Dárek pro pejskaře - kdy obdarovat člověka přes jeho psa</h2>
+    <p>
+      Nevíte, co koupit kamarádovi, kolegovi nebo příbuznému, kteří mají psa?
+      Místo přemýšlení nad klasickým dárkem pro člověka zkuste obdarovat rovnou jejich čtyřnohého kamaráda.
+      Majitelé psů takový dárek vždy ocení - ví, že jejich pes bude nadšený.
+    </p>
+    <p>
+      <a href="https://balikpropsy.cz" target="_blank" rel="noopener">Dárkový balíček pro psa</a>
+      přijde krásně zabalený a připravený rovnou předat. Nepotřebujete vědět,
+      co přesně pes rád - balíček obsahuje mix dobrot a hraček, ze kterého si každý pes vybere.
+    </p>
+  </section>
+
+  <hr class="seo-divider" />
+
+  <section id="nejlepsi-pamlsky-pro-psy">
+    <h2>Nejlepší pamlsky pro psy - na co si dát pozor</h2>
+    <p>
+      Kvalita pamlsků se výrazně liší. Levné produkty z neznámých zdrojů mohou obsahovat
+      zbytečná plnidla nebo konzervanty. Při výběru vždy sledujte:
+    </p>
+    <ul>
+      <li>Složení - maso by mělo být na prvním místě</li>
+      <li>Původ - preferujte české nebo evropské výrobce</li>
+      <li>Žádná umělá barviva, příchutě ani konzervanty</li>
+      <li>Vhodnost pro věk a velikost vašeho psa</li>
+    </ul>
+    <p>
+      V balíčcích od <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalikProPsy.cz</a>
+      najdete prémiové dobroty, které běžně v obchodech nepotkáte - vybírané s důrazem na kvalitu
+      a originalitu. Součástí jsou vždy i hračky a praktické pomůcky, takže balíček není jen o jídle.
+    </p>
+  </section>
+
+</article>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="faq-inner">
+    <div class="sec-head center">
+      <span class="eyebrow">Máte otázky?</span>
+      <h2 class="sec-title">Nejčastější dotazy</h2>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Co je uvnitř balíčku? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Obsah se záměrně neprozrazuje - překvapení je součást zážitku. Vždy ale dostanete mix prémiových pamlsků, hraček a praktických pomůcek. Hodnota obsahu je vždy vyšší než cena balíčku. Více info na <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalikProPsy.cz</a>.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Mohu balíček přizpůsobit svému psovi? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Ano - každý balíček je skládán ručně. Do poznámky v košíku napište plemeno nebo váhu psa a přizpůsobí velikost hraček i typ pamlsků. Funguje to i při alergiích (bez kuřecího, mono-protein, bez obilovin atd.).</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Kdy balíček dorazí? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Standardně odesílají do 24 hodin od objednání. Po předání dopravci obdržíte e-mail s odkazem pro sledování zásilky. Doručení po celé České republice.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Co když pes balíček nechce? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Žádné riziko - nepoužité zboží lze vrátit do 30 dní. Garance spokojenosti je základem každé objednávky. Více na <a href="https://balikpropsy.cz/vraceni/" target="_blank" rel="noopener">BalikProPsy.cz/vraceni</a>.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Vyplatí se to finančně? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Ano. Obsah balíčku má vždy vyšší tržní hodnotu než jeho cena. Díky přímým vztahům s výrobci nabízí BalíkProPsy.cz prémiové produkty za ceny, na které v běžných obchodech nenarazíte.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-q" aria-expanded="false">Je to opravdový e-shop nebo jen doporučení? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>DárekProPsa.cz je průvodce a blog o dárcích pro psy. Doporučujeme produkty z e-shopu <a href="https://balikpropsy.cz" target="_blank" rel="noopener">BalíkProPsy.cz</a>, kde probíhá samotný nákup. Oba weby provozuje stejný tým.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BLOCK -->
+<section class="cta-block">
+  <div class="cta-inner">
+    <div class="cta-photo-wrap">
+      <div class="cta-photo-frame">
+        <img
+          src="/assets/img/balikpropsy-2.webp"
+          alt="Dárkový balíček pro psa - BalíkProPsy.cz"
+          class="cta-photo"
+          width="520" height="480"
+          loading="lazy"
+        />
+        <div class="cta-photo-badge">⭐ Nejoblíbenější balíček</div>
+      </div>
+    </div>
+
+    <div class="cta-text">
+      <h2 class="reveal">Udělejte psovi<br><span>ten nejlepší dárek</span></h2>
+      <p class="reveal">Stačí kliknout, vybrat START nebo MAXI a objednat.</p>
+      <p class="reveal cta-perex">Přejdete na BalíkProPsy.cz, kde proběhne samotná objednávka.</p>
+      <a href="https://balikpropsy.cz" target="_blank" rel="noopener" class="btn-light reveal">
+        Přejít na BalíkProPsy.cz →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BACK TO TOP -->
+<button id="to-top" aria-label="Zpět nahoru" title="Zpět nahoru">↑</button>
+
+<!-- FOOTER -->
+<!--#include virtual="/partials/footer.html" -->
+<script>
+(function(){
+const RAW="1.1.Agga,2.1.Joe,3.1.Jack,4.1.Ťapka,5.1.Gaston,6.1.Bred,7.1.Sam,8.1.Elvis,9.1.Rex,10.1.En,11.1.Ryn,12.1.Fred,13.1.Tramp,14.1.Brita,15.1.Brok,16.1.Ikar,17.1.Bert,18.1.Dag,19.1.Ajax,20.1.Chris,21.1.Brian,22.1.Bojar,23.1.Agar,24.1.Brix,25.1.Max,26.1.Amor,27.1.Žolík,28.1.Kid,29.1.Hektor,30.1.Jenny,31.1.Marika,1.2.Car,2.2.César,3.2.Black,4.2.Gina,5.2.Žeryk,6.2.Peggy,7.2.Lord,8.2.Nora,9.2.Brona,10.2.Betoven,11.2.Nero,12.2.Bond,13.2.Kazan,14.2.Dan,15.2.Dona,16.2.Lilly,17.2.Azor,18.2.Argo,19.2.Dasty,20.2.Fin,21.2.Dita,22.2.Elsa,23.2.Kikina,24.2.Pajda,25.2.Dášenka,26.2.Líza,27.2.Flek,28.2.Bobina,29.2.Polly,1.3.Perry,2.3.Missi,3.3.Punťa,4.3.Akim,5.3.Sally,6.3.Bea,7.3.Tedy,8.3.Sára,9.3.Aida,10.3.Alík,11.3.Sisi,12.3.Babeta,13.3.Roxy,14.3.Bona,15.3.Rol,16.3.Besi,17.3.Raf,18.3.Dixi,19.3.Ben,20.3.Oskar,21.3.Nelly,22.3.Abík,23.3.Filip,24.3.Falco,25.3.Baryk,26.3.Cid,27.3.Dino,28.3.Asman,29.3.Aram,30.3.Aram,31.3.Bob,1.4.Brut,2.4.Máša,3.4.Harry,4.4.Baron,5.4.Elis,6.4.Lady,7.4.Denny,8.4.Ron,9.4.Jonatan,10.4.Asta,11.4.Luisa,12.4.Debbie,13.4.Astor,14.4.Deril,15.4.Fík,16.4.Betina,17.4.Amos,18.4.Alma,19.4.Daisy,20.4.Berta,21.4.Gary,22.4.Tereza,23.4.Arsa,24.4.Mates,25.4.Borina,26.4.Hasan,27.4.Amigo,28.4.Sandy,29.4.Jim,30.4.Briana,1.5.Jonáš,2.5.Scotty,3.5.Šarik,4.5.Penny,5.5.Cindy,6.5.Agila,7.5.Bendži,8.5.Fatima,9.5.Deli,10.5.Zak,11.5.Arthur,12.5.Bady,13.5.Atos,14.5.Atyr,15.5.Ebony,16.5.Riky,17.5.Karina,18.5.Tara,19.5.Meggie,20.5.Cite,21.5.Bára,22.5.Arina,23.5.Benita,24.5.Bonny,25.5.Arif,26.5.Batien,27.5.Alf,28.5.Daxi,29.5.Rasty,30.5.Pongo,31.5.Denis,1.6.Jasper,2.6.Tesák,3.6.Ar,4.6.Tin,5.6.Billy,6.6.Anita,7.6.Alby,8.6.Lex,9.6.Cigy,10.6.Dyk,11.6.Sad,12.6.Gero,13.6.Rintintin,14.6.Buš,15.6.Huč,16.6.Iris,17.6.Perdita,18.6.Ara,19.6.Míša,20.6.Lyr,21.6.Aton,22.6.Bron,23.6.Laura,24.6.Lasiie,25.6.Ferda,26.6.Felix,27.6.Akita,28.6.Arny,29.6.Lima,30.6.Apollo,1.7.Beli,2.7.Sany,3.7.Sultán,4.7.Rommy,5.7.Art,6.7.Alan,7.7.Fogy,8.7.Čikina,9.7.Sax,10.7.Aranka,11.7.Rek,12.7.Boy,13.7.Paddy,14.7.Bon,15.7.Kim,16.7.Zora,17.7.Ťulda,18.7.Johny,19.7.Jessie,20.7.Carmen,21.7.Lajka,22.7.Adar,23.7.Pad,24.7.Britt,25.7.Bad,26.7.Čiko,27.7.Dora,28.7.Dina,29.7.Elza,30.7.Bodie,31.7.Miky,1.8.Endy,2.8.Tony,3.8.Lesan,4.8.Sir,5.8.Alex,6.8.Barbie,7.8.King,8.8.Bobina,9.8.Akar,10.8.Damián,11.8.Angela,12.8.Shelia,13.8.Bena,14.8.Enny,15.8.Gerry,16.8.Faraon,17.8.Aron,18.8.Lucky,19.8.Lisy,20.8.Aran,21.8.Mik,22.8.Azar,23.8.Bruno,24.8.Eila,25.8.Fifi,26.8.Dafné,27.8.Egar,28.8.Mona,29.8.Betty,30.8.Bary,31.8.Bax,1.9.Blesk,2.9.Pluto,3.9.Bandy,4.9.Ruby,5.9.Ted,6.9.Brek,7.9.Aston,8.9.Loran,9.9.Diky,10.9.Rolf,11.9.Wendy,12.9.Bella,13.9.Alisa,14.9.Lasky,15.9.Ella,16.9.Brixa,17.9.Štaflík,18.9.Špagetka,19.9.Auta,20.9.Arka,21.9.Leo,22.9.Filla,23.9.Elka,24.9.Arči,25.9.Daryk,26.9.Bazir,27.9.Dar,28.9.Dafy,29.9.Dena,30.9.Doris,1.10.Ali,2.10.Kiki,3.10.Morgan,4.10.Arina,5.10.Kojak,6.10.Tina,7.10.Hero,8.10.Sabar,9.10.Adam,10.10.Luna,11.10.Viki,12.10.Fox,13.10.Vigo,14.10.Axa,15.10.Isar,16.10.Lojza,17.10.Monty,18.10.Dingo,19.10.Eros,20.10.Čibi,21.10.Džina,22.10.Badys,23.10.Bina,24.10.Pussy,25.10.Hex,26.10.Čiči,27.10.Agila,28.10.Bart,29.10.Askot,30.10.Hrom,31.10.Amanda,1.11.Dolly,2.11.Niki,3.11.Bern,4.11.Chasan,5.11.Sigi,6.11.Brest,7.11.Fido,8.11.Omar,9.11.Dant,10.11.Fix,11.11.York,12.11.Clea,13.11.Hera,14.11.Muf,15.11.Armína,16.11.Brixie,17.11.Tobi,18.11.Asan,19.11.Goro,20.11.Tim,21.11.Cherry,22.11.Nessie,23.11.Bugsy,24.11.Jimmy,25.11.Keks,26.11.Sorbon,27.11.Jolla,28.11.Tracy,29.11.Mína,30.11.Ray,1.12.Žaky,2.12.Norik,3.12.Corado,4.12.Lola,5.12.Elba,6.12.Charley,7.12.Greg,8.12.Olsan,9.12.Clif,10.12.Civil,11.12.Aret,12.12.Grand,13.12.Kelly,14.12.Molly,15.12.Heron,16.12.Jerry,17.12.Kenny,18.12.Arna,19.12.Orfeus,20.12.Blank,21.12.Hardy,22.12.Goffy,23.12.Moris,24.12.Sonny,25.12.Fera,26.12.Connie,27.12.Karo,28.12.Sian,29.12.Ašar,30.12.Čaky,31.12.Briny";
+const MN=['Leden','Únor','Březen','Duben','Květen','Červen','Červenec','Srpen','Září','Říjen','Listopad','Prosinec'];
+const cal={};
+RAW.split(',').forEach(function(e){
+  var parts=e.split('.');
+  cal[parts[0]+'.'+parts[1]]=parts.slice(2).join('.');
+});
+function gn(d,m){return cal[d+'.'+m]||'-';}
+var now=new Date();
+function getDay(off){var d=new Date(now);d.setDate(d.getDate()+off);return d;}
+// Render trio
+var html='';
+[[-1,'Včera slavil'],[0,'Dnes má svátek'],[1,'Zítra slaví']].forEach(function(item){
+  var off=item[0], lbl=item[1];
+  var d=getDay(off);
+  var name=gn(d.getDate(),d.getMonth()+1);
+  html+='<div class="psi-kal-item'+(off===0?' today':'')+'">'+
+    '<span class="psi-kal-lbl">'+lbl+'</span>'+
+    '<span class="psi-kal-name">'+name+'</span>'+
+    '<span class="psi-kal-date">'+d.getDate()+'. '+MN[d.getMonth()]+'</span>'+
+  '</div>';
+});
+document.getElementById('kal-trio').innerHTML=html;
+// Toggle full calendar
+window.kalToggle=function(){
+  var el=document.getElementById('kal-full');
+  var btn=document.getElementById('kal-btn');
+  var open=!el.classList.contains('open');
+  el.classList.toggle('open',open);
+  btn.textContent=open?'Skrýt ▲':'Celý kalendář ▼';
+  if(open){
+    var other=document.getElementById('horok-detail');
+    other.classList.remove('open');
+    document.getElementById('horok-btn').textContent='Horoskop ▼';
+  }
+  if(open&&!document.getElementById('kal-months').innerHTML){
+    var todayKey=now.getDate()+'.'+(now.getMonth()+1);
+    var fhtml='';
+    for(var m=1;m<=12;m++){
+      fhtml+='<div class="psi-kal-month"><h4>'+MN[m-1]+'</h4>';
+      var days=new Date(2024,m,0).getDate();
+      for(var d=1;d<=days;d++){
+        var key=d+'.'+m;
+        var hl=key===todayKey?' hl':'';
+        fhtml+='<div class="psi-kal-entry'+hl+'"><span class="psi-kal-d">'+d+'.</span><span class="psi-kal-n">'+(cal[key]||'-')+'</span></div>';
+      }
+      fhtml+='</div>';
+    }
+    document.getElementById('kal-months').innerHTML=fhtml;
+  }
+};
+(function(){
+var ZNAMEN=[
+  {s:'♑',n:'Kozoroh',d:'22. 12. - 19. 1.',m:[12,1],traits:['🏔️ Disciplinovaný','🤝 Spolehlivý','🧘 Klidný'],text:'Psí Kozoroh je starší duší. I jako štěně působí dojmem že ví víc než říká. Vážný, rezervovaný a extrémně spolehlivý - přesně víte co od něj čekat.',gift:'🎁 Ideální dárek: kvalitní tradiční pamlsky, odolné hračky na dlouhé žvýkání - Kozoroh nechce blikátka, chce kvalitu.'},
+  {s:'♒',n:'Vodnář',d:'20. 1. - 18. 2.',m:[1,2],traits:['💡 Originální','🌀 Nezávislý','🧩 Kreativní'],text:'Psí Vodnář je prostě jiný. Dělá věci svým způsobem, ve svém tempu. Umí vyřešit problémy způsoby o kterých jste ani nepřemýšleli.',gift:'🎁 Ideální dárek: neotřelé pamlsky a hračky které ještě neviděl, experimentální kombinace chutí.'},
+  {s:'♓',n:'Ryby',d:'19. 2. - 20. 3.',m:[2,3],traits:['🌊 Empatický','💭 Snivý','🌙 Intuitivní'],text:'Psí Ryby žijí na hranici mezi psím světem a světem snů. Přítomnost uklidňující a empatie neomezená. Vycítí kdy potřebujete ticho.',gift:'🎁 Ideální dárek: jemné měkké pamlsky, plyšové hračky, klidný čas strávený společně.'},
+  {s:'♈',n:'Beran',d:'21. 3. - 20. 4.',m:[3,4],traits:['⚡ Energický','🎯 Odvážný','🔥 Impulzivní'],text:'Pes Beran je první - a ví o tom. Energický, odvážný a vždy připravený vrhnout se do akce. Pokud mu dopřejete dost aktivity, je to nejloajálnější parťák.',gift:'🎁 Ideální dárek: interaktivní hračky, puzzle na jídlo, dlouhé žvýkačky na odreagování.'},
+  {s:'♉',n:'Býk',d:'21. 4. - 20. 5.',m:[4,5],traits:['😌 Klidný','🍖 Mlsný','🛋️ Pohodlný'],text:'Psí Býk je hedónista čistokrevný. Miluje pohodlí, teplé místo na gauči, dobré jídlo. Žádný pes si nevychutná pamlsek tak jako Býk.',gift:'🎁 Ideální dárek: prémiové přírodní pamlsky s intenzivní chutí, žvýkací tyčinky, pohodlný pelíšek.'},
+  {s:'♊',n:'Blíženci',d:'21. 5. - 20. 6.',m:[5,6],traits:['🧠 Inteligentní','🎭 Proměnlivý','😂 Vtipný'],text:'Psí Blíženci jsou záhadou. Jeden den nejhravější pes na světě, druhý den leží v koutě. Výjimečně inteligentní a rychle se učí.',gift:'🎁 Ideální dárek: různorodý mix hraček a pamlsků. Překvapivý balíček kde neví co dostane.'},
+  {s:'♋',n:'Rak',d:'21. 6. - 22. 7.',m:[6,7],traits:['💕 Citlivý','🏠 Rodinný','🤗 Mazlivý'],text:'Psí Rak je nejcitlivějším znamením. Vycítí vaši náladu dřív než otevřete ústa. Hluboce vázán na svou rodinu.',gift:'🎁 Ideální dárek: měkké plyšové hračky, pohodlný pelíšek, pamlsky které mu dáte vy osobně.'},
+  {s:'♌',n:'Lev',d:'23. 7. - 22. 8.',m:[7,8],traits:['👑 Hrdý','🌟 Dramatický','💛 Loajální'],text:'Psí Lev ví přesně kdo je. Středobod vesmíru. Pozornost je pro něj kyslík. Loajální a velkorysý.',gift:'🎁 Ideální dárek: speciální pamlsky, výrazná hračka, velký balíček dobrot s patřičnou ceremoniálností.'},
+  {s:'♍',n:'Panna',d:'23. 8. - 22. 9.',m:[8,9],traits:['🔍 Pečlivý','🌿 Zdravý','🎓 Poslušný'],text:'Psí Panna si všimne každé změny v prostředí. Výjimečně lehce ovladatelná a rychle se učí. Citlivá na čistotu a pořádek.',gift:'🎁 Ideální dárek: přírodní pamlsky bez přísad, kvalitní žvýkací pochoutky.'},
+  {s:'♎',n:'Váhy',d:'23. 9. - 22. 10.',m:[9,10],traits:['☮️ Diplomatický','👫 Sociální','⚖️ Vyrovnaný'],text:'Psí Váhy jsou mistři sociálních interakcí. S každým vycházejí, každého si snadno získají. Konflikty jim vadí.',gift:'🎁 Ideální dárek: elegantní hračky, mix pamlsků aby měly z čeho vybírat.'},
+  {s:'♏',n:'Štír',d:'23. 10. - 21. 11.',m:[10,11],traits:['🔥 Intenzivní','🛡️ Ochranářský','💯 Věrný'],text:'Psí Štír je nejintenzivnějším ze všech znamení. Cokoliv dělá, dělá naplno. Pod rezervovaností leží nejhlubší loajalita.',gift:'🎁 Ideální dárek: puzzle hračky, silné žvýkací pochoutky, pamlsky s intenzivní chutí.'},
+  {s:'♐',n:'Střelec',d:'22. 11. - 21. 12.',m:[11,12],traits:['🌍 Dobrodružný','😄 Optimistický','🤝 Přátelský'],text:'Psí Střelec je přesvědčen že svět je jedno velké dobrodružství. Nové vůně, nové cesty, noví přátelé.',gift:'🎁 Ideální dárek: pamlsky na cestu, pomůcky na výlety, balíček plný nových chutí.'}
+];
+var m=new Date().getMonth()+1;
+var z=ZNAMEN.find(function(x){return x.m.indexOf(m)!==-1;})||ZNAMEN[0];
+document.getElementById('horok-symbol').textContent=z.s;
+document.getElementById('horok-nazev').textContent=z.n;
+document.getElementById('horok-datumy').textContent=z.d;
+document.getElementById('horok-text').textContent=z.text;
+document.getElementById('horok-gift').textContent=z.gift;
+document.getElementById('horok-traits').innerHTML=z.traits.map(function(t){return'<span>'+t+'</span>';}).join('');
+window.horokToggle=function(){
+  var el=document.getElementById('horok-detail');
+  var btn=document.getElementById('horok-btn');
+  var open=!el.classList.contains('open');
+  el.classList.toggle('open',open);
+  btn.textContent=open?'Skrýt ▲':'Horoskop ▼';
+  if(open){
+    var other=document.getElementById('kal-full');
+    other.classList.remove('open');
+    document.getElementById('kal-btn').textContent='Celý kalendář ▼';
+  }
+};
+})();
+})();
+</script>
+
+<script>
+  // ── Scroll reveal ──
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        const siblings = e.target.parentElement?.querySelectorAll('.reveal');
+        if (siblings) [...siblings].forEach((el, i) => { el.style.transitionDelay = Math.min(i * 0.06, 0.36) + 's'; });
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ── Počet článků: jediný zdroj pravdy je grid ve Světě psů ──
+  // Skloňování: 1 článek / 2–4 články / 5+ článků
+  function clanku(n){
+    return n === 1 ? 'článek' : (n >= 2 && n <= 4 ? 'články' : 'článků');
+  }
+  var BLOG_TOTAL = (function(){
+    var grid = document.querySelector('.blog-grid');
+    var n = grid ? grid.querySelectorAll('.blog-card').length : 0;
+    if (!n) return 0;  // grid chybí - necháme statickou zálohu v data-count
+    document.querySelectorAll('[data-count-source="blog"]').forEach(function(el){
+      el.dataset.count = n;
+    });
+    var badge = document.querySelector('.bp-count');
+    if (badge) badge.textContent = n + ' ' + clanku(n);
+    return n;
+  })();
+
+  // ── Stats count-up ──
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function fmt(n){ return n.toLocaleString('cs-CZ').replace(/,/g, ' '); }
+    var statObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        statObs.unobserve(e.target);
+        var el = e.target;
+        var target = parseInt(el.dataset.count, 10);
+        var suffix = el.dataset.suffix || '';
+        if(reduced){ el.textContent = fmt(target) + suffix; return; }
+        var dur = 1400, start = null;
+        function step(ts){
+          if(!start) start = ts;
+          var p = Math.min((ts - start) / dur, 1);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(target * eased)) + (p === 1 ? suffix : '');
+          if(p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.stat-num').forEach(function(el){ statObs.observe(el); });
+  })();
+
+  // ── FAQ ──
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+      btn.setAttribute('aria-expanded', !isOpen);
+    });
+  });
+
+  // ── Sezónní téma ──
+  (function(){
+    var m = new Date().getMonth() + 1;
+    var S;
+    if (m === 12) S = { i:'🎄', t:'Vánoce se psem', links:[
+      ['darek-pro-psa.html','🎁 Dárek pro psa - průvodce'],
+      ['blog/darkovy-balicek-pro-psa.html','🛍️ Dárkový balíček'],
+      ['recept-na-psi-dort.html','🎂 Recept na psí dort']]};
+    else if (m <= 2) S = { i:'❄️', t:'Zima se psem', links:[
+      ['blog/poplatky-za-psa-2026.html','📋 Poplatky za psa'],
+      ['prvni-pomoc-pro-psa.html','🚨 První pomoc'],
+      ['blog/psi-horoskop-2026.html','⭐ Psí horoskop']]};
+    else if (m <= 5) S = { i:'🌸', t:'Jaro se psem', links:[
+      ['kliste-u-psa.html','🌿 Klíšťata u psa'],
+      ['blog/jarni-pece-o-psa-co-udelat-po-zime.html','🌸 Jarní péče'],
+      ['blog/blechy-u-psa-jak-je-poznat-odstranit-a-zabranit-navratu.html','🦟 Blechy u psa']]};
+    else if (m <= 8) S = { i:'☀️', t:'Léto se psem', links:[
+      ['pes-v-aute-v-lete-2026.html','🚗 Pes v autě v létě'],
+      ['blog/pes-v-lete-co-pripravit-na-horko.html','☀️ Ochrana před horkem'],
+      ['cestovani-se-psem-do-zahranici-2026.html','✈️ Cestování se psem']]};
+    else S = { i:'🍂', t:'Podzim se psem', links:[
+      ['ockovani-podle-veku-prehled-a-terminy.html','💉 Očkování psa'],
+      ['blog/jak-poznat-ze-je-pes-nemocny.html','🏥 Je pes nemocný?'],
+      ['canicross-a-psi-sporty.html','🏃 Canicross']]};
+    document.getElementById('season-ico').textContent = S.i;
+    document.getElementById('season-title').textContent = S.t;
+    document.getElementById('season-links').innerHTML = S.links.map(function(l){
+      return '<a href="' + l[0] + '">' + l[1] + '</a>';
+    }).join('');
+  })();
+
+  // ── Back to top ──
+  (function(){
+    var btn = document.getElementById('to-top');
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        btn.classList.toggle('show', window.scrollY > 600);
+        ticking = false;
+      });
+    }, { passive: true });
+    btn.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // ── Blog: kategorie + hledání + zobrazit více (sjednocená logika) ──
+  (function(){
+    var grid = document.querySelector('.blog-grid');
+    var cards = Array.from(grid.querySelectorAll('.blog-card'));
+    var pills = document.querySelectorAll('.bp-pill');
+    var countEl = document.querySelector('.bp-count');
+    var wrap = document.getElementById('blog-show-more-wrap');
+    var moreBtn = document.getElementById('blog-show-more');
+    var searchEl = document.getElementById('bp-search');
+    var LIMIT = 12;
+    var activeCat = 'Vše';
+    var query = '';
+    var expanded = false;
+
+    function norm(s){
+      return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+    cards.forEach(function(c){
+      c.dataset.search = norm(c.textContent);
+      c._words = c.dataset.search.split(/[^a-z0-9]+/).filter(Boolean);
+    });
+
+    // Tolerantni shoda: resi ceske sklonovani (kliste -> klistata, dort -> dortu)
+    function wordMatch(word, token){
+      if (word.indexOf(token) === 0) return true;
+      if (token.length >= 4 && word.indexOf(token.slice(0, -1)) === 0) return true;
+      if (token.length >= 7 && word.indexOf(token.slice(0, -2)) === 0) return true;
+      return false;
+    }
+    function cardMatches(card, tokens){
+      return tokens.every(function(t){
+        if (card.dataset.search.indexOf(t) !== -1) return true;
+        return card._words.some(function(w){ return wordMatch(w, t); });
+      });
+    }
+
+    function apply(initial){
+      var tokens = query ? query.split(/\s+/).filter(Boolean) : [];
+      var visible = [];
+      cards.forEach(function(card){
+        var okCat = activeCat === 'Vše' || card.dataset.cat === activeCat;
+        var okQ = !tokens.length || cardMatches(card, tokens);
+        var show = okCat && okQ;
+        card.classList.toggle('bp-hidden', !show);
+        card.classList.remove('hidden-card');
+        if (show) {
+          // Karty odhalene filtrem/hledanim musi byt hned viditelne
+          // (scroll reveal je nikdy nemusel stihnout odhalit)
+          if (!initial) {
+            card.classList.add('visible');
+            card.style.transitionDelay = '0s';
+          }
+          visible.push(card);
+        }
+      });
+      var limited = activeCat === 'Vše' && !tokens.length && !expanded;
+      if (limited) {
+        visible.forEach(function(card, i){ if (i >= LIMIT) card.classList.add('hidden-card'); });
+      }
+      if (countEl) countEl.textContent = visible.length + ' ' + clanku(visible.length);
+      wrap.style.display = (limited && visible.length > LIMIT) ? '' : 'none';
+    }
+
+    pills.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        pills.forEach(function(p){ p.classList.remove('active'); });
+        btn.classList.add('active');
+        activeCat = btn.dataset.cat;
+        apply();
+      });
+    });
+
+    searchEl.addEventListener('input', function(){
+      query = norm(searchEl.value.trim());
+      apply();
+    });
+
+    moreBtn.addEventListener('click', function(){
+      expanded = true;
+      apply();
+    });
+
+    // Předvyplnění hledání z URL (?q=…) - napojení na SearchAction ve strukturovaných datech
+    try {
+      var urlQ = new URLSearchParams(window.location.search).get('q');
+      if (urlQ) {
+        searchEl.value = urlQ;
+        query = norm(urlQ.trim());
+        expanded = true;
+      }
+    } catch (e) {}
+
+    apply(true);
+  })();
+
+  // ── Desktop nav dropdowns ──
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const grp = btn.closest('.nav-group');
+      const isOpen = grp.classList.contains('open');
+      document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open'));
+      if (!isOpen) grp.classList.add('open');
+    });
+  });
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open'));
+  });
+
+  // ── Mobile drawer ──
+  (function(){
+    const burger = document.getElementById('burger');
+    const drawer = document.getElementById('mob-drawer');
+    if (!burger || !drawer) return;
+    burger.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = !drawer.classList.contains('open');
+      burger.classList.toggle('open', open);
+      drawer.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+    });
+    drawer.querySelectorAll('.mob-section-head[type="button"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sec = btn.closest('.mob-section');
+        const isOpen = sec.classList.contains('open');
+        drawer.querySelectorAll('.mob-section.open').forEach(x => x.classList.remove('open'));
+        if (!isOpen) sec.classList.add('open');
+      });
+    });
+    document.addEventListener('click', () => {
+      burger.classList.remove('open');
+      drawer.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      drawer.querySelectorAll('.mob-section.open').forEach(x => x.classList.remove('open'));
+    });
+    drawer.addEventListener('click', e => e.stopPropagation());
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DárekProPsa.cz",
+  "url": "https://www.darekpropsa.cz",
+  "logo": "https://www.darekpropsa.cz/favicon.ico",
+  "image": "https://www.darekpropsa.cz/assets/img/foto-obsah-balik.webP",
+  "description": "Průvodce světem dárků pro psy - tipy, rady, interaktivní nástroje a městští průvodci pro pejskaře.",
+  "sameAs": ["https://balikpropsy.cz"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "DárekProPsa.cz",
+  "url": "https://www.darekpropsa.cz",
+  "description": "Průvodce světem dárků pro psy - tipy, rady a inspirace pro pejskaře.",
+  "inLanguage": "cs",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.darekpropsa.cz/?q={search_term_string}#svet-psu"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Co je v dárkovém balíčku pro psa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obsah se záměrně neprozrazuje - překvapení je součást zážitku. Vždy dostanete mix prémiových pamlsků, hraček a praktických pomůcek. Hodnota obsahu je vždy vyšší než cena balíčku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik stojí dárkový balíček pro psa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Balíček START stojí 599 Kč, balíček MAXI stojí 1 299 Kč. Oba na BalíkProPsy.cz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lze balíček přizpůsobit alergickému psovi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano - do poznámky v košíku napište omezení a balíček přizpůsobí na míru."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

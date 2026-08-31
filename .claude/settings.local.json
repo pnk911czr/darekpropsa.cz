@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk '/<meta charset/{print NR; exit}' index.html)",
+      "Bash(python3 -)",
+      "Bash(awk '/<style>/{f=1} f{c++} /<\\\\/style>/{print c; f=0}' agility-pro-psy.html)",
+      "Bash(python3 -m http.server 8811 --bind 127.0.0.1)",
+      "Bash(python3 -m http.server 8812 --bind 127.0.0.1)",
+      "Bash(curl -sI http://127.0.0.1:8811/index.html)",
+      "Bash(curl -sI http://127.0.0.1:8812/index.html)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)"
+    ]
+  }
+}

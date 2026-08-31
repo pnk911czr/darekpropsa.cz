@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF6EF" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Dočasně nedostupné | DárekProPsa.cz</title>
+  <meta name="description" content="Web je dočasně nedostupný (503). Za chvíli jsme zpět." />
+  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  .err-wrap{max-width:760px;margin:0 auto;padding:3.5rem 1.5rem 5rem;text-align:center;position:relative;z-index:10}
+  .err-illu{max-width:380px;width:100%;height:auto;margin:0 auto 1.5rem;display:block}
+  .err-code{display:inline-block;font-family:var(--font-d);font-size:0.8rem;font-weight:800;letter-spacing:0.15em;color:var(--amber);background:var(--amber-soft);padding:0.4rem 1rem;border-radius:100px;margin-bottom:1.1rem}
+  .err-wrap h1{font-family:var(--font-d);font-size:clamp(1.7rem,5vw,2.6rem);font-weight:900;color:var(--brown);line-height:1.12;margin-bottom:0.9rem}
+  .err-wrap h1 span{color:var(--amber)}
+  .err-lead{font-size:1.02rem;color:var(--muted);line-height:1.7;max-width:540px;margin:0 auto 2rem}
+  .err-search{display:flex;gap:0.5rem;max-width:440px;margin:0 auto 2.2rem}
+  .err-search input{flex:1;font:inherit;font-size:0.95rem;padding:0.8rem 1.1rem;border:1.5px solid var(--line);border-radius:100px;background:#fff;color:var(--ink)}
+  .err-search input:focus{outline:none;border-color:var(--amber)}
+  .err-search button{font:inherit;font-weight:700;font-size:0.9rem;color:#fff;background:var(--amber);border:none;border-radius:100px;padding:0.8rem 1.5rem;cursor:pointer;transition:background 0.2s}
+  .err-search button:hover{background:var(--amber-light)}
+  .err-links{display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center;margin-bottom:2.2rem}
+  .err-links a{font-size:0.85rem;font-weight:600;text-decoration:none;color:var(--brown);background:#fff;border:1.5px solid var(--line);border-radius:100px;padding:0.5rem 1rem;transition:all 0.2s}
+  .err-links a:hover{border-color:var(--amber);color:var(--amber)}
+  .err-home{display:inline-flex;align-items:center;gap:0.4rem;background:var(--brown);color:var(--cream);font-weight:600;font-size:0.95rem;text-decoration:none;padding:0.85rem 2rem;border-radius:100px;transition:background 0.2s,transform 0.2s}
+  .err-home:hover{background:var(--amber);transform:translateY(-2px)}
+  footer{background:#1E0F07;color:rgba(250,246,239,0.55);font-size:0.85rem;position:relative;z-index:10}
+  @media(max-width:1024px){.footer-brand{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<!--#include virtual="/partials/promo-bar.html" -->
+<!--#include virtual="/partials/header.html" -->
+
+<main class="err-wrap">
+  <img class="err-illu" src="/assets/img/servers-503.svg" alt="Dočasně nedostupné" width="466" height="323" />
+  <span class="err-code">CHYBA 503</span>
+  <h1>Chvíli <span>krmíme servery</span></h1>
+  <p class="err-lead">Provádíme krátkou údržbu a za okamžik budeme zpátky. Děkujeme za trpělivost - zkuste to prosím za pár minut znovu.</p>
+  
+  <div class="err-links">
+    <a href="/zdravi-psa.html">🩺 Zdraví psa</a>
+    <a href="/cestovani-se-psem.html">🧭 Cestování se psem</a>
+    <a href="/vychova-a-chovani-psa.html">🎓 Výchova a chování</a>
+    <a href="/darky-pro-psa.html">🎁 Dárky pro psa</a>
+    <a href="/chci-psa.html">🐶 Chci psa</a>
+    <a href="/#svet-psu">📖 Všechny články</a>
+  </div>
+  <a href="/" class="err-home">← Zpět na úvodní stránku</a>
+</main>
+
+<!--#include virtual="/partials/footer.html" -->
+<script>
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn=>{btn.addEventListener('click',e=>{e.stopPropagation();const g=btn.closest('.nav-group');const o=g.classList.contains('open');document.querySelectorAll('.nav-group.open').forEach(x=>x.classList.remove('open'));if(!o)g.classList.add('open');});});
+  document.addEventListener('click',()=>{document.querySelectorAll('.nav-group.open').forEach(x=>x.classList.remove('open'));});
+  (function(){const b=document.getElementById('burger'),d=document.getElementById('mob-drawer');if(!b||!d)return;b.addEventListener('click',e=>{e.stopPropagation();const o=!d.classList.contains('open');b.classList.toggle('open',o);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});d.querySelectorAll('.mob-section-head[type="button"]').forEach(btn=>{btn.addEventListener('click',()=>{const s=btn.closest('.mob-section');const o=s.classList.contains('open');d.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));if(!o)s.classList.add('open');});});document.addEventListener('click',()=>{b.classList.remove('open');d.classList.remove('open');b.setAttribute('aria-expanded','false');d.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));});d.addEventListener('click',e=>e.stopPropagation());})();
+</script>
+</body>
+</html>

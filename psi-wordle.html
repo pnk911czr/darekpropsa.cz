@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psí Wordle - hádej psí jméno každý den | DárekProPsa.cz</title>
+  <meta name="description" content="Psí Wordle - každý den nové psí slovo k uhádnutí. Hádej 5písmenná psí jména, plemena a pojmy. Bezplatná hra pro pejskaře." />
+  <link rel="canonical" href="https://www.darekpropsa.cz/psi-wordle.html" />
+  <link rel="icon" type="image/png" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DárekProPsa.cz - nové články" href="/feed.xml" />
+  <meta property="og:title" content="Psí Wordle - hádej psí jméno každý den" />
+  <meta property="og:description" content="Každý den nové psí slovo k uhádnutí. Hádej 5písmenná psí jména a plemena za 6 pokusů." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.darekpropsa.cz/psi-wordle.html" />
+  <meta property="og:image" content="https://www.darekpropsa.cz/assets/img/og/psi-wordle.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Psí Wordle" />
+  <meta name="twitter:image" content="https://www.darekpropsa.cz/assets/img/og/psi-wordle.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6423NX43L"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E6423NX43L');</script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebPage", "name": "Psí Wordle - hádej psí jméno každý den", "description": "Česká slovní hra pro pejskaře. Každý den nové 5písmenné psí slovo - plemeno, jméno nebo filmový pes. Zdarma, bez registrace.", "url": "https://www.darekpropsa.cz/psi-wordle.html", "inLanguage": "cs", "publisher": {"@type": "Organization", "name": "DárekProPsa.cz"}, "author": {"@type": "Organization", "name": "DárekProPsa.cz"}, "dateModified": "2026-05-04", "datePublished": "2026-05-04"}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Jak se hraje Psí Wordle?","acceptedAnswer":{"@type":"Answer","text":"Zadejte libovolné 5písmenné slovo a potvrďte Enterem. Zelené políčko = správné písmeno na správném místě. Žluté = písmeno je ve slově, ale jinde. Šedé = písmeno ve slově není. Máte 6 pokusů."}},
+    {"@type":"Question","name":"Jak často se mění slovo v Psím Wordle?","acceptedAnswer":{"@type":"Answer","text":"Každý den o půlnoci se zobrazí nové slovo. Všichni hráči hádají ve stejný den stejné slovo."}},
+    {"@type":"Question","name":"Jaká psí slova se v Psím Wordle objevují?","acceptedAnswer":{"@type":"Answer","text":"Databáze obsahuje přes 50 psích slov - plemena jako Boxer, Husky, Corgi, filmové psy jako Balto, Simba, Pluto, a oblíbená psí jména jako Bella, Rocky, Buddy."}},
+    {"@type":"Question","name":"Ukládají se výsledky Psího Wordle?","acceptedAnswer":{"@type":"Answer","text":"Ano, výsledky se ukládají lokálně v prohlížeči. Vidíte svou sérii, celkový počet odehraných her a procento výher."}}
+  ]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="/assets/css/shared.css?v=2" />
+<style>
+.article-hero, .game-wrap {--amber:#EB8B3C;--amber-dark:#c9701f;--brown:#5a3e1b;--brown-dark:#3b2a1a;--brown-deep:#1E0F07;--cream:#FAF6F0;--cream-dark:#f0e8d8;--muted:#8a7060;--border:#ddd0bc;--green:#538D4E;--yellow:#B59F3B;--gray:#3A3A3C;--light-gray:#818384;--tile-bg:#fff;--tile-border:#d3d6da;}
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    /* FOOTER */
+    footer { background: #1E0F07; color: rgba(250,246,239,0.55); font-size: 0.85rem; }
+
+    
+
+    
+
+    
+    @media (max-width: 1024px) {
+  .footer-brand { grid-column: 1/-1; }
+}
+
+    .seo-block{margin:1.5rem 0;}
+    .seo-block h2{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--brown);margin:1.8rem 0 .6rem;}
+    .seo-block h2:first-child{margin-top:0;}
+    .seo-block p{font-size:.9rem;color:var(--muted);line-height:1.75;margin-bottom:.7rem;}
+    .seo-block strong{color:var(--brown-dark);}
+    .faq-wrap{margin:1rem 0 1.5rem;}
+    .faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:.5rem;overflow:hidden;background:#fff;}
+    .faq-item summary{list-style:none;padding:.9rem 1.3rem;font-size:.9rem;font-weight:500;color:var(--brown-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none;}
+    .faq-item summary::-webkit-details-marker{display:none;}
+    .faq-item summary::after{content:'+';font-size:1.2rem;color:var(--amber);font-weight:400;flex-shrink:0;}
+    .faq-item[open] summary::after{content:'−';}
+    .faq-item .faq-body{padding:0 1.3rem .9rem;font-size:.85rem;color:var(--muted);line-height:1.7;border-top:1px solid var(--border);}
+
+    /* ARTICLE HERO */
+    .article-hero{background:radial-gradient(ellipse 80% 60% at 50% 40%,#E8D5B0 0%,var(--cream) 70%);padding:3.5rem 1.5rem 2.5rem;text-align:center;position:relative;overflow:hidden;}
+    .article-hero::before{content:'🐾';position:absolute;font-size:14rem;opacity:.05;top:-2rem;right:-2rem;pointer-events:none;}
+    .article-category{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber);color:#fff;font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;margin-bottom:1.2rem;}
+    .article-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,6vw,3.5rem);font-weight:900;line-height:1.1;color:var(--brown);margin:0 auto .8rem;}
+    .article-hero h1 span{color:var(--amber);}
+    .article-meta{font-size:.85rem;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap;}
+    .back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--amber);text-decoration:none;font-size:.85rem;font-weight:500;margin-bottom:1.2rem;}
+    .back-link:hover{text-decoration:underline;}
+    .highlight-box{background:var(--brown);color:var(--cream);border-radius:14px;padding:1.8rem;margin:1.5rem 0;text-align:center;}
+    .highlight-box h3{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:#fff;margin-bottom:.5rem;}
+    .highlight-box p{font-size:.9rem;color:rgba(250,246,239,.8);margin-bottom:1rem;line-height:1.6;}
+    .highlight-box a{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber);color:#fff;font-size:.88rem;font-weight:600;padding:.65rem 1.4rem;border-radius:100px;text-decoration:none;transition:background .2s;}
+    .highlight-box a:hover{background:var(--amber-dark);}
+    .section-h2{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--brown);margin:2rem 0 .8rem;}
+    .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem;margin-bottom:1.5rem;}
+    .related-card{display:flex;align-items:center;gap:.8rem;background:#fff;border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;text-decoration:none;transition:border-color .2s,transform .2s;}
+    .related-card:hover{border-color:var(--amber);transform:translateY(-2px);}
+    .related-card-emoji{font-size:1.6rem;flex-shrink:0;}
+    .related-card h4{font-size:.85rem;font-weight:500;color:var(--brown-dark);line-height:1.3;margin-bottom:.15rem;}
+    .related-card span{font-size:.75rem;color:var(--amber);font-weight:500;}
+
+    /* GAME WRAP */
+    .game-wrap{max-width:480px;margin:0 auto;padding:1.5rem 1rem 3rem;}
+
+    /* HEADER */
+    .game-header{text-align:center;margin-bottom:1.5rem;}
+    .game-title{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--brown);margin-bottom:.2rem;}
+    .game-title span{color:var(--amber);}
+    .game-subtitle{font-size:.82rem;color:var(--muted);}
+    .game-date{font-size:.75rem;color:var(--muted);margin-top:.3rem;}
+
+    /* NÁPOVĚDA - výraznější */
+    .hint-box {
+      background: #fff;
+      border: 2px solid var(--amber);
+      border-radius: 14px;
+      padding: 1.1rem 1.4rem;
+      margin-bottom: 0;
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(235,139,60,.12);
+    }
+    .hint-label {
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: var(--amber);
+      font-weight: 700;
+      display: block;
+      margin-bottom: .35rem;
+    }
+    #hint-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--brown-dark);
+      display: block;
+      line-height: 1.4;
+    }
+
+    /* JAK HRÁT - pill pod nápovědou */
+    .jak-hrat-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      background: var(--cream-dark);
+      border: 1.5px solid var(--border);
+      border-radius: 100px;
+      padding: .55rem 1.4rem;
+      font-size: .85rem;
+      font-weight: 500;
+      color: var(--brown);
+      margin: .7rem auto 1rem;
+      width: fit-content;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background .2s, color .2s, border-color .2s;
+      font-family: 'Inter', sans-serif;
+    }
+    .jak-hrat-btn:hover {
+      background: var(--cream-dark);
+      color: var(--amber);
+      border-color: var(--amber);
+    }
+    .jak-hrat-btn svg { transition: transform .3s; }
+    .jak-hrat-btn:hover svg { transform: translateY(2px); }
+
+    /* GRID */
+    .grid{display:flex;flex-direction:column;gap:5px;margin-bottom:1.2rem;align-items:center;}
+    .grid-row{display:flex;gap:5px;}
+    .tile{
+      width:58px;height:58px;
+      border:2px solid var(--tile-border);
+      border-radius:4px;
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.6rem;font-weight:700;
+      font-family:'Inter',sans-serif;
+      color:var(--brown-dark);
+      background:var(--tile-bg);
+      transition:border-color .1s, background .3s, color .3s, transform .1s;
+      position:relative;
+      user-select:none;
+    }
+    .tile.filled{border-color:var(--brown);transform:scale(1.04);}
+    .tile.correct{background:var(--green);border-color:var(--green);color:#fff;}
+    .tile.present{background:var(--yellow);border-color:var(--yellow);color:#fff;}
+    .tile.absent{background:var(--gray);border-color:var(--gray);color:#fff;}
+    .tile.flip{animation:flip .5s ease forwards;}
+    @keyframes flip{
+      0%{transform:rotateX(0);}
+      50%{transform:rotateX(-90deg);}
+      100%{transform:rotateX(0);}
+    }
+    .tile.shake{animation:shake .5s ease;}
+    @keyframes shake{
+      0%,100%{transform:translateX(0);}
+      20%{transform:translateX(-6px);}
+      40%{transform:translateX(6px);}
+      60%{transform:translateX(-4px);}
+      80%{transform:translateX(4px);}
+    }
+    .tile.bounce{animation:bounce .4s ease;}
+    @keyframes bounce{
+      0%,100%{transform:translateY(0);}
+      40%{transform:translateY(-12px);}
+      60%{transform:translateY(-6px);}
+    }
+
+    /* KLÁVESNICE */
+    .keyboard{display:flex;flex-direction:column;gap:6px;align-items:center;margin-bottom:1.5rem;}
+    .kb-row{display:flex;gap:5px;}
+    .key{
+      height:54px;min-width:36px;padding:0 6px;
+      border:none;border-radius:6px;
+      background:var(--cream-dark);color:var(--brown-dark);
+      font-size:.88rem;font-weight:600;font-family:'Inter',sans-serif;
+      cursor:pointer;transition:background .15s, color .15s, transform .1s;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .key:active{transform:scale(.94);}
+    .key.wide{min-width:58px;font-size:.78rem;}
+    .key.correct{background:var(--green);color:#fff;}
+    .key.present{background:var(--yellow);color:#fff;}
+    .key.absent{background:var(--gray);color:#fff;}
+
+    /* ZPRÁVY */
+    .message-area{min-height:36px;text-align:center;margin-bottom:.5rem;}
+    .message{font-size:.88rem;font-weight:600;padding:.4rem 1rem;border-radius:8px;display:inline-block;}
+    .message.error{background:var(--brown-dark);color:#fff;}
+    .message.success{background:var(--green);color:#fff;}
+    .message.info{background:var(--warm);color:var(--brown);border:1px solid var(--border);}
+
+    /* VÝSLEDEK */
+    .result-panel{display:none;background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.5rem;margin-bottom:1.5rem;text-align:center;}
+    .result-emoji{font-size:3rem;margin-bottom:.5rem;}
+    .result-title{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--brown);margin-bottom:.3rem;}
+    .result-word{font-size:1.1rem;font-weight:700;color:var(--amber);margin-bottom:.4rem;letter-spacing:.1em;}
+    .result-hint{font-size:.85rem;color:var(--muted);line-height:1.5;margin-bottom:1rem;}
+    .result-stats{display:flex;justify-content:center;gap:1.5rem;margin-bottom:1rem;}
+    .stat{text-align:center;}
+    .stat-val{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--brown);display:block;}
+    .stat-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);}
+    .share-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--amber);color:#fff;border:none;border-radius:100px;padding:.65rem 1.4rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;transition:background .2s;}
+    .share-btn:hover{background:var(--amber-dark);}
+    .next-game{font-size:.78rem;color:var(--muted);margin-top:.7rem;}
+    .next-time{font-size:1rem;font-weight:600;color:var(--brown);display:block;}
+
+    /* PRAVIDLA */
+    .rules-section{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.4rem;margin-bottom:1.5rem;}
+    .rules-title{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.8rem;}
+    .rules-row{display:flex;gap:.5rem;align-items:center;margin-bottom:.5rem;font-size:.82rem;color:var(--brown-dark);}
+    .rule-tile{width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:#fff;flex-shrink:0;}
+
+    /* FOOTER */
+    .game-footer{text-align:center;font-size:.78rem;color:var(--muted);padding:1rem;}
+    .game-footer a{color:var(--amber);text-decoration:none;}
+    .back-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--amber);text-decoration:none;font-size:.82rem;font-weight:500;margin-bottom:1.2rem;}
+
+    /* Skryj duplicitní game-header */
+    .game-header { display: none !important; }
+
+    /* Skryj původní back-link nahoře */
+    .back-link { display: none !important; }
+
+    /* Jak hrát - jemný odkaz pod nápovědou */
+    .jak-hrat-btn {
+      display: flex; align-items: center; justify-content: center; gap: .4rem;
+      background: none; border: none; color: var(--muted); font-size: .8rem;
+      font-family: 'Inter', sans-serif; cursor: pointer; padding: .3rem 0 .8rem;
+      transition: color .2s; text-decoration: none; width: 100%;
+    }
+    .jak-hrat-btn:hover { color: var(--amber); }
+    .jak-hrat-btn svg { transition: transform .3s; }
+    .jak-hrat-btn:hover svg { transform: translateY(2px); }
+
+    /* Back link dole před footerem */
+    .back-link-bottom {
+      display: flex; align-items: center; justify-content: center; gap: .4rem;
+      color: var(--muted); text-decoration: none; font-size: .8rem;
+      padding: .5rem 0 1.5rem; transition: color .2s;
+    }
+    .back-link-bottom:hover { color: var(--amber); }
+      .tile{width:52px;height:52px;font-size:1.4rem;}
+      .key{height:48px;min-width:32px;font-size:.82rem;}
+      .key.wide{min-width:50px;}
+    }
+  </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Domů","item":"https://www.darekpropsa.cz/"},{"@type":"ListItem","position":2,"name":"Psí Wordle","item":"https://www.darekpropsa.cz/psi-wordle.html"}]}
+</script>
+</head>
+<body>
+<!-- PROMO BAR -->
+<!--#include virtual="/partials/promo-bar.html" -->
+
+<!--#include virtual="/partials/header.html" -->
+<div class="article-hero">
+  <div class="article-category">🎮 Hra každý den</div>
+  <h1>Psí <span>Wordle</span></h1>
+  <div class="article-meta">
+    <span>🐾 5písmenná psí slova</span>
+    <span>📅 Každý den nové</span>
+    <span>6 pokusů</span>
+  </div>
+</div>
+
+<div class="game-wrap">
+  <a href="index.html" class="back-link">← Zpět na DárekProPsa.cz</a>
+
+  <div class="game-header">
+    <div class="game-title">Psí <span>Wordle</span> 🐾</div>
+    <div class="game-subtitle">Uhádni psí slovo za 6 pokusů</div>
+    <div class="game-date" id="game-date"></div>
+  </div>
+
+  <div class="hint-box">
+    <span class="hint-label">Nápověda</span>
+    <span id="hint-text">Načítám...</span>
+  </div>
+  <a class="jak-hrat-btn" href="#" onclick="event.preventDefault();document.querySelector('.seo-block').scrollIntoView({behavior:'smooth',block:'start'})">
+    Jak hrát
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </a>
+
+  <div class="message-area"><div class="message" id="message" style="display:none"></div></div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="result-panel" id="result-panel">
+    <div class="result-emoji" id="result-emoji"></div>
+    <div class="result-title" id="result-title"></div>
+    <div class="result-word" id="result-word"></div>
+    <div class="result-hint" id="result-hint-text"></div>
+    <div class="result-stats">
+      <div class="stat"><span class="stat-val" id="stat-streak">0</span><span class="stat-lbl">Série</span></div>
+      <div class="stat"><span class="stat-val" id="stat-played">0</span><span class="stat-lbl">Odehráno</span></div>
+      <div class="stat"><span class="stat-val" id="stat-wins">0</span><span class="stat-lbl">% výher</span></div>
+    </div>
+    <button class="share-btn" onclick="shareResult()">📤 Sdílet výsledek</button>
+    <div class="next-game">Další slovo za <span class="next-time" id="next-time">--:--:--</span></div>
+    <div style="margin-top:1rem;font-size:.8rem;color:var(--muted)">
+      <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=wordle&utm_campaign=psi-wordle-result" target="_blank" rel="noopener" style="color:var(--amber);font-weight:600;">🎁 Odměň svého psa balíčkem →</a>
+    </div>
+  </div>
+
+  <div class="keyboard" id="keyboard"></div>
+
+  <div class="rules-section">
+    <div class="rules-title">Jak hrát</div>
+    <div class="rules-row"><div class="rule-tile" style="background:var(--green)">P</div> Správné písmeno na správném místě</div>
+    <div class="rules-row"><div class="rule-tile" style="background:var(--yellow)">A</div> Písmeno je ve slově, ale jinde</div>
+    <div class="rules-row"><div class="rule-tile" style="background:var(--gray)">X</div> Písmeno ve slově není</div>
+    <div style="font-size:.8rem;color:var(--muted);margin-top:.5rem;">Každý den nové slovo · Výsledky se ukládají</div>
+  </div>
+
+  <div class="highlight-box">
+    <h3>🎁 Uhádl jsi dnešní slovo?</h3>
+    <p>Odměň svého psa za trpělivost při čekání. Balíček pamlsků a hraček ho potěší víc než cokoliv jiného.</p>
+    <a href="https://balikpropsy.cz/?utm_source=darekpropsa&utm_medium=wordle&utm_campaign=psi-wordle-cta" target="_blank" rel="noopener">Vybrat balíček pro psa →</a>
+  </div>
+
+  <div class="seo-block">
+    <h2>Co je Psí Wordle?</h2>
+    <p>Psí Wordle je česká slovní hra inspirovaná světovým fenoménem Wordle. Každý den dostanete nové 5písmenné psí slovo - může to být jméno psího plemene, slavný filmový pes, psí jméno nebo pojem ze světa psů. Máte 6 pokusů na uhádnutí správného slova.</p>
+    <p>Hra je zdarma, bez registrace a funguje v každém prohlížeči. Výsledky se ukládají v prohlížeči, takže se můžete vrátit kdykoli. Každý den ve stejnou dobu se zobrazí nové slovo - stejné pro všechny hráče.</p>
+
+    <h2>Jak se hraje Psí Wordle?</h2>
+    <p>Zadejte libovolné 5písmenné slovo a potvrďte klávesou Enter. Hra vám barevně ukáže, jak blízko jste správné odpovědi. <strong>Zelené</strong> políčko znamená správné písmeno na správném místě. <strong>Žluté</strong> políčko znamená, že písmeno ve slově je, ale na jiném místě. <strong>Šedé</strong> políčko znamená, že písmeno ve slově vůbec není. Klávesnice pod mřížkou se průběžně aktualizuje a pomáhá vám s odhadem.</p>
+
+    <h2>Jaká psí slova se v Psím Wordle objevují?</h2>
+    <p>Databáze obsahuje přes 50 psích slov - od klasických plemen jako <strong>Boxer</strong>, <strong>Husky</strong>, <strong>Corgi</strong> nebo <strong>Akita</strong>, přes slavné filmové psy jako <strong>Balto</strong>, <strong>Simba</strong>, <strong>Pluto</strong> nebo <strong>Pongo</strong>, až po oblíbená psí jména jako <strong>Bella</strong>, <strong>Rocky</strong>, <strong>Buddy</strong> nebo <strong>Lucky</strong>. Každé slovo má nápovědu, která vám napoví o čem přemýšlíte.</p>
+
+    <h2>Proč hrát Psí Wordle každý den?</h2>
+    <p>Denní Wordle je skvělý způsob jak procvičit angličtinu a znalosti o psích plemenech. Sdílejte výsledky s přáteli pejskaři - výsledná emoji mřížka prozradí jak jste si vedli, aniž by spoilerovala dnešní slovo. Hra je vhodná pro děti i dospělé a zabere jen pár minut denně.</p>
+  </div>
+
+  <div class="faq-wrap">
+    <h2 class="section-h2">Časté otázky</h2>
+    <details class="faq-item">
+      <summary>Jak často se mění slovo v Psím Wordle?</summary>
+      <div class="faq-body">Každý den o půlnoci se zobrazí nové slovo. Všichni hráči hádají ve stejný den stejné slovo - takže můžete porovnávat výsledky s přáteli. Odpočet do dalšího slova vidíte přímo ve hře po odehrání.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Ukládají se moje výsledky?</summary>
+      <div class="faq-body">Ano, výsledky se ukládají lokálně v prohlížeči (localStorage). Vidíte svou sérii, celkový počet odehraných her a procento výher. Pokud smažete historii prohlížeče, statistiky se resetují.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Mohu hru hrát na mobilu?</summary>
+      <div class="faq-body">Ano, Psí Wordle je plně responzivní a funguje na všech zařízeních - mobil, tablet i počítač. Na mobilu zadáváte písmena přes virtuální klávesnici přímo ve hře.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Kolik pokusů mám na uhádnutí?</summary>
+      <div class="faq-body">Máte přesně 6 pokusů - stejně jako v originálním Wordle. Pokud slovo neuhádnete do 6 pokusů, hra skončí a zobrazí se správná odpověď s vysvětlením.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Jak sdílet výsledek Psího Wordle?</summary>
+      <div class="faq-body">Po skončení hry se zobrazí tlačítko Sdílet výsledek. Kliknutím zkopírujete emoji mřížku do schránky nebo otevřete sdílení - bez spoilerů, jen barevné čtverce. Ideální pro skupiny pejskařů.</div>
+    </details>
+  </div>
+
+  <h2 class="section-h2">Mohlo by tě zajímat</h2>
+  <div class="related-grid">
+      <a href="/generator-jmena-pro-psa.html" class="related-card">
+        <div class="related-card-emoji">🔤</div>
+        <div><h4>Generátor jména pro psa</h4><span>150+ jmen →</span></div>
+      </a>
+      <a href="/jake-plemeno-se-hodi-pro-tebe.html" class="related-card">
+        <div class="related-card-emoji">🐕</div>
+        <div><h4>Jaké plemeno se hodí pro tebe?</h4><span>Interaktivní kvíz →</span></div>
+      </a>
+      <a href="/blog/psi-vek-kalkulacka.html" class="related-card">
+        <div class="related-card-emoji">🕐</div>
+        <div><h4>Psí věk kalkulačka</h4><span>Kolik je pes v lidských letech? →</span></div>
+      </a>
+      <a href="/blog/psi-horoskop-2026.html" class="related-card">
+        <div class="related-card-emoji">⭐</div>
+        <div><h4>Psí horoskop 2026</h4><span>Jaký je váš pes? →</span></div>
+      </a>
+      <a href="/rec-tela-psa-slovnik.html" class="related-card">
+        <div class="related-card-emoji">💬</div>
+        <div><h4>Řeč těla psa</h4><span>50+ signálů přeložených →</span></div>
+      </a>
+      <a href="/psi-rec-co-pes-rika.html" class="related-card">
+        <div class="related-card-emoji">🐾</div>
+        <div><h4>Psí řeč: co pes říká</h4><span>50 situací přeložených →</span></div>
+      </a>
+</div>
+
+  <a href="index.html" class="back-link-bottom">← Zpět na DárekProPsa.cz</a>
+
+</div>
+
+<!--#include virtual="/partials/footer.html" -->
+<script>
+var WORDS = [{"word": "BOXER", "hint": "Německé atletické plemeno s hranatou hlavou"}, {"word": "HUSKY", "hint": "Sibiřský tažný pes s modrýma očima"}, {"word": "AKITA", "hint": "Japonský věrný strážce, symbol loajality (Hačikó)"}, {"word": "SHIBA", "hint": "Japonský liščí pes, proslaven jako doge meme"}, {"word": "CORGI", "hint": "Velšský pastevecký pes s krátkými nohami, pes královny"}, {"word": "SPITZ", "hint": "Německý špic s hustou srstí a lišce podobnou tváří"}, {"word": "DINGO", "hint": "Divoký australský pes, loví v smečkách v pustině"}, {"word": "LAIKA", "hint": "Ruský špic, první živý tvor ve vesmíru roku 1957"}, {"word": "BULLY", "hint": "Přezdívka pro buldočí plemena, silná a přátelská"}, {"word": "PLUTO", "hint": "Disneyho věrný pes Mickeyho Mousea"}, {"word": "PONGO", "hint": "Hlavní pes z Disneyho 101 dalmatinů"}, {"word": "BUDDY", "hint": "Anglicky přítel, jedno z nejoblíbenějších psích jmen"}, {"word": "BARRY", "hint": "Slavný bernardýn, zachránil přes 40 lidí v Alpách"}, {"word": "BALTO", "hint": "Husky hrdina, doručil záchranná séra na Aljašce roku 1925"}, {"word": "ROCKY", "hint": "Jméno inspirované filmem, symbolizuje sílu a odhodlání"}, {"word": "TANGO", "hint": "Rytmické jméno pro temperamentního a energického psa"}, {"word": "SCOUT", "hint": "Zvědavý stopař, jméno pro pracovní a lovecké psy"}, {"word": "RUFUS", "hint": "Latinské jméno červené barvy, pro zrzavé psy"}, {"word": "FRITZ", "hint": "Německé jméno typické pro německá velká plemena"}, {"word": "SIMBA", "hint": "Lví princ z Disneyho Lví král, svahilsky lev"}, {"word": "PUMBA", "hint": "Veselý hroch z Lví král, svahilsky blázen"}, {"word": "BELLA", "hint": "Italsky krásná, nejoblíbenější ženské psí jméno na světě"}, {"word": "DAISY", "hint": "Anglicky sedmikráska, jemné a přírodní ženské jméno"}, {"word": "LUCKY", "hint": "Anglicky šťastlivec, pro psy zachráněné z útulku"}, {"word": "ZORRO", "hint": "Španělský hrdina s maskou, pro tmavé nebo záhadné psy"}, {"word": "MOLLY", "hint": "Irské ženské jméno, jedno z nejoblíbenějších pro fenky"}, {"word": "NELLY", "hint": "Anglické ženské jméno pro jemné a mazlivé fenky"}, {"word": "PENNY", "hint": "Britská mince jako jméno, přátelské a nenápadné"}, {"word": "ROSIE", "hint": "Anglicky jako růže, pro fenky s kvetoucí povahou"}, {"word": "SANDY", "hint": "Anglicky písčitý, pro světlé nebo zlatavé psy"}, {"word": "TIGER", "hint": "Tygr jako jméno, pro pruhaté nebo divoké psy"}, {"word": "VENUS", "hint": "Římská bohyně lásky, pro krásné a elegantní fenky"}, {"word": "DELTA", "hint": "Řecké písmeno, oblíbené jméno pro pracovní a záchranářské psy"}, {"word": "BRAVO", "hint": "Pochvala jako jméno, pro psy kteří vždy potěší"}, {"word": "BONGO", "hint": "Africký buben jako rytmické jméno pro energické psy"}, {"word": "TOBBY", "hint": "Anglická varianta jména Tobiáš, pro přátelské psy"}, {"word": "JESSY", "hint": "Anglické jméno pro fenky, varianta Jessica"}, {"word": "LENNY", "hint": "Přátelské anglické jméno, varianta Leonarda"}, {"word": "WOLFI", "hint": "Německé jméno evokující vlka, pro velká plemena"}, {"word": "CEZAR", "hint": "Římský vládce jako psí jméno, pro dominantní psy"}, {"word": "BENJI", "hint": "Slavný filmový pes, mix plemen, hrdina dětských filmů"}, {"word": "ARGOS", "hint": "Věrný pes Odyssea čekající 20 let na svého pána"}, {"word": "PILOT", "hint": "Jméno pro asistenční a záchranářské vodicí psy"}, {"word": "LASSY", "hint": "Slavná kolie z filmů, zachraňovala životy v každém díle"}, {"word": "FINGO", "hint": "Slavný pes skotského génia Waltera Scotta"}, {"word": "EMBER", "hint": "Anglicky žhavý uhlík, pro ohnivě zbarvené psy"}, {"word": "CEDAR", "hint": "Strom cedr jako jméno, pro klidné a pevné psy"}, {"word": "FLINT", "hint": "Anglicky křemen, tvrdý a odolný jako kámen"}, {"word": "STORM", "hint": "Anglicky bouře, pro psy s neklidnou a silnou povahou"}, {"word": "BLAZE", "hint": "Anglicky plamen nebo bílá skvrna na čele koně nebo psa"}];
+</script>
+<script>
+// ── KONSTANTY ──
+var MAX_GUESSES = 6;
+var WORD_LENGTH = 5;
+
+// ── STAV HRY ──
+var state = {
+  word: '',
+  hint: '',
+  guesses: [],
+  currentGuess: '',
+  gameOver: false,
+  won: false,
+  revealed: false,
+};
+
+var stats = {
+  played: 0,
+  won: 0,
+  streak: 0,
+  lastDate: '',
+};
+
+// ── DNEŠNÍ SLOVO ──
+function getTodayIndex() {
+  var start = new Date('2026-05-04');
+  var today = new Date();
+  today.setHours(0,0,0,0);
+  start.setHours(0,0,0,0);
+  var diff = Math.floor((today - start) / 86400000);
+  return ((diff % WORDS.length) + WORDS.length) % WORDS.length;
+}
+
+function getTodayKey() {
+  var d = new Date();
+  return d.getFullYear() + '-' + (d.getMonth()+1) + '-' + d.getDate();
+}
+
+// ── INIT ──
+function init() {
+  loadStats();
+  var idx = getTodayIndex();
+  var entry = WORDS[idx];
+  state.word = entry.word.toUpperCase();
+  state.hint = entry.hint;
+
+  // Zobraz datum
+  var d = new Date();
+  var days = ['neděle','pondělí','úterý','středa','čtvrtek','pátek','sobota'];
+  var months = ['ledna','února','března','dubna','května','června','července','srpna','září','října','listopadu','prosince'];
+  document.getElementById('game-date').textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+  // Zobraz hint
+  document.getElementById('hint-text').textContent = state.hint;
+
+  buildGrid();
+  buildKeyboard();
+  loadSavedGame();
+  startNextTimer();
+
+  // Keyboard events
+  document.addEventListener('keydown', onKeyDown);
+}
+
+// ── GRID ──
+function buildGrid() {
+  var grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  for (var r = 0; r < MAX_GUESSES; r++) {
+    var row = document.createElement('div');
+    row.className = 'grid-row';
+    row.id = 'row-' + r;
+    for (var c = 0; c < WORD_LENGTH; c++) {
+      var tile = document.createElement('div');
+      tile.className = 'tile';
+      tile.id = 'tile-' + r + '-' + c;
+      row.appendChild(tile);
+    }
+    grid.appendChild(row);
+  }
+}
+
+// ── KLÁVESNICE ──
+var KB_ROWS = [
+  ['Q','W','E','R','T','Y','U','I','O','P'],
+  ['A','S','D','F','G','H','J','K','L'],
+  ['ENTER','Z','X','C','V','B','N','M','⌫']
+];
+
+function buildKeyboard() {
+  var kb = document.getElementById('keyboard');
+  kb.innerHTML = '';
+  KB_ROWS.forEach(function(row) {
+    var div = document.createElement('div');
+    div.className = 'kb-row';
+    row.forEach(function(k) {
+      var btn = document.createElement('button');
+      btn.className = 'key' + (k.length > 1 ? ' wide' : '');
+      btn.textContent = k;
+      btn.id = 'key-' + k;
+      btn.onclick = function() { handleKey(k); };
+      div.appendChild(btn);
+    });
+    kb.appendChild(div);
+  });
+}
+
+// ── INPUT ──
+function onKeyDown(e) {
+  if (state.gameOver) return;
+  if (e.key === 'Enter') handleKey('ENTER');
+  else if (e.key === 'Backspace') handleKey('⌫');
+  else if (/^[a-zA-Z]$/.test(e.key)) handleKey(e.key.toUpperCase());
+}
+
+function handleKey(key) {
+  if (state.gameOver) return;
+  if (key === '⌫') {
+    if (state.currentGuess.length > 0) {
+      state.currentGuess = state.currentGuess.slice(0, -1);
+      updateCurrentRow();
+    }
+  } else if (key === 'ENTER') {
+    submitGuess();
+  } else if (/^[A-Z]$/.test(key) && state.currentGuess.length < WORD_LENGTH) {
+    state.currentGuess += key;
+    updateCurrentRow();
+  }
+}
+
+function updateCurrentRow() {
+  var row = state.guesses.length;
+  for (var c = 0; c < WORD_LENGTH; c++) {
+    var tile = document.getElementById('tile-' + row + '-' + c);
+    tile.textContent = state.currentGuess[c] || '';
+    tile.className = 'tile' + (state.currentGuess[c] ? ' filled' : '');
+  }
+}
+
+// ── ODEVZDÁNÍ ──
+function submitGuess() {
+  if (state.currentGuess.length < WORD_LENGTH) {
+    showMessage('Slovo musí mít 5 písmen!', 'error');
+    shakeRow(state.guesses.length);
+    return;
+  }
+
+  var guess = state.currentGuess;
+  state.guesses.push(guess);
+  state.currentGuess = '';
+
+  var result = evaluate(guess);
+  revealRow(state.guesses.length - 1, result, function() {
+    updateKeyboard(guess, result);
+    saveGame();
+
+    if (guess === state.word) {
+      state.gameOver = true;
+      state.won = true;
+      bounceRow(state.guesses.length - 1);
+      setTimeout(function() { showResult(true); }, 800);
+      updateStats(true);
+    } else if (state.guesses.length >= MAX_GUESSES) {
+      state.gameOver = true;
+      setTimeout(function() { showResult(false); }, 500);
+      updateStats(false);
+    }
+  });
+}
+
+function evaluate(guess) {
+  var result = ['absent','absent','absent','absent','absent'];
+  var wordArr = state.word.split('');
+  var guessArr = guess.split('');
+  var used = [false,false,false,false,false];
+
+  // Nejdřív correct
+  for (var i = 0; i < WORD_LENGTH; i++) {
+    if (guessArr[i] === wordArr[i]) {
+      result[i] = 'correct';
+      used[i] = true;
+    }
+  }
+  // Pak present
+  for (var i = 0; i < WORD_LENGTH; i++) {
+    if (result[i] === 'correct') continue;
+    for (var j = 0; j < WORD_LENGTH; j++) {
+      if (!used[j] && guessArr[i] === wordArr[j]) {
+        result[i] = 'present';
+        used[j] = true;
+        break;
+      }
+    }
+  }
+  return result;
+}
+
+// ── ANIMACE ──
+function revealRow(rowIdx, result, cb) {
+  var delay = 0;
+  for (var c = 0; c < WORD_LENGTH; c++) {
+    (function(col, res) {
+      setTimeout(function() {
+        var tile = document.getElementById('tile-' + rowIdx + '-' + col);
+        tile.classList.add('flip');
+        setTimeout(function() {
+          tile.className = 'tile ' + res;
+          tile.classList.add('flip');
+        }, 250);
+        if (col === WORD_LENGTH - 1) setTimeout(cb, 400);
+      }, delay);
+    })(c, result[c]);
+    delay += 150;
+  }
+}
+
+function shakeRow(rowIdx) {
+  var row = document.getElementById('row-' + rowIdx);
+  row.querySelectorAll('.tile').forEach(function(t) {
+    t.classList.add('shake');
+    t.addEventListener('animationend', function() { t.classList.remove('shake'); }, {once:true});
+  });
+}
+
+function bounceRow(rowIdx) {
+  var tiles = document.getElementById('row-' + rowIdx).querySelectorAll('.tile');
+  tiles.forEach(function(t, i) {
+    setTimeout(function() {
+      t.classList.add('bounce');
+      t.addEventListener('animationend', function() { t.classList.remove('bounce'); }, {once:true});
+    }, i * 80);
+  });
+}
+
+// ── KLÁVESNICE UPDATE ──
+var keyStates = {};
+function updateKeyboard(guess, result) {
+  var priority = { correct: 3, present: 2, absent: 1 };
+  for (var i = 0; i < WORD_LENGTH; i++) {
+    var letter = guess[i];
+    var cur = keyStates[letter] || '';
+    if ((priority[result[i]] || 0) > (priority[cur] || 0)) {
+      keyStates[letter] = result[i];
+      var key = document.getElementById('key-' + letter);
+      if (key) {
+        key.className = 'key ' + result[i];
+      }
+    }
+  }
+}
+
+// ── ZPRÁVY ──
+var msgTimer;
+function showMessage(text, type) {
+  var el = document.getElementById('message');
+  el.textContent = text;
+  el.className = 'message ' + (type || 'info');
+  el.style.display = 'inline-block';
+  clearTimeout(msgTimer);
+  msgTimer = setTimeout(function() { el.style.display = 'none'; }, 2000);
+}
+
+// ── HINT ──
+function toggleHint() {
+  state.revealed = !state.revealed;
+  var btn = document.getElementById('hint-btn');
+  // Hint je vždy vidět, tlačítko pro extra nápovědu
+  btn.textContent = '✅ Nápověda zobrazena';
+  btn.disabled = true;
+}
+
+// ── VÝSLEDEK ──
+var WIN_MSGS = ['Geniální! 🧠','Skvělé! 🏆','Výborně! 🎯','Dobře! 👍','Uff, těsné! 😅','Fuu, sotva! 😰'];
+function showResult(won) {
+  var panel = document.getElementById('result-panel');
+  var tries = state.guesses.length;
+
+  document.getElementById('result-emoji').textContent = won ? '🎉' : '😔';
+  document.getElementById('result-title').textContent = won ? (WIN_MSGS[tries-1] || 'Výborně!') : 'Bohužel...';
+  document.getElementById('result-word').textContent = state.word;
+  document.getElementById('result-hint-text').textContent = state.hint;
+  document.getElementById('stat-streak').textContent = stats.streak;
+  document.getElementById('stat-played').textContent = stats.played;
+  document.getElementById('stat-wins').textContent = stats.played > 0 ? Math.round(stats.won / stats.played * 100) : 0;
+
+  panel.style.display = 'block';
+  panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+// ── SDÍLENÍ ──
+function shareResult() {
+  var lines = ['🐾 Psí Wordle ' + getTodayKey()];
+  lines.push((state.won ? state.guesses.length : 'X') + '/' + MAX_GUESSES);
+  lines.push('');
+  var emojis = { correct: '🟩', present: '🟨', absent: '⬛' };
+  state.guesses.forEach(function(g) {
+    var res = evaluate(g);  // re-evaluate for display
+    // Ale počkej - musíme uložit výsledky!
+    lines.push(savedResults[state.guesses.indexOf(g)].map(function(r){ return emojis[r]; }).join(''));
+  });
+  lines.push('');
+  lines.push('https://www.darekpropsa.cz/psi-wordle.html');
+  var text = lines.join('\n');
+  if (navigator.share) {
+    navigator.share({ text: text });
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(text);
+    showMessage('Zkopírováno do schránky!', 'success');
+  }
+}
+
+// ── STATISTIKY ──
+function loadStats() {
+  try {
+    var s = JSON.parse(localStorage.getItem('psi-wordle-stats') || '{}');
+    stats.played = s.played || 0;
+    stats.won = s.won || 0;
+    stats.streak = s.streak || 0;
+    stats.lastDate = s.lastDate || '';
+  } catch(e) {}
+}
+
+function updateStats(won) {
+  var today = getTodayKey();
+  if (stats.lastDate === today) return; // Už aktualizováno
+  stats.played++;
+  if (won) {
+    stats.won++;
+    stats.streak++;
+  } else {
+    stats.streak = 0;
+  }
+  stats.lastDate = today;
+  try {
+    localStorage.setItem('psi-wordle-stats', JSON.stringify(stats));
+  } catch(e) {}
+}
+
+// ── ULOŽENÍ HRY ──
+var savedResults = [];
+var origRevealRow = revealRow;
+revealRow = function(rowIdx, result, cb) {
+  savedResults[rowIdx] = result;
+  origRevealRow(rowIdx, result, cb);
+};
+
+function saveGame() {
+  try {
+    localStorage.setItem('psi-wordle-game', JSON.stringify({
+      date: getTodayKey(),
+      guesses: state.guesses,
+      gameOver: state.gameOver,
+      won: state.won,
+      results: savedResults,
+    }));
+  } catch(e) {}
+}
+
+function loadSavedGame() {
+  try {
+    var saved = JSON.parse(localStorage.getItem('psi-wordle-game') || 'null');
+    if (!saved || saved.date !== getTodayKey()) return;
+    saved.guesses.forEach(function(g, i) {
+      state.guesses.push(g);
+      state.currentGuess = g;
+      var result = evaluate(g);
+      savedResults[i] = result;
+      // Zobraz row bez animace
+      for (var c = 0; c < WORD_LENGTH; c++) {
+        var tile = document.getElementById('tile-' + i + '-' + c);
+        tile.textContent = g[c];
+        tile.className = 'tile ' + result[c];
+      }
+      updateKeyboard(g, result);
+      state.currentGuess = '';
+    });
+    state.gameOver = saved.gameOver;
+    state.won = saved.won;
+    if (state.gameOver) {
+      setTimeout(function() { showResult(state.won); }, 300);
+    }
+  } catch(e) {}
+}
+
+// ── ODPOČET ──
+function startNextTimer() {
+  setInterval(function() {
+    var now = new Date();
+    var tomorrow = new Date(now);
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    tomorrow.setHours(0, 0, 0, 0);
+    var diff = tomorrow - now;
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('next-time').textContent =
+      String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+  }, 1000);
+}
+
+init();
+</script>
+<script>
+  document.querySelectorAll('.nav-group .nav-trigger[type="button"]').forEach(btn => {
+    btn.addEventListener('click', e => { e.stopPropagation(); const grp = btn.closest('.nav-group'); const isOpen = grp.classList.contains('open'); document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); if (!isOpen) grp.classList.add('open'); });
+  });
+  document.addEventListener('click', () => { document.querySelectorAll('.nav-group.open').forEach(x => x.classList.remove('open')); });
+  (function(){ const burger=document.getElementById('burger'),drawer=document.getElementById('mob-drawer'); if(!burger||!drawer)return; burger.addEventListener('click',e=>{e.stopPropagation();const open=!drawer.classList.contains('open');burger.classList.toggle('open',open);drawer.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);}); drawer.querySelectorAll('.mob-section-head[type="button"]').forEach(btn=>{btn.addEventListener('click',()=>{const sec=btn.closest('.mob-section'),isOpen=sec.classList.contains('open');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));if(!isOpen)sec.classList.add('open');});}); document.addEventListener('click',()=>{burger.classList.remove('open');drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.querySelectorAll('.mob-section.open').forEach(x=>x.classList.remove('open'));}); drawer.addEventListener('click',e=>e.stopPropagation()); })();
+</script>
+</body>
+</html>
